@@ -394,6 +394,9 @@ const updateCampingResult = () => {
     }
   }
 
+  // Some ruins have an unlimited amount of spots (-1)
+  const spotAvailable = spots < 0 || params.alreadyHiddenCitizens < spots;
+
   // Campsite base value (-25% without a ruin)
   // Only applied if a spot is available
   const ruinBaseValue = params.ruin
@@ -405,10 +408,10 @@ const updateCampingResult = () => {
     : -25;
   result.ruin = ruinBaseValue;
   result.alreadyHiddenCitizens = 0;
-  if (params.alreadyHiddenCitizens < spots) {
-    total += ruinBaseValue;
-  } else if (params.ruin) {
-    result.alreadyHiddenCitizens = -ruinBaseValue;
+  if (params.ruin && !spotAvailable) {
+    // No spot left, same as camping without a ruin
+    result.alreadyHiddenCitizens = -25 - ruinBaseValue;
+    total -= 25;
   } else {
     total += ruinBaseValue;
   }
