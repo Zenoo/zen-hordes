@@ -63,10 +63,10 @@ export default tseslint.config(
     },
   },
   {
-    files: ["eslint.config.mjs", "webpack/**/*.js"],
+    files: ["eslint.config.mjs", "scripts/**/*.mjs", "webpack/**/*.js"],
     extends: [tseslint.configs.disableTypeChecked],
   },
   {
-    ignores: ["webpack/**/*.js"],
+    ignores: ["dist/**", "webpack/**/*.js"],
   }
 );

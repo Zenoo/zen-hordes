@@ -88,9 +88,9 @@ ${[1, 2, 3]
       T,
       `priority.${priority}`
     )}]
-${(store["shopping-list"] ?? "||")
-  .split("|")
-  [priority - 1]?.split(",")
+${(store["shopping-list"] ?? "||").split("|")[
+  priority - 1
+]?.split(",")
   .map((numericalId) => {
     const item = Object.values(items).find(
       (item) => item.numericalId === +numericalId

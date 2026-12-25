@@ -27,9 +27,7 @@ fi
 webpack --config webpack/webpack.prod.js
 
 # Zip the contents of the dist directory
-cd dist
-bestzip ../dist.zip *
-cd ..
+node scripts/zipDist.mjs
 
 # Restore the manifest files
 if [ "$1" = "chrome" ]; then
