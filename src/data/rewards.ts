@@ -6102,7 +6102,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Days spent trafficking the souls of the dead.",
-      [Lang.FR]: "Jours passés à trafiquer l'âme des morts.",
+      [Lang.FR]: "Jours passés à trafiquer l’âme des morts.",
       [Lang.DE]: "Anzahl der Tage, die du als Schamane gespielt hast.",
       [Lang.ES]: "Días pasados jugando con almas de muertos como Chamán."
     },
@@ -6186,7 +6186,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "The number of new citizens you have convinced to come to die2nite.com AND to pay for the privilege.",
-      [Lang.FR]: "Nombre de nouveaux citoyens que vous avez convaincu de mourir ET de payer pour ça.",
+      [Lang.FR]: "Nombre de nouveaux citoyens que vous avez convaincus de mourir ET de payer pour ça.",
       [Lang.DE]: "Anzahl der Bürger, die du dazu bringen konntest, bei Die Verdammten zu sterben UND dafür zu bezahlen.",
       [Lang.ES]: "Número de nuevos habitantes a los que convenció para morir Y pagar por ello."
     },
@@ -6297,7 +6297,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Extremely rare brand reserved for animators present at the Motion Twin stand of the 2008 Video Game Festival in Paris!",
-      [Lang.FR]: "Marque rarissime réservée aux animateurs présents au stand Motion Twin du Festival du Jeu Vidéo 2008 à Paris !",
+      [Lang.FR]: "Marque rarissime réservée aux animateurs présents au stand Motion Twin du Festival du Jeu Vidéo 2008 à Paris !",
       [Lang.DE]: "Teilnehmer beim Community-Treffen in Saarbrücken am 6. November 2011",
       [Lang.ES]: "¡Una marca extremadamente rara reservada para los animadores presentes en el stand Motion Twin del Video Game Festival 2008 en París!"
     },
@@ -6327,7 +6327,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "You were present at the Video Game Festival in Paris in 2010: thank you!",
-      [Lang.FR]: "Vous étiez présent(e) au Festival du Jeu Vidéo à Paris en 2010 : merci !",
+      [Lang.FR]: "Vous étiez présent(e) au Festival du Jeu Vidéo à Paris en 2010 : merci !",
       [Lang.DE]: "Du warst beim Video Game Festival 2010 in Paris dabei: Danke!",
       [Lang.ES]: "Estuviste presente en el Festival de Videojuegos de París en 2010: ¡gracias!"
     },
@@ -6387,7 +6387,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Awarded for being part of the event team in the Clash of the Titans. Reporters, Video Makers, Town Leaders, we salute you.",
-      [Lang.FR]: "Votre organisation sans faille lors du choc des héros a permis de créer un évènement dont on parlera encore longtemps !",
+      [Lang.FR]: "Votre organisation sans faille lors du choc des héros a permis de créer un évènement dont on parlera encore longtemps !",
       [Lang.DE]: "Auszeichnung für außergewöhnliche Verdienste um die Community von Die Verdammten.",
       [Lang.ES]: "¡Tu organización impecable durante el Choque de Héroes creó un evento del que se hablará durante mucho tiempo!"
     },
@@ -6417,7 +6417,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Awarded for being one of the community organizers or developers in the Clash of the Titans. Our community thanks you!",
-      [Lang.FR]: "Décerné pour être l'un des organisateurs ou développeurs de la communauté dans le choc des héros. Notre communauté vous remercie !",
+      [Lang.FR]: "Décerné pour être l’un des organisateurs ou développeurs de la communauté dans le choc des héros. Notre communauté vous remercie !",
       [Lang.DE]: "Für die Community-Organisatoren und Entwickler des Clash of the Titans Events. Die Gemeinschaft sagt Danke!",
       [Lang.ES]: "Otorgado por ser uno de los organizadores o desarrolladores de la comunidad en Choque de Héroes. ¡Nuestra comunidad te lo agradece!"
     },
@@ -6477,7 +6477,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Honorary reward for participating in the Shock of heroes!",
-      [Lang.FR]: "Récompense honorifique pour une participation au Choc des Héros !",
+      [Lang.FR]: "Récompense honorifique pour une participation au Choc des Héros !",
       [Lang.DE]: "Ehrenpreis für die Teilname am Shock of Heroes Event!",
       [Lang.ES]: "¡Recompensa honorífica por participar al Choque de Héroes!"
     },
@@ -6616,7 +6616,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "This citizen was present during the Reunification (last round) of Koh-Lambda!",
-      [Lang.FR]: "Ce citoyen était présent lors de la Réunification (dernier round) du Koh-Lambda !",
+      [Lang.FR]: "Ce citoyen était présent lors de la Réunification (dernier round) du Koh-Lambda !",
       [Lang.DE]: "Dieser Bürger war bei der Wiedervereinigung (letzte Runde) von Koh-Lambda dabei!",
       [Lang.ES]: "¡Este habitante estuvo presente durante la Reunificación (última ronda) de Koh-Lambda!"
     },
@@ -6646,7 +6646,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Number of your friends' items you have stolen.",
-      [Lang.FR]: "Nombre d'objets de vos amis que vous avez volés.",
+      [Lang.FR]: "Nombre d’objets de vos amis que vous avez volés.",
       [Lang.DE]: "Anzahl der Gegenstände, die du von deinen Freunden gestohlen hast",
       [Lang.ES]: "Parece que le has robado algo a un amigo."
     },
@@ -6712,7 +6712,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "You are one of the most integrated players in Die2Nite, fair play, more than a principle, it is a state of mind.",
-      [Lang.FR]: "Vous faites partie des joueurs les plus intégres de Hordes, le fair-play, plus qu'un principe, c'est un état d'esprit.",
+      [Lang.FR]: "Vous faites partie des joueurs les plus intègres de Hordes, le fair-play, plus qu’un principe, c’est un état d’esprit.",
       [Lang.DE]: "Du bist einer der am besten integrierten Spieler in Die Verdammten und verhälst dich immer fair, nicht nur aus Prinzip, sondern aus Überzeugung.",
       [Lang.ES]: "Eres uno de los jugadores más integrados en Zombinoia, el juego limpio es más que un principio, es un estado de ánimo."
     },
@@ -6736,13 +6736,13 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     numericalId: 98,
     name: {
       [Lang.EN]: "Next gen Beta-Tester",
-      [Lang.FR]: "Beta-testeur next gen",
+      [Lang.FR]: "Bêta-testeur next-gen",
       [Lang.DE]: "Beta-Tester der neuen Zeit",
       [Lang.ES]: "Beta-tester de próxima generación"
     },
     description: {
       [Lang.EN]: "An extremely rare distinction, awarded only to the very earliest citizens of 'MyHordes'. Drugs are not good.",
-      [Lang.FR]: "Distinction rarissime réservée aux tout premiers citoyens de 'MyHordes'. Les drogues c'est pas bien.",
+      [Lang.FR]: "Distinction rarissime réservée aux tout premiers citoyens de MyHordes. Les drogues c’est pas bien.",
       [Lang.DE]: "Dies ist eine äußert seltene Auszeichnung, die den ersten Spielern von 'MyHordes' vorbehalten ist. Drogen sind nicht gut.",
       [Lang.ES]: "Una Distinción extremadamente rara, otorgada solo a los primeros habitantes de 'MyHordes'. Las drogas no son buenas."
     },
@@ -6870,7 +6870,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Honorary prize for participation in the UFC!",
-      [Lang.FR]: "Prix d'honneur pour la participation à l'UFC!",
+      [Lang.FR]: "Prix d’honneur pour la participation à l’UFC !",
       [Lang.DE]: "Ehrenpreis für die Teilnahme am UFC!",
       [Lang.ES]: "¡Premio honorífico por participación en el UFC!"
     },
@@ -6883,13 +6883,13 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     numericalId: 104,
     name: {
       [Lang.EN]: "Are we still in the Alpha?",
-      [Lang.FR]: "Sommes-nous toujours dans l'alpha?",
+      [Lang.FR]: "Sommes-nous toujours dans l’alpha ?",
       [Lang.DE]: "Sind wir noch in der Alpha?",
       [Lang.ES]: "¿Ya salimos de la versión Alfa?"
     },
     description: {
       [Lang.EN]: "This is an extremely rare reward reserved for the first MyHordes players to experience the final with a capital F.",
-      [Lang.FR]: "C'est une récompense extrêmement rare réservée aux premiers joueurs de MyHordes ayant vécu la fin avec un grand F.",
+      [Lang.FR]: "C’est une récompense extrêmement rare réservée aux premiers joueurs de MyHordes ayant vécu la fin avec un grand F.",
       [Lang.DE]: "Dies ist eine äußerst seltene Belohnung, die den ersten MyHordes-Spielern vorbehalten ist, die das Finale mit großem F erlebt haben.",
       [Lang.ES]: "Esta es una Distinción extremadamente rara reservada a los primeros jugadores de MyHordes, quienes presenciaron el final, uno con F mayúscula."
     },
@@ -6949,7 +6949,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Number of days spent as a regular Resident.",
-      [Lang.FR]: "Jours passés en tant qu'Habitant.",
+      [Lang.FR]: "Jours passés en tant qu'Habitant(e).",
       [Lang.DE]: "Anzahl der Tage, die du als Einwohner gespielt hast.",
       [Lang.ES]: "Días pasados ​​como un simple habitante."
     },
@@ -7015,7 +7015,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Victory as a Scavenger during the Duel of Eights!",
-      [Lang.FR]: "Victoire en tant que Fouineur lors du Duel des Huit !",
+      [Lang.FR]: "Victoire en tant que Fouineur lors du Duel des Huit !",
       [Lang.DE]: "Auszeichnung für die Mitglieder der Buddler-Liga, die beim Duell der Achter gewonnen haben!",
       [Lang.ES]: "Distinción entregada a los miembros del pueblo Excavador que ganó el Duelo de Ocho."
     },
@@ -7045,7 +7045,7 @@ export const rewards: Readonly<Record<RewardId, Reward>> = {
     },
     description: {
       [Lang.EN]: "Honorary reward for participating in the Duel of Eights!",
-      [Lang.FR]: "Récompense honorifique pour une participation au Duel des Huit !",
+      [Lang.FR]: "Récompense honorifique pour une participation au Duel des Huit !",
       [Lang.DE]: "Ehrenpreis für die Teilname am Duell der Achter Event!",
       [Lang.ES]: "¡Recompensa honorífica por participar al Duelo de los Ocho!"
     },

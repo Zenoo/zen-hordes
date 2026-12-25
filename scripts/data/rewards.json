@@ -1467,7 +1467,7 @@
       "es": "Chamán"
     },
     "desc": {
-      "fr": "Jours passés à trafiquer l'âme des morts.",
+      "fr": "Jours passés à trafiquer l’âme des morts.",
       "en": "Days spent trafficking the souls of the dead.",
       "de": "Anzahl der Tage, die du als Schamane gespielt hast.",
       "es": "Días pasados jugando con almas de muertos como Chamán."
@@ -1485,7 +1485,7 @@
       "es": "Gurú Rico"
     },
     "desc": {
-      "fr": "Nombre de nouveaux citoyens que vous avez convaincu de mourir ET de payer pour ça.",
+      "fr": "Nombre de nouveaux citoyens que vous avez convaincus de mourir ET de payer pour ça.",
       "en": "The number of new citizens you have convinced to come to die2nite.com AND to pay for the privilege.",
       "de": "Anzahl der Bürger, die du dazu bringen konntest, bei Die Verdammten zu sterben UND dafür zu bezahlen.",
       "es": "Número de nuevos habitantes a los que convenció para morir Y pagar por ello."
@@ -1503,7 +1503,7 @@
       "es": "Rastreador friki"
     },
     "desc": {
-      "fr": "Marque rarissime réservée aux animateurs présents au stand Motion Twin du Festival du Jeu Vidéo 2008 à Paris !",
+      "fr": "Marque rarissime réservée aux animateurs présents au stand Motion Twin du Festival du Jeu Vidéo 2008 à Paris !",
       "en": "Extremely rare brand reserved for animators present at the Motion Twin stand of the 2008 Video Game Festival in Paris!",
       "de": "Teilnehmer beim Community-Treffen in Saarbrücken am 6. November 2011",
       "es": "¡Una marca extremadamente rara reservada para los animadores presentes en el stand Motion Twin del Video Game Festival 2008 en París!"
@@ -1521,7 +1521,7 @@
       "es": "Festival de Videojuegos 2010"
     },
     "desc": {
-      "fr": "Vous étiez présent(e) au Festival du Jeu Vidéo à Paris en 2010 : merci !",
+      "fr": "Vous étiez présent(e) au Festival du Jeu Vidéo à Paris en 2010 : merci !",
       "en": "You were present at the Video Game Festival in Paris in 2010: thank you!",
       "de": "Du warst beim Video Game Festival 2010 in Paris dabei: Danke!",
       "es": "Estuviste presente en el Festival de Videojuegos de París en 2010: ¡gracias!"
@@ -1557,7 +1557,7 @@
       "es": "Organización de Choque"
     },
     "desc": {
-      "fr": "Votre organisation sans faille lors du choc des héros a permis de créer un évènement dont on parlera encore longtemps !",
+      "fr": "Votre organisation sans faille lors du choc des héros a permis de créer un évènement dont on parlera encore longtemps !",
       "en": "Awarded for being part of the event team in the Clash of the Titans. Reporters, Video Makers, Town Leaders, we salute you.",
       "de": "Auszeichnung für außergewöhnliche Verdienste um die Community von Die Verdammten.",
       "es": "¡Tu organización impecable durante el Choque de Héroes creó un evento del que se hablará durante mucho tiempo!"
@@ -1575,7 +1575,7 @@
       "es": "Director ejecutivo de Clash"
     },
     "desc": {
-      "fr": "Décerné pour être l'un des organisateurs ou développeurs de la communauté dans le choc des héros. Notre communauté vous remercie !",
+      "fr": "Décerné pour être l’un des organisateurs ou développeurs de la communauté dans le choc des héros. Notre communauté vous remercie !",
       "en": "Awarded for being one of the community organizers or developers in the Clash of the Titans. Our community thanks you!",
       "de": "Für die Community-Organisatoren und Entwickler des Clash of the Titans Events. Die Gemeinschaft sagt Danke!",
       "es": "Otorgado por ser uno de los organizadores o desarrolladores de la comunidad en Choque de Héroes. ¡Nuestra comunidad te lo agradece!"
@@ -1611,7 +1611,7 @@
       "es": "Choque de héroes"
     },
     "desc": {
-      "fr": "Récompense honorifique pour une participation au Choc des Héros !",
+      "fr": "Récompense honorifique pour une participation au Choc des Héros !",
       "en": "Honorary reward for participating in the Shock of heroes!",
       "de": "Ehrenpreis für die Teilname am Shock of Heroes Event!",
       "es": "¡Recompensa honorífica por participar al Choque de Héroes!"
@@ -1701,7 +1701,7 @@
       "es": "Habitante Koh-Lambdais"
     },
     "desc": {
-      "fr": "Ce citoyen était présent lors de la Réunification (dernier round) du Koh-Lambda !",
+      "fr": "Ce citoyen était présent lors de la Réunification (dernier round) du Koh-Lambda !",
       "en": "This citizen was present during the Reunification (last round) of Koh-Lambda!",
       "de": "Dieser Bürger war bei der Wiedervereinigung (letzte Runde) von Koh-Lambda dabei!",
       "es": "¡Este habitante estuvo presente durante la Reunificación (última ronda) de Koh-Lambda!"
@@ -1719,7 +1719,7 @@
       "es": "Duendecillo"
     },
     "desc": {
-      "fr": "Nombre d'objets de vos amis que vous avez volés.",
+      "fr": "Nombre d’objets de vos amis que vous avez volés.",
       "en": "Number of your friends' items you have stolen.",
       "de": "Anzahl der Gegenstände, die du von deinen Freunden gestohlen hast",
       "es": "Parece que le has robado algo a un amigo."
@@ -1737,7 +1737,7 @@
       "es": "Buen chico"
     },
     "desc": {
-      "fr": "Vous faites partie des joueurs les plus intégres de Hordes, le fair-play, plus qu'un principe, c'est un état d'esprit.",
+      "fr": "Vous faites partie des joueurs les plus intègres de Hordes, le fair-play, plus qu’un principe, c’est un état d’esprit.",
       "en": "You are one of the most integrated players in Die2Nite, fair play, more than a principle, it is a state of mind.",
       "de": "Du bist einer der am besten integrierten Spieler in Die Verdammten und verhälst dich immer fair, nicht nur aus Prinzip, sondern aus Überzeugung.",
       "es": "Eres uno de los jugadores más integrados en Zombinoia, el juego limpio es más que un principio, es un estado de ánimo."
@@ -1749,13 +1749,13 @@
     "id": 98,
     "img": "pictos/r_beta2.ab102589.gif",
     "name": {
-      "fr": "Beta-testeur next gen",
+      "fr": "Bêta-testeur next-gen",
       "en": "Next gen Beta-Tester",
       "de": "Beta-Tester der neuen Zeit",
       "es": "Beta-tester de próxima generación"
     },
     "desc": {
-      "fr": "Distinction rarissime réservée aux tout premiers citoyens de 'MyHordes'. Les drogues c'est pas bien.",
+      "fr": "Distinction rarissime réservée aux tout premiers citoyens de MyHordes. Les drogues c’est pas bien.",
       "en": "An extremely rare distinction, awarded only to the very earliest citizens of 'MyHordes'. Drugs are not good.",
       "de": "Dies ist eine äußert seltene Auszeichnung, die den ersten Spielern von 'MyHordes' vorbehalten ist. Drogen sind nicht gut.",
       "es": "Una Distinción extremadamente rara, otorgada solo a los primeros habitantes de 'MyHordes'. Las drogas no son buenas."
@@ -1845,7 +1845,7 @@
       "es": "UFC"
     },
     "desc": {
-      "fr": "Prix d'honneur pour la participation à l'UFC!",
+      "fr": "Prix d’honneur pour la participation à l’UFC !",
       "en": "Honorary prize for participation in the UFC!",
       "de": "Ehrenpreis für die Teilnahme am UFC!",
       "es": "¡Premio honorífico por participación en el UFC!"
@@ -1857,13 +1857,13 @@
     "id": 104,
     "img": "pictos/r_ripflash.0945924d.gif",
     "name": {
-      "fr": "Sommes-nous toujours dans l'alpha?",
+      "fr": "Sommes-nous toujours dans l’alpha ?",
       "en": "Are we still in the Alpha?",
       "de": "Sind wir noch in der Alpha?",
       "es": "¿Ya salimos de la versión Alfa?"
     },
     "desc": {
-      "fr": "C'est une récompense extrêmement rare réservée aux premiers joueurs de MyHordes ayant vécu la fin avec un grand F.",
+      "fr": "C’est une récompense extrêmement rare réservée aux premiers joueurs de MyHordes ayant vécu la fin avec un grand F.",
       "en": "This is an extremely rare reward reserved for the first MyHordes players to experience the final with a capital F.",
       "de": "Dies ist eine äußerst seltene Belohnung, die den ersten MyHordes-Spielern vorbehalten ist, die das Finale mit großem F erlebt haben.",
       "es": "Esta es una Distinción extremadamente rara reservada a los primeros jugadores de MyHordes, quienes presenciaron el final, uno con F mayúscula."
@@ -1899,7 +1899,7 @@
       "es": "Habitante"
     },
     "desc": {
-      "fr": "Jours passés en tant qu'Habitant.",
+      "fr": "Jours passés en tant qu'Habitant(e).",
       "en": "Number of days spent as a regular Resident.",
       "de": "Anzahl der Tage, die du als Einwohner gespielt hast.",
       "es": "Días pasados ​​como un simple habitante."
@@ -1917,7 +1917,7 @@
       "es": "DdO - Ganador Excavador"
     },
     "desc": {
-      "fr": "Victoire en tant que Fouineur lors du Duel des Huit !",
+      "fr": "Victoire en tant que Fouineur lors du Duel des Huit !",
       "en": "Victory as a Scavenger during the Duel of Eights!",
       "de": "Auszeichnung für die Mitglieder der Buddler-Liga, die beim Duell der Achter gewonnen haben!",
       "es": "Distinción entregada a los miembros del pueblo Excavador que ganó el Duelo de Ocho."
@@ -1935,7 +1935,7 @@
       "es": "Duelo de los Ocho"
     },
     "desc": {
-      "fr": "Récompense honorifique pour une participation au Duel des Huit !",
+      "fr": "Récompense honorifique pour une participation au Duel des Huit !",
       "en": "Honorary reward for participating in the Duel of Eights!",
       "de": "Ehrenpreis für die Teilname am Duell der Achter Event!",
       "es": "¡Recompensa honorífica por participar al Duelo de los Ocho!"

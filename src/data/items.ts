@@ -6,13 +6,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 1,
     name: {
       [Lang.EN]: "Water Ration",
-      [Lang.FR]: "Ration d'eau",
+      [Lang.FR]: "Ration d’eau",
       [Lang.DE]: "Ration Wasser",
       [Lang.ES]: "Ración de agua"
     },
     description: {
       [Lang.EN]: "Drinking your water ration will quench your thirst when you're in the World Beyond. This will refresh you, and more importantly, your action points once per day.",
-      [Lang.FR]: "La gourde vous permet de vous désaltérer en dehors de la ville. L'eau permet de récupérer ses points d'action (1 fois par jour) et d'étancher la soif (pas de limitation par jour).",
+      [Lang.FR]: "La gourde vous permet de vous désaltérer en dehors de la ville. L’eau permet de récupérer vos points d’action (1 fois par jour) et d’étancher la soif (pas de limitation par jour).",
       [Lang.DE]: "Das Wasser gibt dir einmal pro Tag deine Aktionpunkte zurück oder löscht alternativ deinen Durst (unbegrenzt).",
       [Lang.ES]: "El agua te hace recuperar Puntos de Acción (1 vez al día) y calmará tu sed (sin limitaciones diarias)."
     },
@@ -104,7 +104,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The battery is a very useful item. However, sometimes they run down all too quickly...",
-      [Lang.FR]: "La Pile sert à plein de trucs. Mais ça se décharge parfois trop vite...",
+      [Lang.FR]: "Une pile sert à plein de trucs. Mais ça se décharge parfois trop vite…",
       [Lang.DE]: "Die Batterie ist für vieles nützlich. Allerdings ist sie auch ziemlich schnell leer ...",
       [Lang.ES]: "Sirve para muchas cosas, pero se descarga muy rápido..."
     },
@@ -131,7 +131,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "There is a picture on the can of a very appetising plate of beans ! Now you just need to find something to open it with...",
-      [Lang.FR]: "L'image imprimée sur la boite montre un plat de haricots très appétissants ! Mais il faudrait d'abord trouver un outil pour l'ouvrir…",
+      [Lang.FR]: "L’image imprimée sur la boîte montre un plat de haricots très appétissant ! Mais il faudrait d’abord trouver un outil pour l’ouvrir…",
       [Lang.DE]: "Auf dem vergilbtem Etikettenbild erkennst du ein leckeres Bohnengericht! Allerdings brauchst du ein Werkzeug, um die Dose öffnen zu können...",
       [Lang.ES]: "¡La etiqueta tiene una imagen de frijoles muy apetitosos! Pero primero hay que encontrar con qué abrirla..."
     },
@@ -193,13 +193,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 5,
     name: {
       [Lang.EN]: "Battery Launcher 1-ITF (loaded)",
-      [Lang.FR]: "Lance-Pile 1-PDTG (chargé)",
+      [Lang.FR]: "Lance-pile 1-PDTG (chargé)",
       [Lang.DE]: "Batteriewerfer 1-PDTG (geladen)",
       [Lang.ES]: "Lanzapilas 1-PDTG (cargado)"
     },
     description: {
       [Lang.EN]: "A little creative recycling of the resources at hand enables the Battery Launcher 1-ITF to use batteries as piercing projectiles.",
-      [Lang.FR]: "Imaginé avec les moyens du bord, le Lance-Pile 1-PDTG permet, par un savant recyclage, de transformer des piles en projectiles perforants.",
+      [Lang.FR]: "Imaginé avec les moyens du bord, le lance-pile 1-PDTG permet, par un savant recyclage, de transformer des piles en projectiles perforants.",
       [Lang.DE]: "Der Batteriewerfer 1-PDTG (geladen) wurde äußerst einfallsreich zusammengeschraubt. Dank einer virtuosen Recyclingprozedur ist er in der Lage, harmlose Batterien in mächtige Geschosse zu verwandeln.",
       [Lang.ES]: "Totalmente hecho a mano, el Lanzapilas 1-PDTG convierte las pilas en proyectiles perforadores."
     },
@@ -238,13 +238,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 6,
     name: {
       [Lang.EN]: "Taser",
-      [Lang.FR]: "Taser d'auto-défense",
+      [Lang.FR]: "Taser d’autodéfense",
       [Lang.DE]: "Taser",
       [Lang.ES]: "Táser de autodefensa"
     },
     description: {
       [Lang.EN]: "A handheld gadget which delivers a frightful electric shock into the victim's body. Not so effective when you consider that zombies don't feel pain... However, you can always hope to take out a limb or a vital organ.",
-      [Lang.FR]: "Un gadget de poing qui lâche une décharge électrique effroyable dans le corps de la victime. Pas très efficace quand on sait que les zombies ne craignent pas la douleur. Mais vous pouvez toujours espérer faire éclater un membre ou un organe vital avec cette décharge ?",
+      [Lang.FR]: "Un gadget de poing qui lâche une décharge électrique effroyable dans le corps de sa victime. Pas très efficace quand on sait que les zombies ne craignent pas la douleur. Mais vous pouvez toujours espérer faire éclater un membre ou un organe vital avec cette décharge ?",
       [Lang.DE]: "Der Taser ist eine kleine technische Spielerei, mit der man grässliche Elektrostöße in dem Körper seines Opfers jagen kann. Allerdings ist er nicht sehr effektiv, wenn man bedennkt dass den Zombies Schmerzen nichts ausmachen. Vielleicht gelingt es dir ja mit einem Stromstoß ein wichtiges Körperglied oder Organ zum Platzen zu bringen?",
       [Lang.ES]: "Un arma capaz de paralizar el cuerpo de la víctima con una terrible descarga eléctrica. No es muy eficaz sabiendo que los zombies no le temen al dolor. Pero siempre puedes intentar hacer colapsar un órgano vital con él."
     },
@@ -285,7 +285,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A formidable weapon, when filled correctly with fresh water.",
-      [Lang.FR]: "Une arme redoutable, pour peu qu'elle soit chargée correctement en eau pure.",
+      [Lang.FR]: "Une arme redoutable, pour peu qu’elle soit chargée correctement en eau pure.",
       [Lang.DE]: "Eine furchterregende Waffe, die nur noch etwas reines Wasser benötigt.",
       [Lang.ES]: "Un arma temible, pero le falta estar cargada con agua pura."
     },
@@ -360,7 +360,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "With this bad boy, you know there's going to be a wholesale zombie chop-fest. Know, however, that even though you may be victorious, you won't be entirely unscathed... This diabolical machine has been modified to work (somewhat incredibly) with a simple battery!",
-      [Lang.FR]: "Avec ça, vous allez faire un vrai massacre. Mais sachez qu'on en ressort peut-être victorieux mais pas tout à fait indemne... Cette machine infernale a été modifiée et fonctionne (chose incroyable) avec une simple pile !",
+      [Lang.FR]: "Avec ça, vous allez faire un vrai massacre. Sachez qu’on en ressort peut-être victorieux(se), mais pas tout à fait indemne… Cette machine infernale a été modifiée et fonctionne (chose incroyable) avec une simple pile !",
       [Lang.DE]: "Damit richtest du ein wahres Massaker an. Ob du das aber zu 100% unversehrt überstehst ist eine andere Frage... Diese umgebaute Höllenmaschine funktioniert - man glaubt es kaum - mit einer gewöhnlichen Batterie!",
       [Lang.ES]: "Con eso puedes darte el gusto de masacrar a tus atacantes. Recuerda que puedes salir victorioso pero no siempre ileso... Esta máquina infernal ha sido modificada y funciona (increíblemente) ¡con una sola pila!"
     },
@@ -487,7 +487,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Bizarrely enough, the screwdriver was invented to screw and unscrew screws. However, it also allows you to open cans and put certain objects back together. As a last resort, plant in someone's skull: it might just save your life...",
-      [Lang.FR]: "Le tournevis visse et dévisse, il vous permet de réparer des choses et à la limite, d'ouvrir des boîtes de conserve. En dernier ressort, plantez-le dans une tête : ça pourrait bien vous sauver la vie…",
+      [Lang.FR]: "Le tournevis visse et dévisse, il vous permet de réparer des choses et, à la limite, d’ouvrir des boîtes de conserve. En dernier ressort, plantez-le dans une tête : ça pourrait bien vous sauver la vie…",
       [Lang.DE]: "Um Schrauben festzudrehen oder zu lösen. Du kannst mit ihm etwas reparieren und zur Not auch eine Konservendose aufmachen. Wenn du ihn mit voller Wucht in einen Kopf rammst, kann er dir in Extremsituationen auch mal das Leben retten...",
       [Lang.ES]: "Sirve para reparar cosas, ¡ah! y también puedes abrir latas con él. Como último recurso, clávaselo en la cabeza de alguien, bien podría salvarte la vida..."
     },
@@ -534,13 +534,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 13,
     name: {
       [Lang.EN]: "Staff",
-      [Lang.FR]: "Grand Bâton Sec",
+      [Lang.FR]: "Grand bâton sec",
       [Lang.DE]: "Großer trockener Stock",
       [Lang.ES]: "Gran estaca"
     },
     description: {
       [Lang.EN]: "A big pointy stick. Pointy enough to skewer something, but it's fragile... Just pray it holds up!",
-      [Lang.FR]: "Le Grand Bâton Sec. Il est suffisamment pointu pour empaler quelque chose, mais pas vraiment très résistant… Priez simplement pour qu'il tienne le choc.",
+      [Lang.FR]: "Un grand bâton sec. Il est suffisamment pointu pour empaler quelque chose, mais pas vraiment très résistant… Priez simplement pour qu’il tienne le choc.",
       [Lang.DE]: "Ein ziemlich großer trockener Stock, mit dem man etwas aufspießen kann. Allerdings sieht er etwas zerbrechlich aus... bete, dass er den Stoß übersteht und nicht bricht.",
       [Lang.ES]: "Es suficientemente puntiagudo para atravesar lo que quieras, pero es frágil... Reza para que resista cuando la necesites."
     },
@@ -636,7 +636,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "In the beginning these were used to cut a path. It's the same here, although the vegetation here is vindictive and ominously noisy...",
-      [Lang.FR]: "Au départ on se frayait un chemin avec. Ici aussi c'est le cas, mais la végétation est très vindicative et sinistrement bruyante...",
+      [Lang.FR]: "Au départ, on se frayait un chemin avec. Ici aussi, c'est le cas, mais la végétation est très vindicative et sinistrement bruyante…",
       [Lang.DE]: "Wird für die Entfernung von Unkraut und Pflanzengeflecht benutzt. Das ist auch hier der Fall. Allerdings ist die \"Vegetation\" hier ziemlich rachsüchtig und laut...",
       [Lang.ES]: "Sirve para abrirse camino, solo que aquí los obstáculos pueden ser muy vengativos y siniestramente chillones..."
     },
@@ -681,7 +681,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Penknife [n.m.] : A small pocket knife with a blade that can be hidden for safety purposes. If you're the one carrying it, you should do likewise...",
-      [Lang.FR]: "Canif [n.m.] : petit couteau de poche dont la lame se replie. Son porteur se replie aussi généralement s'il est intelligent.",
+      [Lang.FR]: "Canif [n. m.] : petit couteau de poche dont la lame se replie. Son porteur se replie aussi généralement s’il est intelligent.",
       [Lang.DE]: "Taschenmesser [Substantiv, n]: Ein Taschenmesser ist ein Messer, dessen Klinge zum gefahrlosen Transport in den Griff eingeklappt werden kann. Wenn du schlau bist, lässt du es bei diesem Messer besser nicht drauf ankommen...",
       [Lang.ES]: "Según la RAE: Cuchillo cuya hoja puede doblarse sobre el mango para que el filo quede... blablabla... Alguien con sentido común sabrá que es algo peligroso."
     },
@@ -780,7 +780,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This small knife with a retractable blade is available in a very fetching candy-floss pink colour, which goes surpisingly well with the colour of the entrails of your living-dead friends. If it gets that far...",
-      [Lang.FR]: "Ce petit couteau à lame rétractable disponible en coloris mauve ou fushia s'accordera très bien avec la couleur des viscères de vos ennemis. Pour peu qu'il traverse.",
+      [Lang.FR]: "Ce petit couteau à lame rétractable disponible en coloris mauve ou fuchsia s’accordera très bien avec la couleur des viscères de vos ennemis. Pour peu qu’il traverse.",
       [Lang.DE]: "Dieses kleine kükengelbe Messer mit ausfahrbarer Klinge passt hervorragend zu der Eingeweidenfarbe deiner untoten Freunde. Vorausgesetzt du kommst so weit.",
       [Lang.ES]: "Con una fina lámina afilada retráctil, solo está disponible en \"amarillo patito\". Así los muertos vivientes no se podrán quejar del color cuando lo tengan clavado en el torso."
     },
@@ -828,7 +828,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A shopping trolley from Bullworths' market. Nobody really knows what it could be used for apart from putting things in an ill-advised downhill race (to hospital). Useful, but it doesn't work well in the sand.",
-      [Lang.FR]: "On l'appelle « Le Caddie ». Personne ne sait à quoi ça pouvait bien servir à part mettre des objets dedans, mais le nom inscrit dessus était rigolo. Bon, par contre, ça ne roule pas bien dans le sable.",
+      [Lang.FR]: "On l’appelle « Le Caddie ». Personne ne sait à quoi ça pouvait bien servir à part mettre des objets dedans, mais le nom inscrit dessus était rigolo. Bon, par contre, ça ne roule pas bien dans le sable.",
       [Lang.DE]: "Man nennt ihn auch \"Caddy\". Niemand weiß so recht, wozu er gut ist, außer um ein paar Gegenstände herumzufahren. Im Sand rollt er leider nicht ganz so gut.",
       [Lang.ES]: "Solo sirve para poner cosas dentro. Lo malo es que no rueda muy bien en la arena."
     },
@@ -858,7 +858,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Very appropriately named, it is ideal for opening cans. Unfortunately it is a bit too small to properly open up your hominoid chums in the desert.",
-      [Lang.FR]: "Il porte bien son nom, idéal pour les boîtes de conserve. Malheureusement, il est un peu petit pour ouvrir correctement vos camarades bipèdes dans le désert.",
+      [Lang.FR]: "Il porte bien son nom : idéal pour les boîtes de conserve. Malheureusement, il est un peu trop petit pour ouvrir correctement vos camarades bipèdes dans le désert.",
       [Lang.DE]: "Wie der Name schon sagt: Bestens dafür geeignet, um eine Konservendose aufzumachen. Leider ist er etwas zu klein, um auch deine zweibeinigen Kameraden in der Wüste korrekt zu \"öffnen\".",
       [Lang.ES]: "Su nombre lo dice todo. Desgraciadamente no servirá de mucho ante las amenazas que encontrarás en el desierto."
     },
@@ -910,7 +910,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's not a handbag, purse or murse! An incredibly practical invention which allows you to carry more essentials: chemical, biological, nuclear... you get the picture. It's very manly.",
-      [Lang.FR]: "Idéal pour vos randonnées entre amis, il vous permet de stocker plus de souvenirs : biologiques, nucléaires ou autres.",
+      [Lang.FR]: "Idéal pour vos randonnées entre amis, il vous permet de stocker plus de souvenirs : biologiques, nucléaires ou autres.",
       [Lang.DE]: "Diese Tasche eignet sich bestens für ausgedehnte Wanderungen unter Freunden, denn sie erlaubt dir, noch mehr Souvenirstücke jeglicher Art (biologische, nukleare, usw..) mitzunehmen.",
       [Lang.ES]: "Muy práctica para los paseos entre amigos, en ella puedes llevar más cosas útiles."
     },
@@ -943,7 +943,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "As the saying goes: Fire is a good servant but a bad master. Easy Baby - You're almost a fire hazard!",
-      [Lang.FR]: "Comme dit le dicton : on ne peut pas faire feu de tout bois. Faites le mentir...",
+      [Lang.FR]: "Comme dit le dicton : on ne peut pas faire feu de tout bois. Faites-le mentir…",
       [Lang.DE]: "Gib es ruhig zu: Die Zombies sind für dich schon immer Feuer und Flamme gewesen.",
       [Lang.ES]: "No es necesario explicarlo..."
     },
@@ -970,7 +970,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Relax, no big deal... this won't be the last one you'll take.",
-      [Lang.FR]: "Allez calmez-vous... Vous en verrez bien d'autres.",
+      [Lang.FR]: "Allez, calmez-vous… Vous en verrez bien d’autres.",
       [Lang.DE]: "Entspann dich... das wird nicht die letzte sein, die du brauchst.",
       [Lang.ES]: "Respira profundo, después te sentirás mejor."
     },
@@ -1014,13 +1014,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 24,
     name: {
       [Lang.EN]: "Rocking Chair",
-      [Lang.FR]: "Rocking Chair",
+      [Lang.FR]: "Rocking-chair",
       [Lang.DE]: "Schaukelstuhl",
       [Lang.ES]: "Mecedora"
     },
     description: {
       [Lang.EN]: "ZZzzzz... Creak... ZZzzzz... Creeeeak...",
-      [Lang.FR]: "ZZzzzz... Couinement... ZZzzzz... Couinement...",
+      [Lang.FR]: "ZZzzzz… Couinement… ZZzzzz… Couinement…",
       [Lang.DE]: "ZZzzzz... Knarr knarr... ZZzzzz... Knarr knarr...",
       [Lang.ES]: "ZZzzzz... Chillido... ZZzzzz... Chillido..."
     },
@@ -1047,7 +1047,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Most of the pages in this old tome are torn or stuck together from the humidity. It must be possible to read some of them though...",
-      [Lang.FR]: "Un vieux livre dont les pages sont pour la plupart déchirées ou collées entre elles par l'humidité. Il doit toutefois être possible d'en lire quelques unes...",
+      [Lang.FR]: "Un vieux livre, dont les pages sont pour la plupart déchirées ou collées entre elles par l’humidité. Il doit toutefois être possible d’en lire quelques-unes…",
       [Lang.DE]: "Ein altes Buch, dessen Seiten größtenteils zerrissen oder verklebt sind. Ein paar sind jedoch lesbar...",
       [Lang.ES]: "Un viejo libro cuyas páginas están rotas o pegadas entre ellas por la humedad. a veces es posible leer algo interesante entre ellas..."
     },
@@ -1085,7 +1085,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "ZZzzzz... Shhhhhh... ZZzzzz... Shhhhhh...",
-      [Lang.FR]: "ZZzzzz... Grincement... ZZzzzz... Grincement...",
+      [Lang.FR]: "ZZzzzz… Grincement… ZZzzzz… Grincement…",
       [Lang.DE]: "ZZzzzz ... Quietsch ... ZZzzzz ... Quietsch",
       [Lang.ES]: "No te importa saber con qué fue rellenado, lo que importa es que es suave."
     },
@@ -1127,7 +1127,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's a nice bedside lamp, but it won't work without a new battery...",
-      [Lang.FR]: "C'est une jolie lampe de chevet, mais elle ne fonctionnera pas sans une pile neuve...",
+      [Lang.FR]: "C’est une jolie lampe de chevet, mais elle ne fonctionnera pas sans une pile neuve…",
       [Lang.DE]: "Das ist eine hübsche Nachttischlampe. Allerdings brauchst du eine Batterie, um sie benutzen zu können...",
       [Lang.ES]: "Es muy bonita, pero no funcionará sin una pila..."
     },
@@ -1165,7 +1165,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This lets you cover up all the nastiness which now adorns your floor...",
-      [Lang.FR]: "Ça vous évitera de voir toutes ces choses horribles qui jonchent le sol de votre maison...",
+      [Lang.FR]: "Ça vous évitera de voir toutes ces choses horribles qui jonchent le sol de votre maison…",
       [Lang.DE]: "Leg ihn dir ins Wohnzimmer dann fallen dir all die grässlichen Dinge, die überall am Boden herum liegen nicht mehr so auf...",
       [Lang.ES]: "Servirá para esconder la suciedad que cubre el suelo de tu casa."
     },
@@ -1216,7 +1216,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A solid padlock and chain should secure the door... Now you just need to worry about the walls...",
-      [Lang.FR]: "Avec une bonne grosse chaîne et un cadenas on se sent rassuré pour la porte. Pas pour les murs...",
+      [Lang.FR]: "Avec une bonne grosse chaîne et un cadenas on se sent rassuré(e) pour la porte. Pas pour les murs…",
       [Lang.DE]: "Eine schwere Kette mit passendem Vorhängeschloss. Sie gibt dir ein beruhigendes Gefühl, wenn du mal nicht daheim bist. Für das Stadttor ist sie leider viel zu klein.",
       [Lang.ES]: "Con eso uno se siente más seguro en casa."
     },
@@ -1249,7 +1249,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It'll be nice to wipe your feet on something clean for a change.",
-      [Lang.FR]: "Ça vous changera d'essuyer vos chaussures sur quelque chose de propre pour une fois.",
+      [Lang.FR]: "Ça vous changera d’essuyer vos chaussures sur quelque chose de propre pour une fois.",
       [Lang.DE]: "Du trittst mal ausnahmsweise nicht auf Leichen rum. Ein gutes Gefühl.",
       [Lang.ES]: "Siempre es bueno limpiarse los zapatos antes de entrar, díselo a los zombies cuando vengan a visitarte."
     },
@@ -1309,7 +1309,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's a small engine of some sort, covered in splashes of burnt oil and other unidentified substances. However, it's pretty heavy.",
-      [Lang.FR]: "C'est un genre de petit moteur plein de traces d'huile brulée et matières calcinées indéfinissables. Par contre, il pèse son poids et il semble lui manquer pas mal de pièces…",
+      [Lang.FR]: "C’est un genre de petit moteur plein de traces d’huile brûlée et de matières calcinées indéfinissables. Par contre, il pèse son poids et il semble lui manquer pas mal de pièces…",
       [Lang.DE]: "Es handelt sich um einen kleinen Motor, der mit Ölspuren und undefinierbaren Brennresten verschmutzt ist und der schwer wie Blei ist.",
       [Lang.ES]: "Está lleno de aceite y suena a piezas sueltas cuando lo sacudes. Pesa."
     },
@@ -1360,7 +1360,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Some are rusty, some are covered in a greenish scum, but at least they're all still good for their intended purpose. More or less.",
-      [Lang.FR]: "Certaines pièces sont rouillées, d'autres sont couvertes de mousse verdâtre, mais elles ont toutes au moins le mérite de continuer à remplir leur rôle. Plus ou moins.",
+      [Lang.FR]: "Certaines pièces sont rouillées, d’autres sont couvertes de mousse verdâtre, mais elles ont toutes au moins le mérite de continuer à remplir leur rôle. Plus ou moins.",
       [Lang.DE]: "Ein paar Teile sind verrostet, andere von einem moosartigen Flaum überzogen... aber sie funktionieren noch halbwegs.",
       [Lang.ES]: "Algunas están oxidadas, otras están desgastadas, pero al menos cumplen con su misión."
     },
@@ -1387,7 +1387,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "OK, now we just need to find a butcher. Alternatively you could throw it at a zombie...",
-      [Lang.FR]: "Bon, il n'y a plus qu'à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie...",
+      [Lang.FR]: "Bon, il n’y a plus qu’à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie…",
       [Lang.DE]: "Sehr schön! Jetzt musst du nur noch einen Metzger finden. Nebenbei bemerkt: Du kannst es auch auf einen Zombie werfen...",
       [Lang.ES]: "Bueno, solo queda encontrar a un carnicero. Si te sirve, también puedes lanzarlo contra un zombie..."
     },
@@ -1447,7 +1447,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Great! Where is the nearest butcher ? Or, how about rolling it at a zombie...",
-      [Lang.FR]: "Bon, il n'y a plus qu'à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie...",
+      [Lang.FR]: "Bon, il n’y a plus qu’à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie…",
       [Lang.DE]: "Sehr schön! Jetzt musst du nur noch einen Metzger finden. Nebenbei bemerkt: Du kannst es auch auf einen Zombie werfen ...",
       [Lang.ES]: "Bueno, solo queda encontrar a un carnicero. Si te sirve, también puedes lanzarlo contra un zombie..."
     },
@@ -1507,7 +1507,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "OK, now we just need to find a butcher. Alternatively, you could throw it at a zombie...",
-      [Lang.FR]: "Bon, il n'y a plus qu'à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie...",
+      [Lang.FR]: "Bon, il n’y a plus qu’à trouver un boucher. Accessoirement, ça peut aussi se lancer sur un zombie…",
       [Lang.DE]: "Sehr schön! Jetzt musst du nur noch einen Metzger finden. Nebenbei bemerkt: Du kannst sie auch auf einen Zombie werfen...",
       [Lang.ES]: "Bueno, solo queda encontrar a un carnicero. Si te sirve, también puedes lanzarla contra un zombie..."
     },
@@ -1561,13 +1561,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 39,
     name: {
       [Lang.EN]: "Guard Dog",
-      [Lang.FR]: "Chien hargneux (alias Pepette)",
+      [Lang.FR]: "Chien hargneux (alias Pépette)",
       [Lang.DE]: "Bissiger Hund",
       [Lang.ES]: "Perro guardián"
     },
     description: {
       [Lang.EN]: "Man's best friend. You can choose whether he guards your house, saves you from a marauding zombie or ends up as tasty burgers...",
-      [Lang.FR]: "Le meilleur ami de l'homme. Au choix, il peut garder votre maison, finir chez le boucher ou vous sauver d'un zombie en lui sautant à la gorge...",
+      [Lang.FR]: "Le meilleur ami de l’Homme. Il peut au choix garder votre maison, finir chez le boucher ou vous sauver d’un zombie en lui sautant à la gorge…",
       [Lang.DE]: "Der beste Freund des Menschen. Du kannst ihn wahlweise dein Haus bewachen lassen, ihn auf Zombies hetzen oder dir ein paar leckere Steaks braten...",
       [Lang.ES]: "Mejor amigo del hombre. Puedes elegir si protege tu casa, te salva de un zombi merodeador o termina como sabrosas hamburguesas..."
     },
@@ -1630,7 +1630,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "He's really cute, makes your house more homely and can just about fight a zombie. And if you get really hungry...",
-      [Lang.FR]: "C'est mignon, ça fait joli chez soi et ça sait à peu près se battre contre un zombie. Et puis, si vous avez faim...",
+      [Lang.FR]: "C’est mignon, ça fait joli chez soi et ça sait à peu près se battre contre un zombie. Et puis, si vous avez faim…",
       [Lang.DE]: "Ist der knuddelig! Ein wahres Prachtstück für daheim, das dich im Notfall auch gegen Zombies verteidigt. Und wenn du mal Hunger hast ...",
       [Lang.ES]: "Acompaña muy bien en la casa y sabe más o menos pelear contra un zombie. Y si tienes hambre..."
     },
@@ -1696,7 +1696,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's green, it hisses and it bites. Drag it to the butcher for some snake steaks. Or you could pitch it at some zombies...",
-      [Lang.FR]: "C'est vert, ça mord et ça siffle. Il n'y a plus qu'à trouver un boucher pour se tailler un steak de reptile. Accessoirement, ça peut aussi se lancer sur un zombie...",
+      [Lang.FR]: "C’est vert, ça mord et ça siffle. Il n’y a plus qu’à trouver un boucher pour se tailler un steak de reptile. Accessoirement, ça peut aussi se lancer sur un zombie…",
       [Lang.DE]: "Sie ist grün, beißt und zischt. Du brauchst nur einen Metzger, dann kannst du dir ein paar Reptiliensteaks machen. Auf einen Zombie kannst du sie auch werfen...",
       [Lang.ES]: "Es verde, muerde y hace zzzt-zzzt. Solo falta encontrar a un carnicero que nos la rebane para la merienda. También puedes lanzarla sobre un zombie..."
     },
@@ -1756,7 +1756,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It vibrates, tickles, and titillates, making you forget all your worries for a little while (requires 1 battery).",
-      [Lang.FR]: "Il vibre, vous titille et vous chatouille et vous fait oublier tous vos soucis pendant quelques instants (nécessite 1 pile par utilisation).",
+      [Lang.FR]: "Il vibre, vous titille, vous chatouille, et vous fait oublier tous vos soucis pendant quelques instants (nécessite 1 pile par utilisation).",
       [Lang.DE]: "Er vibriert und kitzelt dich am ganzen Körper und lässt dich für einen Augenblick all deine Sorgen vergessen (benötigt 1 Batterie).",
       [Lang.ES]: "Vibra, hace cosquillas y te hace olvidar tus problemas por unos instantes (necesita 1 pila)."
     },
@@ -1799,7 +1799,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This drug is great, if you want to see the world through rose-tinted Ray Bans and don't mind occasional convulsions and drooling... Don't get addicted though...",
-      [Lang.FR]: "Cette drogue est idéale pour vous faire voir la vie en rose : plus de Fatigue au prix de seulement quelques convulsions et d'un peu de bave aux lèvres... Gare à l'accoutumance !",
+      [Lang.FR]: "Cette drogue est idéale pour vous faire voir la vie en rose : plus aucune fatigue, au simple prix de quelques convulsions et d’un peu de bave aux lèvres… Gare à l’accoutumance !",
       [Lang.DE]: "Mit dieser Droge siehst Du alles rosa: Du spürst keine Müdigkeit mehr und strotzt nur so vor Kraft! Das bisschen Herzrasen und der verstärkt auftretende Speichelfluss - geschenkt! Vorschicht: Bei übermäßiger Einnahme droht eine Abhängigkeit! Diese wundersamen Pillen füllen eure Aktivitätspunkte von 0 auf 6 wieder auf! Ein Teufelszeug! Leider kann man von den Pillen abhängig werden...",
       [Lang.ES]: "Ideal para hacerte ver la vida color de rosa: Ya no hay cansancio, pero te puede provocar algunas convulsiones con un poco de espuma en la boca... ¡Cuidado con la adicción!"
     },
@@ -1887,7 +1887,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are fairly sure that this wet, sticky thing can be eaten. Either way, it doesn't smell too bad and it's not moving.",
-      [Lang.FR]: "Vous êtes quasiment certain que cette chose molle et visqueuse peut se manger. En tous cas, ça ne sent pas mauvais et ça ne bouge pas.",
+      [Lang.FR]: "Vous êtes quasiment certain(e) que cette chose molle et visqueuse peut se manger. En tout cas, ça ne sent pas mauvais et ça ne bouge pas.",
       [Lang.DE]: "Du bist dir so gut wie sicher, dass man dieses weiche und glibbrige Etwas essen kann. Zumindest riecht es nicht sooo schlecht und es bewegt sich auch nicht.",
       [Lang.ES]: "Estás casi seguro de que esa cosa amarillenta pegada a un hueso se puede comer. En todo caso no huele mal."
     },
@@ -1922,7 +1922,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A large, thick camping groundsheet, but it's not exactly waterproof any more. Ideal if you want to spend the night under the stars (if you forget about the vermin, the zombies, diseases, storms and the cold). It significantly increases your chances of survival when camping. You must have the sheet on your person while camping to obtain this bonus.",
-      [Lang.FR]: "Une grande toile de tente solide mais plus très étanche. Idéal pour passer une bonne nuit dehors, à la belle étoile (si on fait abstraction de la vermine, des zombies, des maladies, des tempêtes et du froid). Elle augmente sensiblement vos chances de survie en cas de camping : vous devez la garder sur vous pour profiter de ce bonus.",
+      [Lang.FR]: "Une grande toile de tente, solide mais plus très étanche : idéale pour passer une bonne nuit dehors, à la belle étoile (si on fait abstraction de la vermine, des zombies, des maladies, des tempêtes et du froid). Elle augmente sensiblement vos chances de survie en cas de camping : vous devez la garder sur vous pour profiter de ce bonus.",
       [Lang.DE]: "Eine große, solide Zeltplane, die auch noch wasserdicht ist. Sie eignet sich bestens dazu die Löcher in deinem Hausdach zu schließen. ANMERKUNG: Dieser Gegenstand ist für die Verbesserung deines Hauses zwingend vorgeschrieben.",
       [Lang.ES]: "Una tela muy resistente e impermeable. Ideal para pasar la noche afuera (sin olvidar los bichos, zombies, enfermedades, tormentas y el frío). Aumenta tus posibilidades de sobrevivir al acampar, debes llevarla contigo para recibir el bonus."
     },
@@ -1955,7 +1955,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The ideal travel companion! Waterproof, reinforced shoulders, side pockets, gives you a massage while you walk, and has a nice chrome \"Desert Junkie\" logo.",
-      [Lang.FR]: "Le compagnon de voyage idéal ! Poches latérales, étanche, renforcé aux épaules, auto-massant pendant la marche et avec un joli logo \"Desert Addict\" chromé.",
+      [Lang.FR]: "Le compagnon de voyage idéal ! Poches latérales, étanche, renforcé aux épaules, automassant pendant la marche et avec un joli logo « Desert Addict » chromé.",
       [Lang.DE]: "Dein idealer Begleiter für unterwegs! Massage im Schulter- und Lendenbereich, zweistufig regulierbar und mit großen Seitentaschen. Ein hübsches Logo aus Chrom mit der Auffschrift \"Desert Addict\" verziert ihn zusätzlich.",
       [Lang.ES]: "¡El accesorio de viaje ideal! Bolsillos laterales, impermeable, ergonómica, masajea la espalda mientras caminas y lleva un bonito logo \"Man vs Wild\""
     },
@@ -1985,7 +1985,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Jerrycan holds multiple rations of unpurified water. To make the water drinkable, the town must have a building which can carry out water filtration.",
-      [Lang.FR]: "Le Jerrycan contient plusieurs rations d'eau non-potable (non-purifiée). Toutefois, il faut que la ville dispose du bâtiment de filtrage adapté pour en faire de l'eau potable.",
+      [Lang.FR]: "Ce jerrycan contient plusieurs rations d’eau non potable (non purifiée). Il faut que la ville dispose du bâtiment de filtrage adapté pour en faire de l’eau potable.",
       [Lang.DE]: "Der \"Jerrycan\" kann mehrere Rationen nicht-trinkbares Wasser aufnehmen. Sobald die Stadt über eine passende Filteranlage verfügt, kann dieses Wasser trinkbar gemacht werden.",
       [Lang.ES]: "Contiene varias raciones de agua no potable (sin purificar). Para eso es necesario que el pueblo tenga un edificio de filtrado de agua."
     },
@@ -2248,7 +2248,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Once upon a time, this gadget was the laughing stock of the DIY department. The epitome of uselessness. These days, (with the nozzle fitted to a Jerrycan) it becomes a formidable weapon which converts unpurified water into a jet of pure water vapour !",
-      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l'inutilité. Aujourd'hui, c'est une arme redoutable qui utilise de l'eau non-purifiée (l'embout s'adapte sur un jerrycan) pour la projeter sous forme de vapeur d'eau pure !",
+      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l’inutilité. Aujourd’hui, c’est une arme redoutable qui utilise de l’eau non purifiée (l’embout s’adapte sur un jerrycan) et la projette sous forme de vapeur d’eau pure !",
       [Lang.DE]: "Früher konntest du einem solchen Gegenstand gerade mal ein fades Lächeln abgewinnen. er war so sinnlos wie ein Kropf. Inzwischen hat sich diese Pumpe in eine gefürchtete Waffe verwandelt, um nicht gereinigtes Wasser auf Zombies zu versprühen (das Ansatzstück passt auf einen Kanister).",
       [Lang.ES]: "Nadie le daba importancia a esta cosa en las tiendas de bricolaje, considerada inútil. Hoy, es un arma muy eficaz. ¡Se enrosca a una cantimplora con agua no purificada y pulveriza agua pura!"
     },
@@ -2272,7 +2272,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It smells awful, and it has traces of mould on it, but you're in no position to be fussy. This bandage can be used to dress a wound.",
-      [Lang.FR]: "Ça sent mauvais, il y a des traces de moisissure, mais franchement, vous n'êtes pas en position de faire votre difficile. Ce bandage permet de panser une blessure.",
+      [Lang.FR]: "Ça sent mauvais, il y a des traces de moisissure, mais franchement, vous n’êtes pas en position de faire votre difficile. Ce bandage permet de panser une blessure.",
       [Lang.DE]: "Sie riecht schlecht und weist ein paar Schimmelspuren auf, aber jetzt mal ganz ehrlich: In dieser Lage kannst du nicht rumnörgeln. Mit der Bandage kannst du eine Wunde verbinden.",
       [Lang.ES]: "Huele mal y tiene manchas de moho, pero no estamos aquí para hacernos los difíciles. Te ayudará a cubrir tus heridas."
     },
@@ -2357,7 +2357,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Once upon a time, this gadget was the laughing stock of the DIY department. The epitome of uselessness. These days, (with the nozzle fitted to a Jerrycan) it becomes a formidable weapon which converts unpurified water into a jet of pure water vapour !",
-      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l'inutilité. Aujourd'hui, c'est une arme redoutable qui utilise de l'eau non-purifiée (l'embout s'adapte sur un jerrycan) pour la projeter sous forme de vapeur d'eau pure !",
+      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l’inutilité. Aujourd’hui, c’est une arme redoutable qui utilise de l’eau non purifiée (l’embout s’adapte sur un jerrycan) et la projette sous forme de vapeur d’eau pure !",
       [Lang.DE]: "Früher konntest du einem solchen Gegenstand gerade mal ein fades Lächeln abgewinnen. er war so sinnlos wie ein Kropf. Inzwischen hat sich diese Pumpe in eine gefürchtete Waffe verwandelt, um nicht gereinigtes Wasser auf Zombies zu versprühen (das Ansatzstück passt auf einen Kanister).",
       [Lang.ES]: "Nadie le daba importancia a esta cosa en las tiendas de bricolaje, considerada inútil. Hoy, es un arma muy eficaz. ¡Se enrosca a una cantimplora con agua no purificada y pulveriza agua pura!"
     },
@@ -2392,7 +2392,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This faulty projector can no longer be used for anything. However, the lens still seems relatively intact... unfortunately you have nothing to take it apart with...",
-      [Lang.FR]: "Ce rétroprojecteur défectueux ne peut plus être utilisé pour rien. Cependant, l'objectif semble encore relativement intact... Malheureusement vous n'avez rien pour le démonter...",
+      [Lang.FR]: "Ce vidéoprojecteur défectueux ne peut plus être utilisé pour quoi que ce soit. Cependant, l’objectif semble encore relativement intact… Malheureusement, vous n’avez rien pour le démonter…",
       [Lang.DE]: "Dieser defekte Videoprojektor ist zu nichts mehr zu gebrauchen. Die Linse sieht allerdings noch halbwegs intakt aus....nur hast du nichts, um sie zu entfernen...",
       [Lang.ES]: "Este proyector defectuoso ya no se puede utilizar para nada. Sin embargo, la lente todavía parece relativamente intacta... Desafortunadamente no tienes nada para desarmarla..."
     },
@@ -2435,7 +2435,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Boom !",
-      [Lang.FR]: "Boum !",
+      [Lang.FR]: "Boum !",
       [Lang.DE]: "Booom!",
       [Lang.ES]: "¡Bum!"
     },
@@ -2462,7 +2462,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Erm... It's probably best to forget you ate this and move on...",
-      [Lang.FR]: "Allez on oublie ce qu'on vient de manger et on passe à autre chose.",
+      [Lang.FR]: "Allez, on oublie ce qu’on vient de manger et on passe à autre chose.",
       [Lang.DE]: "Denk am besten gar nicht daran, was du soeben geschluckt hast und mach einfach weiter...",
       [Lang.ES]: "Trata de tragarla rápidamente sin pensar en lo que es... ¡Si te gusta, tienes un problema!"
     },
@@ -2528,7 +2528,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old plastic bag from the supermarket which can be transformed into a formidable weapon if you fill it with water...",
-      [Lang.FR]: "Un vieux sac plastique de supermarché qui peut se transformer en arme redoutable si vous le remplissez d'eau...",
+      [Lang.FR]: "Un vieux sac plastique de supermarché qui peut se transformer en arme redoutable si vous le remplissez d’eau…",
       [Lang.DE]: "Eine alte Plastiktüte aus dem Supermarkt. Wenn du sie mit Wasser füllst, verwandelt sie sich in eine gefürchtete Waffe...",
       [Lang.ES]: "Una vieja bolsa de supermercado que puedes convertir en un arma fatal si la llenas de agua..."
     },
@@ -2566,7 +2566,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A plastic bag, some explosives, and some water. It's home-made, but it's an enormously powerful weapon of mass destruction to throw into a zombie horde... Guaranteed carnage.",
-      [Lang.FR]: "Un sac plastique, de l'explosif et de l'eau. C'est artisanal, mais c'est surtout une arme de destruction massive d'une extrême puissance à jeter dans les hordes de zombies...",
+      [Lang.FR]: "Un sac plastique, de l’explosif et de l'eau. C’est artisanal, mais c’est surtout une arme de destruction massive d’une extrême puissance à jeter dans les hordes de zombies…",
       [Lang.DE]: "Aus einer Plastiktüte, Wasser und etwas Sprengstoff bastelst du dir eine Massenvernichtungswaffe, die du nur noch in eine Zombiehorde werfen brauchst. Gibt ein nettes Massaker.",
       [Lang.ES]: "Una bolsa de plástico llena de agua, amarrada a un explosivo. Ingenioso, ¿verdad? Esta es una verdadera arma de destrucción masiva contra las turbas de zombies."
     },
@@ -2601,7 +2601,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A plastic bag fitted with an explosive charge. It takes some doing, but is simple and effective. You just have to fill it up....",
-      [Lang.FR]: "Un sac plastique fixé à une charge explosive. Tout un programme, simple et efficace. Reste à le remplir...",
+      [Lang.FR]: "Un sac plastique fixé à une charge explosive. Tout un programme, simple et efficace. Reste à le remplir…",
       [Lang.DE]: "Eine Ladung Sprengstoff, die an eine Plastiktüte befestigt wurde - simpel und effektiv. Jetzt brauchst du nur noch Wasser...",
       [Lang.ES]: "Una bolsa amarrada a un explosivo. Simple y eficaz. Ahora solo queda llenarla de agua..."
     },
@@ -2636,7 +2636,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Now this thing is great fun, but it seems to be missing a belt and some other bits and bobs to get it going...",
-      [Lang.FR]: "Un outil hautement amusant, mais il semblerait qu'il manque une courroie et quelques babioles pour qu'elle fonctionne...",
+      [Lang.FR]: "Un outil hautement amusant, mais il semblerait qu’il manque une courroie et quelques babioles pour qu’il fonctionne…",
       [Lang.DE]: "Das ist ein richtig lustiges Spielzeug. Allerdings brauchst du noch einen Riemen und noch ein paar andere Kleinigkeiten, um sie zum Laufen zu bringen...",
       [Lang.ES]: "Una herramienta muy divertida, pero le faltan algunas piezas para que funcione..."
     },
@@ -2660,7 +2660,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This could be a good weapon. If only you had the missing parts to repair the gadget...",
-      [Lang.FR]: "Ça pourrait faire une bonne arme, si seulement vous aviez les pièces manquantes pour réparer ce gadget...",
+      [Lang.FR]: "Ce gadget pourrait devenir une bonne arme, si seulement vous aviez les pièces manquantes pour le réparer…",
       [Lang.DE]: "Das könnte eine gute Waffe ergeben, wenn du auch die fehlenden Teile auftreibst....",
       [Lang.ES]: "Sería una buena arma, si tuviese las piezas que le faltan..."
     },
@@ -2711,7 +2711,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A classic garden tool, it needs no power, but comes in kit form... If you want to use it, you just need to finish building it.",
-      [Lang.FR]: "Un outil de jardin classique, qui fonctionne sans énergie, mais qui est fourni en kit... Il faudrait finir le montage pour s'en servir.",
+      [Lang.FR]: "Un outil de jardin classique, qui fonctionne sans énergie, mais qui est fourni en kit… Il faudrait finir le montage pour s’en servir.",
       [Lang.DE]: "DAS klassische Gerät für die Gartenarbeit. Es funktioniert ohne Strom und ist in seine Einzelteile zerlegt...Du musst ihn zusammenbauen.",
       [Lang.ES]: "Una herramienta indispensable, funciona sin energía, pero requiere ser armada."
     },
@@ -2735,7 +2735,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A rather dirty copper pipe which doesn't seem to have any obvious application...",
-      [Lang.FR]: "Un tube en cuivre, un peu sale et dont l'utilité vous échappe…",
+      [Lang.FR]: "Un tube en cuivre, un peu sale et dont l’utilité vous échappe…",
       [Lang.DE]: "Ein schmutziges Rohr aus Kupfer, für das dir noch keine Verwendung einfällt...",
       [Lang.ES]: "¿Para qué podría servir...?"
     },
@@ -2762,7 +2762,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A big metal basket on wheels, which could be useful if you could link the wheels somehow... it appears to be missing an axel. Surely you can find something to do the job...",
-      [Lang.FR]: "Un genre de gros chariot métallique, mais l'un des essieux est manquant. Il faudrait quelque chose pour le remplacer...",
+      [Lang.FR]: "Un genre de gros chariot métallique, mais l’un des essieux est manquant. Il faudrait quelque chose pour le remplacer…",
       [Lang.DE]: "Eine Art Einkaufswagen aus Metall. Leider fehlt ihm eine Radachse. Du müsstest sie durch irgendetwas ersetzen...",
       [Lang.ES]: "Una especie de carrito metálico al que le falta un eje. Habría que repararlo..."
     },
@@ -2789,7 +2789,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This belt allows you to carry one additional item. In addition, it is particulary well designed in that it doesn't stop you from carrying an additional bag later on. Or... you can just pretend that you're Batman (Batarang not included).",
-      [Lang.FR]: "Cette ceinture vous permet de disposer d'un emplacement de sac à dos supplémentaire. De plus, elle est particulièrement bien conçue car elle ne vous empêchera pas de prendre un autre sac plus tard...",
+      [Lang.FR]: "Cette ceinture vous permet de disposer d’un emplacement de sac à dos supplémentaire. De plus, elle est particulièrement bien conçue car elle ne vous empêchera pas de porter un autre sac…",
       [Lang.DE]: "Mit diesem Gürtel kannst du einen weiteren Platz in deinem Rucksack freimachen. Außerdem ist der Gürtel äußerst ergonomisch entworfen worden, denn er gestattet dir, später noch eine weitere Tasche tragen zu können.",
       [Lang.ES]: "Te brinda un compartimento adicional junto a tu mochila. Otra ventaja: te deja las manos libres para llevar otro contenedor (mochila)."
     },
@@ -2813,7 +2813,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 70,
     name: {
       [Lang.EN]: "Twinoid 500mg",
-      [Lang.FR]: "Twinoïde 500mg",
+      [Lang.FR]: "Twinoïde 500 mg",
       [Lang.DE]: "Twinoid 500mg",
       [Lang.ES]: "Twinoid 500mg"
     },
@@ -2869,7 +2869,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old rusty metal chest that is covered in dents. Who knows what could be inside?",
-      [Lang.FR]: "Une vieille boîte métallique couverte de rouille et complètement cabossée. Qui sait ce qu'elle peut bien contenir ?",
+      [Lang.FR]: "Une vieille boîte métallique couverte de rouille et complètement cabossée. Qui sait ce qu’elle peut bien contenir ?",
       [Lang.DE]: "Eine komplett zerbeulte, alte rostige Kiste. Was könnte da wohl drin sein?",
       [Lang.ES]: "Una vieja caja metálica bastante oxidada y golpeada. ¿Qué podrá contener?"
     },
@@ -2903,7 +2903,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's properly heavy and definitely contains something of value... You just need to find something a bit more suitable than your teeth to open it.",
-      [Lang.FR]: "C'est particulièrement lourd et ça contient sûrement quelque chose de précieux... Reste à trouver un outil plus adapté que vos dents pour l'ouvrir.",
+      [Lang.FR]: "C’est particulièrement lourd et ça contient sûrement quelque chose de précieux… Reste à trouver un outil plus adapté que vos dents pour l’ouvrir.",
       [Lang.DE]: "Der Koffer ist wirklich schwer und enthält bestimmt etwas Wertvolles....Jetzt musst du nur noch das passende Werkzeug finden, denn mit deinen Zähnen bekommst du das nicht auf.",
       [Lang.ES]: "Pesa mucho y seguramente contiene algo precioso... Encuentra algo mejor que tus dientes para abrirlo."
     },
@@ -2947,7 +2947,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This old wooden toolbox must contain some useful bits and pieces...",
-      [Lang.FR]: "Cette vieille caisse en bois doit contenir des babioles utiles...",
+      [Lang.FR]: "Cette vieille caisse en bois doit contenir des babioles utiles…",
       [Lang.DE]: "Diese alte Holzkiste enthält sicher ein paar brauchbare Kleinigkeiten...",
       [Lang.ES]: "Esta vieja caja de madera seguramente contiene cosas útiles..."
     },
@@ -3020,7 +3020,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Why not relax a little by listening to some classic hits: The Cranberries - Zombie, Rob Zombie - Living Dead Girl or Kernkraft 400 - Zombie Nation...",
-      [Lang.FR]: "Accordez-vous un peu de détente en écoutant les derniers succès : Zombies IYA ou Peur Bleue Au Fond à Gauche.",
+      [Lang.FR]: "Accordez-vous un peu de détente en écoutant les derniers succès : « Zombies IYA » ou « Peur bleue au fond à gauche ».",
       [Lang.DE]: "Gönn dir etwas Entspannung und höre dir ein bisschen Musik an. Hmmm... Ne Maxi-CD mit \"Zombie Eaters\" von Faith No More befindet sich noch im CD-Fach.",
       [Lang.ES]: "Relájate un poco escuchando los últimos \"hits\" del momento: \"Zombie de mi corazón\" o \"El Baile del Zombie - Versión Remix\"."
     },
@@ -3038,13 +3038,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 76,
     name: {
       [Lang.EN]: "Pharmaceutical Products",
-      [Lang.FR]: "Produits Pharmaceutiques",
+      [Lang.FR]: "Produits pharmaceutiques",
       [Lang.DE]: "Pharmazeutische Substanz",
       [Lang.ES]: "Productos farmacéuticos"
     },
     description: {
       [Lang.EN]: "A small flask and some mysterious items wrapped in plastic. No idea what they could be for though... Maybe if you mix them with something else...",
-      [Lang.FR]: "Un petit flacon et des produits mystérieux emballés sous plastique. Aucune idée de ce à quoi ça peut bien servir… Peut-être qu'en le mélangeant avec un autre produit ?",
+      [Lang.FR]: "Un petit flacon et des produits mystérieux emballés sous plastique. Aucune idée de ce à quoi ça peut bien servir… Peut-être qu’en le mélangeant avec un autre produit ?",
       [Lang.DE]: "Ein paar geheimnisvolle Substanzen und ein kleines Fläschchen. Alles ist in Plastik eingepackt. Kein Plan, wozu du das gebrauchen kannst... Vielleicht kann man einige der Substanzen mit anderen Produkten mischen?",
       [Lang.ES]: "Un frasco con unas misteriosas bolitas dentro. No tienes idea de lo que son... ¿Y si las mezclas con otras cosas?"
     },
@@ -3072,7 +3072,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "These pieces of sheet metal are perfect for protecting your home... if you assemble them correctly.",
-      [Lang.FR]: "Des morceaux de tôle qui ne demandent qu'à servir de protection dans votre maison… Pour peu que vous les assembliez correctement.",
+      [Lang.FR]: "Des morceaux de tôle qui ne demandent qu’à servir de protection dans votre maison… Pour peu que vous les assembliez correctement.",
       [Lang.DE]: "Ein paar Blechplatten, die nur darauf warten, von dir daheim verbaut zu werden... Du musst sie nur noch korrekt zusammensetzen.",
       [Lang.ES]: "Bien podrían servir para reforzar las defensas de tu casa si los unes correctamente"
     },
@@ -3099,7 +3099,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A cocktail invented by someone called Chuck if you believe the label. A mixture of rum, red chilli peppers and whisky, with a pickled finger floating in the middle...",
-      [Lang.FR]: "Un cocktail inventé par un certain Joey si on en croit l'étiquette. Mélange de rhum, de piment rouge et de whiskey, avec un doigt mariné qui flotte entre deux eaux...",
+      [Lang.FR]: "Un cocktail inventé par un certain Joey, si on en croit l’étiquette : mélange de rhum, de piment rouge et de whisky, avec un doigt mariné qui flotte entre deux eaux…",
       [Lang.DE]: "Ein Cocktail, der Tote weckt und der von Chuck erfunden wurde (wenn man dem Etikett glaubt...). Man nehme einen guten Schuss Rum, etwas roten Chili, Whisky und einen marinierten Finger, der in einer Flüssigkeit schwimmt...",
       [Lang.ES]: "Un cóctel inventado por un tal Etilio según la etiqueta. Mezcla de ron, pisco, tequila, cachaza y chile picante, finamente decorado con un dedo flotando para darle un detalle exótico..."
     },
@@ -3145,7 +3145,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Who knows how this thermos has managed to stay warm for so long... In any case, it's strong coffee, REALLY strong coffee. It's clearly homemade, and not exactly a premium blend... Not for the faint-hearted!",
-      [Lang.FR]: "On se demande comment cette thermos a pu rester chaude aussi longtemps. Quoi qu'il en soit, elle contient suffisamment de café pour vous remettre en forme.",
+      [Lang.FR]: "On se demande comment cette thermos a pu rester chaude aussi longtemps. Quoi qu’il en soit, elle contient suffisamment de café pour vous remettre en forme.",
       [Lang.DE]: "Wie konnte diese Thermoskanne solange heiss bleiben?Das spielt jetzt keine Rolle,es ist jedenfalls starker Kaffee,SEHR starker Kaffe,der auf irgendeine Weise von jemandem gebrüht wurde.Nichts für kleine Mädchen!",
       [Lang.ES]: "Nos preguntamos cómo este termo pudo mantenerse caliente tanto tiempo. Sea como fuere, es un café fuerte, tan fuerte que parece haber sido preparado con mucha ira. ¡Estómagos frágiles, abstenerse!"
     },
@@ -3180,7 +3180,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The ultimate weapon to awaken the sleeping adventurer within you. Its unique filtration system allows you to make great coffee from the most surprising ingredients...",
-      [Lang.FR]: "L'arme absolue pour l'aventurier en vous. Son système de filtrage unique permet de fabriquer le meilleur café à partir d'ingrédients pour le moins… inattendus.",
+      [Lang.FR]: "L’arme absolue pour l’aventurier en vous. Son système de filtrage unique permet de fabriquer le meilleur café à partir d’ingrédients pour le moins… inattendus.",
       [Lang.DE]: "Das ultimative Gerät für den Abenteuerer, der in dir schlummert. Sein einzigartiges Filtersystem stellt den besten Kaffee her, den man mit den hier erhältlichen Zutaten brühen kann. Frag besser nicht nach....",
       [Lang.ES]: "Ideal para despertar al aventurero que hay en ti. Su sistema de filtrado te permite preparar un delicioso café a base de ingredientes... Insólitos. Nota: Debes estar en el pueblo para poder usarla."
     },
@@ -3204,7 +3204,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This cafetiere could be of great use to you, but unfortunately it has been dismantled...",
-      [Lang.FR]: "Cette cafetière pourrait vous être d'une très grande utilité, mais malheureusement elle est en pièces détachées.",
+      [Lang.FR]: "Cette cafetière pourrait vous être d’une très grande utilité, mais elle est malheureusement en pièces détachées.",
       [Lang.DE]: "Diese Kaffeemaschine könnte sehr nützlich sein, nur ist sie komplett zerlegt.",
       [Lang.ES]: "Podría ser de una gran utilidad, pero está desarmada."
     },
@@ -3231,7 +3231,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old circuit board probably from a radio or some other electronic gadget.",
-      [Lang.FR]: "Une vieille plaque probablement sortie d'un poste de radio ou d'un quelconque gadget électrique.",
+      [Lang.FR]: "Une vieille plaque probablement sortie d’un poste de radio ou d’un quelconque gadget électrique.",
       [Lang.DE]: "Eine alte elektronische Platine, die wahrscheinlich aus einem Radioempfänger oder aus einem sonstigen Gerät stammt.",
       [Lang.ES]: "Una vieja placa extraída de alguna radio o gadget electrónico."
     },
@@ -3252,13 +3252,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 83,
     name: {
       [Lang.EN]: "Citizen's Welcome Pack",
-      [Lang.FR]: "Affaires d'un citoyen",
+      [Lang.FR]: "Affaires d’un citoyen",
       [Lang.DE]: "Habseligkeiten eines Bürgers",
       [Lang.ES]: "Objetos de un habitante"
     },
     description: {
       [Lang.EN]: "This is a small box given to every citizen upon joining a community. A bit like a lucky bag, although you'll need more than luck to make it through the night...",
-      [Lang.FR]: "C'est le petit conteneur standard donné à tout citoyen qui arrive en ville. Un peu comme une pochette surprise, blague un peu dérisoire dans un monde sans perspective d'avenir.",
+      [Lang.FR]: "C’est le petit conteneur standard donné à tout citoyen qui arrive en ville. Un peu comme une pochette surprise, blague un peu dérisoire dans un monde sans perspective d’avenir.",
       [Lang.DE]: "Diese kleine Box enthält alles, was man so als neuer Bürger braucht! Sie ist wie eine Wundertüte oder eine Pralinenschachtel: Man weiß nie was man bekommt. Aber eigentlich ist sie'n Witz...",
       [Lang.ES]: "Es lo que recibe todo habitante cuando llega al pueblo. Es como una cajita de sorpresas."
     },
@@ -3311,13 +3311,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 84,
     name: {
       [Lang.EN]: "Hydratone 100mg",
-      [Lang.FR]: "Hydratone 100mg",
+      [Lang.FR]: "Hydratone 100 mg",
       [Lang.DE]: "Hydraton 100mg",
       [Lang.ES]: "Hydratone 100mg"
     },
     description: {
       [Lang.EN]: "Hydratone is pretty useful, it's a tablet which, a few minutes after ingestion, quenches your thirst. However, it does NOT relieve tiredness, and it does NOT restore action points.",
-      [Lang.FR]: "Pratique, l'Hydratone tient dans la poche et peut étancher votre soif quelques minutes après l'ingestion. Toutefois, elle ne retire PAS les effets de la fatigue et ne régénère PAS les points d'action.",
+      [Lang.FR]: "Pratique, l’Hydratone tient dans la poche et peut étancher votre soif quelques minutes après l’ingestion. Toutefois, elle ne retire PAS les effets de la fatigue et ne régénère PAS les points d’action.",
       [Lang.DE]: "Eine äußerst praktische Tablette, die du überall einstecken kannst. Kurz nach ihrer Einnahme verschwindet dein Durst. Trotzdem kann sie WEDER deine Erschöpfung lindern, NOCH gibt sie dir Aktionspunkte zurück.",
       [Lang.ES]: "Muy práctica, esta pastillita puede quitarte la sed. Sin embargo no quita el cansancio ni regenera tus Puntos de Acción."
     },
@@ -3388,13 +3388,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 85,
     name: {
       [Lang.EN]: "Radio Cassette Player (no battery)",
-      [Lang.FR]: "Radio K7 (éteint)",
+      [Lang.FR]: "Radio K7 (éteinte)",
       [Lang.DE]: "Kassettenradio (ohne Strom)",
       [Lang.ES]: "Radio casetera apagada"
     },
     description: {
       [Lang.EN]: "An old transistor radio with a Belle and Sebastian cassette stuck in it. The radio itself is useless as it doesn't pick anything up these days... It's always better to be able to listen to some good music at home than to listen to your neighbours' screams as they are devoured by zombies. You just need to find a battery for it...",
-      [Lang.FR]: "Un ancien transistor sans pile avec une cassette de blues dedans. La radio elle-même est inutile car on ne capte plus rien de nos jours.. Mais avoir un peu de musique chez soi pour couvrir les hurlements de ses voisins en train de se faire dévorer est toujours appréciable. Reste à trouver une pile.",
+      [Lang.FR]: "Un ancien transistor avec une cassette de blues dedans. La radio elle-même est inutile car on ne capte plus rien de nos jours… mais avoir un peu de musique chez soi pour couvrir les hurlements de ses voisins en train de se faire dévorer est toujours appréciable. Reste à trouver une pile.",
       [Lang.DE]: "Ein altes Transistorradio mit Kassettenfach. Es ist ein Blues-Klasette drin. Mit dem Radio wirst du nicht viel anfangen können, da du hier sowieso nichts empfängst, aber du kannst ein bisschen Musik hören. Das übertönt das Geschrei deiner Nachbarn... Jetzt brauchst du nur noch eine Batterie.",
       [Lang.ES]: "Un viejo aparato con un cassette de tangos en el interior. La radio no capta nada, pero sería mejor escuchar a Gardel que a un montón de gente haciéndose devorar. Solo queda encontrar una pila."
     },
@@ -3429,7 +3429,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old transistor radio with a Belle and Sebastian cassette stuck in it. The radio itself is useless as it doesn't pick anything up these days... It's always better to be able to listen to some good music at home than to listen to your neighbours screams as they are devoured by zombies. Better crank it up!",
-      [Lang.FR]: "Un ancien transistor avec une cassette de blues dedans. La radio elle-même est inutile car on ne capte plus rien de nos jours.. Mais avoir un peu de musique chez soi pour couvrir les hurlements de ses voisins en train de se faire dévorer est toujours appréciable.",
+      [Lang.FR]: "Un ancien transistor avec une cassette de blues dedans. La radio elle-même est inutile car on ne capte plus rien de nos jours… mais avoir un peu de musique chez soi pour couvrir les hurlements de ses voisins en train de se faire dévorer est toujours appréciable.",
       [Lang.DE]: "Ein altes Transistorradio mit Kassettenfach. Es ist ein Blues-Klasette drin. Mit dem Radio wirst du nicht viel anfangen können, da du hier sowieso nichts empfängst, aber du kannst ein bisschen Musik hören. Das übertönt das Geschrei deiner Nachbarn...",
       [Lang.ES]: "Un viejo aparato con un cassette de tangos en el interior. Siempre es preferible escuchar a Gardel que a un montón de gente haciéndose devorar."
     },
@@ -3453,7 +3453,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "When everything has gone to hell, take a small cyanide capsule, a large glass of water, and just wait for all to go away with a peaceful smile.",
-      [Lang.FR]: "Quand rien ne va plus, une petite capsule de cyanure, un grand verre d'eau et on attend que ça passe avec un sourire apaisé.",
+      [Lang.FR]: "Quand rien ne va plus, une petite capsule de cyanure, un grand verre d’eau, et on attend que ça passe avec un sourire apaisé.",
       [Lang.DE]: "Wenn wirklich gar nichts mehr geht, schluckst du diese Kapsel mit einem großen Glas Wasser. Danach einfach warten und sich mit einem zufriedenen Grinsen von dieser Welt verabschieden.",
       [Lang.ES]: "Cuando nada va bien, una capsulita de cianuro, un buen vaso de agua y a esperar con una sonrisa de alivio. :)"
     },
@@ -3490,7 +3490,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's a wooden door. A classic design, formerly white, but now covered in dirt. It's still useful though...",
-      [Lang.FR]: "C'est une porte en bois. Modèle classique, autrefois blanche, mais couverte de terre aujourd'hui. Ça pourra toujours servir…",
+      [Lang.FR]: "C’est une porte en bois. Modèle classique, autrefois blanche, mais couverte de terre aujourd’hui. Ça pourra toujours servir…",
       [Lang.DE]: "Eine alte Holztür. Das klassische Modell in weiß. Sie ist zwar total verdreckt, aber wer weiß, wozu du sie noch gebrauchen kannst...",
       [Lang.ES]: "Pues eso, una vieja puerta de madera... Podría ser útil."
     },
@@ -3532,7 +3532,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Well it's clearly a... uh... erm... vegetable? It's hard to say who would try to grow something like this but the main thing is that it seems edible. Or not.",
-      [Lang.FR]: "Un genre de… légume. Difficile à dire ce qui a essayé de pousser comme ça, mais le principal c'est que ça semble comestible. Ou pas.",
+      [Lang.FR]: "Un genre de… légume. Difficile de dire ce qui a essayé de pousser comme ça, mais le principal est que ça semble comestible. Ou pas.",
       [Lang.DE]: "Sieht wie Gemüse aus, allerdings wunderst du dich, wie es so krumm wachsen konnte. Wichtig ist, dass du es essen kannst – oder besser nicht?",
       [Lang.ES]: "Una especie de... verdura. Es difícil saber lo que es, no se parece a nada, pero lo importante es que es comestible. ¿O no?"
     },
@@ -3561,13 +3561,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 90,
     name: {
       [Lang.EN]: "Repair Kit (damaged)",
-      [Lang.FR]: "Kit de bricolage (abimé)",
+      [Lang.FR]: "Kit de bricolage (abîmé)",
       [Lang.DE]: "Reparaturset (kaputt)",
       [Lang.ES]: "Kit de herramientas en mal estado"
     },
     description: {
       [Lang.EN]: "This repair kit is damaged, it needs to be patched up in the workshop before it can be used again.",
-      [Lang.FR]: "Ce kit de réparation est abimé. Il faudrait le retaper un peu à l'atelier avant de pouvoir l'utiliser à nouveau.",
+      [Lang.FR]: "Ce kit de réparation est abîmé. Il faudrait le retaper un peu à l’atelier avant de pouvoir l’utiliser à nouveau.",
       [Lang.DE]: "Dieses Reparaturset ist kaputt. Du müsstest es in der Werkstatt reparieren, bevor du es wieder benutzen kannst.",
       [Lang.ES]: "Habría que darle unos martillazos en el taller para que pueda servir de nuevo."
     },
@@ -3591,7 +3591,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This metal box contains basically all the essentials you might need to put pretty much anything back together. Except your dead neighbours...",
-      [Lang.FR]: "Cette boîte en ferraille contient tout le nécessaire de base pour remettre en état à peu près n'importe quoi. Sauf vos voisins morts.",
+      [Lang.FR]: "Cette boîte en ferraille contient tout le nécessaire de base pour remettre en état à peu près n’importe quoi. Sauf vos voisins morts.",
       [Lang.DE]: "Diese Eisenkiste enthält alle wichtigen Werkzeuge und Materialien um so ziemlich alles zur reparieren... außer vielleicht deinen toten Nachbarn.",
       [Lang.ES]: "Esta caja de metal contiene todo lo necesario para reparar casi cualquier cosa... excepto a tus vecinos muertos."
     },
@@ -3634,7 +3634,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A water pistol is really effective against zombies! Unless it's empty, like this one...",
-      [Lang.FR]: "Un Pistolet à eau, c'est efficace contre les zombies ! Sauf quand il est vide, comme celui-ci...",
+      [Lang.FR]: "Un pistolet à eau, c’est efficace contre les zombies ! Sauf quand il est vide, comme celui-ci…",
       [Lang.DE]: "Eine Wasserpistole ist gegen Zombies äußerst wirksam! Es sei denn sie ist leer.",
       [Lang.ES]: "Tu primer arma letal cuando eras un niño... Solo falta llenarla con agua pura (la de una Ración de agua por ejemplo)."
     },
@@ -3672,7 +3672,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Aqua-Splash is a massively overpowered water gun, ideal for long walks in the World Beyond ! Not suitable for children under 8 years of age.",
-      [Lang.FR]: "L'Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l'Outre-Monde ! Ne convient pas à un enfant de moins 8 ans.",
+      [Lang.FR]: "L’Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l’Outre-Monde ! Ne convient pas à un enfant de moins de 8 ans.",
       [Lang.DE]: "Die Aqua-Splash-Kanone ist die Lieblingswaffe aller Wüstenwanderer! Nicht geeignet für Kinder unter 8 Jahren.",
       [Lang.ES]: "¡Un arma super poderosa en el Ultramundo! La etiqueta dice de 8 años a más."
     },
@@ -3711,7 +3711,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Aqua-Splash is a massively overpowered water gun, ideal for long walks in the World Beyond ! Not suitable for children under 8 years of age.",
-      [Lang.FR]: "L'Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l'Outre-Monde ! Ne convient pas à un enfant de moins 8 ans.",
+      [Lang.FR]: "L’Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l’Outre-Monde ! Ne convient pas à un enfant de moins de 8 ans.",
       [Lang.DE]: "Die Aqua-Splash-Kanone ist die Lieblingswaffe aller Wüstenwanderer! Nicht geeignet für Kinder unter 8 Jahren.",
       [Lang.ES]: "¡Un arma super poderosa en el Ultramundo! La etiqueta dice de 8 años a más."
     },
@@ -3750,7 +3750,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Aqua-Splash is a massively overpowered water gun, ideal for long walks in the World Beyond ! Not suitable for children under 8 years of age.",
-      [Lang.FR]: "L'Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l'Outre-Monde ! Ne convient pas à un enfant de moins 8 ans.",
+      [Lang.FR]: "L’Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l’Outre-Monde ! Ne convient pas à un enfant de moins de 8 ans.",
       [Lang.DE]: "Die Aqua-Splash-Kanone ist die Lieblingswaffe aller Wüstenwanderer! Nicht geeignet für Kinder unter 8 Jahren.",
       [Lang.ES]: "¡Un arma super poderosa en el Ultramundo! La etiqueta dice de 8 años a más."
     },
@@ -3824,7 +3824,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "With this bad boy, you know there's going to be a wholesale zombie chop-fest. Know, however, that even though you may be victorious, you won't be entirely unscathed... This diabolical machine has been modified to work (somewhat incredibly) with a simple battery!",
-      [Lang.FR]: "Avec ça, vous allez faire un vrai massacre. Mais sachez qu'on en ressort peut-être victorieux mais pas tout à fait indemne... Cette machine infernale a été modifiée et fonctionne (chose incroyable) avec une simple pile !",
+      [Lang.FR]: "Avec ça, vous allez faire un vrai massacre. Sachez qu’on en ressort peut-être victorieux(se), mais pas tout à fait indemne… Cette machine infernale a été modifiée et fonctionne (chose incroyable) avec une simple pile !",
       [Lang.DE]: "Damit richtest du ein wahres Massaker an. Ob du das aber zu 100% unversehrt überstehst ist eine andere Frage... Diese umgebaute Höllenmaschine funktioniert - man glaubt es kaum - mit einer gewöhnlichen Batterie!",
       [Lang.ES]: "Con eso puedes darte el gusto de masacrar a tus atacantes. Recuerda que puedes salir victorioso pero no siempre ileso... Esta máquina infernal ha sido modificada y funciona (increíblemente) ¡con una sola pila!"
     },
@@ -3853,13 +3853,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 98,
     name: {
       [Lang.EN]: "Battery Launcher 1-ITF (empty)",
-      [Lang.FR]: "Lance-Pile 1-PDTG (vide)",
+      [Lang.FR]: "Lance-pile 1-PDTG (vide)",
       [Lang.DE]: "Batteriewerfer 1-PDTG (entladen)",
       [Lang.ES]: "Lanzapilas 1-PDTG (vacío)"
     },
     description: {
       [Lang.EN]: "A little creative recycling of the resources at hand enables the Battery Launcher 1-ITF to use batteries as piercing projectiles.",
-      [Lang.FR]: "Imaginé avec les moyens du bord, le Lance-Pile 1-PDTG permet, par un savant recyclage, de transformer des piles en projectiles perforants.",
+      [Lang.FR]: "Imaginé avec les moyens du bord, le lance-pile 1-PDTG permet, par un savant recyclage, de transformer des piles en projectiles perforants.",
       [Lang.DE]: "Der Batteriewerfer 1-PDTG wurde äußerst einfallsreich zusammengeschraubt. Dank einer virtuosen Recyclingprozedur ist er in der Lage, harmlose Batterien in mächtige Geschosse zu verwandeln.",
       [Lang.ES]: "Imaginado con mucho ingenio, sirve para convertir una simple pila en un temible proyectil."
     },
@@ -3891,13 +3891,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 99,
     name: {
       [Lang.EN]: "Taser (incomplete)",
-      [Lang.FR]: "Taser d'auto-défense (éteint)",
+      [Lang.FR]: "Taser d’autodéfense (éteint)",
       [Lang.DE]: "Taser (ohne Strom)",
       [Lang.ES]: "Táser de autodefensa (apagado)"
     },
     description: {
       [Lang.EN]: "A handheld gadget which delivers a frightful electric shock into the victim's body. Not so effective when you consider that zombies don't feel pain... However, you can always hope to take out a limb or a vital organ.",
-      [Lang.FR]: "Un gadget de poing qui lâche une décharge électrique effroyable dans le corps de la victime. Pas très efficace quand on sait que les zombies ne craignent pas la douleur. Mais vous pouvez toujours espérer faire éclater un membre ou un organe vital avec cette décharge ?",
+      [Lang.FR]: "Un gadget de poing qui lâche une décharge électrique effroyable dans le corps de sa victime. Pas très efficace quand on sait que les zombies ne craignent pas la douleur. Mais vous pouvez toujours espérer faire éclater un membre ou un organe vital avec cette décharge ?",
       [Lang.DE]: "Der Taser ist eine kleine technische Spielerei, mit der man grässliche Elektrostöße in dem Körper seines Opfers jagen kann. Allerdings ist er nicht sehr effektiv, wenn man bedennkt dass den Zombies Schmerzen nichts ausmachen. Vielleicht gelingt es dir ja mit einem Stromstoß ein wichtiges Körperglied oder Organ zum Platzen zu bringen?",
       [Lang.ES]: "Un arma capaz de paralizar el cuerpo de la víctima con una terrible descarga eléctrica. No es muy eficaz sabiendo que los zombies no le temen al dolor. Pero siempre puedes intentar hacer colapsar un órgano vital con él."
     },
@@ -3932,7 +3932,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The military version of a gadget which builds muscle through bursts of electrical stimulation. It relieves tiredness and restores your action points, but causes massive trauma (even causing death in agonising pain).",
-      [Lang.FR]: "La version militaire d'un gadget pour se muscler à coups de décharges électriques. Il retire la fatigue et régénère vos points d'action, mais cause des lésions graves (voire vous fait mourir dans d'atroces souffrances).",
+      [Lang.FR]: "La version militaire d’un gadget pour se muscler à coups de décharges électriques. Il retire la fatigue et régénère vos points d’action, mais cause des lésions graves (voire vous fait mourir dans d’atroces souffrances).",
       [Lang.DE]: "Die militärische Ausführung eines 'body shapers', der dazu dient, seinen Körper mittels schwacher Stromstöße zu stählen. Er regeneriert deine Erschöpfung und gibt dir deine Aktionspunkte wieder. Allerdings verursacht er auch schwere Verletzungen und du kannst unter Umständen sogar qualvoll sterben...",
       [Lang.ES]: "La versión militar de un gagdet utilizado para ejercitarse con descargas eléctricas. Quita el cansancio y regenera los Puntos de Acción, pero puede causar lesiones graves (o incluso una muerte dolorosa)."
     },
@@ -3970,7 +3970,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The military version of a gadget which builds muscle through bursts of electrical stimulation. It relieves tiredness and restores your action points, but causes massive trauma (even causing death in agonising pain).",
-      [Lang.FR]: "La version militaire d'un gadget pour se muscler à coups de décharges électriques. Il retire la fatigue et régénère vos points d'action, mais cause des lésions graves (voire vous fait mourir dans d'atroces souffrances).",
+      [Lang.FR]: "La version militaire d’un gadget pour se muscler à coups de décharges électriques. Il retire la fatigue et régénère vos points d’action, mais cause des lésions graves (voire vous fait mourir dans d’atroces souffrances).",
       [Lang.DE]: "Die militärische Ausführung eines 'body shapers', der dazu dient, seinen Körper mittels schwacher Stromstöße zu stählen. Er regeneriert deine Erschöpfung und gibt dir deine Aktionspunkte wieder. Allerdings verursacht er auch schwere Verletzungen und du kannst unter Umständen sogar qualvoll sterben...",
       [Lang.ES]: "La versión militar de un gagdet utilizado para ejercitarse con descargas eléctricas. Quita el cansancio y regenera los Puntos de Acción, pero puede causar lesiones graves (o incluso una muerte dolorosa)."
     },
@@ -4017,7 +4017,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The military version of the Battery Launcher 1-ITF. Its massively powerful piston can launch a battery at a phenomenal speed and allow it to pierce pretty much anything. In short, this thing will make a hole the size of a fist in 2 zombies, if they're lined up right...",
-      [Lang.FR]: "La version militaire du Lance-Pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n'importe quelle matière. Cette version peut faire un trou gros comme un poing dans 2 zombies, s'ils sont alignés.",
+      [Lang.FR]: "La version militaire du lance-pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n’importe quelle matière. Cette arme peut faire un trou gros comme le poing dans 2 zombies, s’ils sont alignés.",
       [Lang.DE]: "Die militärische Ausführung des Batteriewerfers 1-PDTG. Sein übermächtiger Kolben ist in der Lage, eine Batterie derart schnell zu beschleunigen, dass sie fast jedes Material durchstößt. Das Gerät reißt faustgroße Löcher in bis zu zwei Zombies, vorausgesetzt sie stehen hintereinander.",
       [Lang.ES]: "La versión militar del lanza-pilas 1-PDTG. Su pistón ultrapoderoso puede disparar una pila con una velocidad fenomenal y perforar prácticamente cualquier material. Esta maquinilla puede hacer un agujero del tamaño de un puño en 2 zombies al mismo tiempo, si están alineados."
     },
@@ -4052,7 +4052,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The military version of the Battery Launcher 1-ITF. Its massively powerful piston can launch a battery at a phenomenal speed and allow it to pierce pretty much anything. In short, this thing will make a hole the size of a fist in 2 zombies, if they're lined up right...",
-      [Lang.FR]: "La version militaire du Lance-Pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n'importe quelle matière. Cette version peut faire un trou gros comme un poing dans 2 zombies, s'ils sont alignés.",
+      [Lang.FR]: "La version militaire du lance-pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n’importe quelle matière. Cette arme peut faire un trou gros comme le poing dans 2 zombies, s’ils sont alignés.",
       [Lang.DE]: "Die militärische Ausführung des Batteriewerfers 1-PDGT. Sein übermächtiger Kolben ist in der Lage ein Batterie derart schnell zu beschleunigen, dass sie fast jedes Material durchstößt. Das Gerät reißt faustgroße Löcher in bis zu zwei Zombies, vorausgesetzt sie stehen hintereinander.",
       [Lang.ES]: "La versión militar del lanza-pilas 1-PDTG. Su pistón ultrapoderoso puede disparar una pila con una velocidad fenomenal y perforar prácticamente cualquier material. Esta maquinilla puede hacer un agujero del tamaño de un puño en 2 zombies al mismo tiempo, si están alineados."
     },
@@ -4102,7 +4102,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The military version of the Battery Launcher 1-ITF. Its massively powerful piston can launch a battery at a phenomenal speed and allow it to pierce pretty much anything. In short, this thing will make a hole the size of a fist in 2 zombies, if they're lined up right...",
-      [Lang.FR]: "La version militaire du Lance-Pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n'importe quelle matière. Cette version peut faire un trou gros comme un poing dans 2 zombies, s'ils sont alignés.",
+      [Lang.FR]: "La version militaire du lance-pile 1-PDTG. Son piston surpuissant peut projeter une pile à une vitesse phénoménale et percer à peu près n’importe quelle matière. Cette arme peut faire un trou gros comme le poing dans 2 zombies, s’ils sont alignés.",
       [Lang.DE]: "Die militärische Ausführung des Batteriewerfers 1-PDTG. Sein übermächtiger Kolben ist in der Lage, eine Batterie derart schnell zu beschleunigen, dass sie fast jedes Material durchstößt. Das Gerät reißt faustgroße Löcher in bis zu zwei Zombies, vorausgesetzt sie stehen hintereinander.",
       [Lang.ES]: "La versión militar del lanza-pilas 1-PDTG. Su pistón ultrapoderoso puede disparar una pila con una velocidad fenomenal y perforar prácticamente cualquier material. Esta maquinilla puede hacer un agujero del tamaño de un puño en 2 zombies al mismo tiempo, si están alineados."
     },
@@ -4129,7 +4129,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The beacon lets you uncover all squares on the map adjacent to your current location.",
-      [Lang.FR]: "La balise « Radius » permet de dévoiler sur la carte toutes les zones environnant la zone dans laquelle vous vous trouvez.",
+      [Lang.FR]: "La balise « Radius » permet de dévoiler sur la carte toutes les zones environnant celle dans laquelle vous vous trouvez.",
       [Lang.DE]: "Der Zonenmarker 'Radius' zeigt dir auf der Karte alle Zonen an, die an deine aktuelle Position angrenzen.",
       [Lang.ES]: "Este instrumento te mostrará en el mapa todas las zonas que rodean el lugar donde te encuentras."
     },
@@ -4162,7 +4162,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The spy rocket allows you to gather information on distant zones. Once the rocket has landed, a transmitter is deployed which immediately relays the information.",
-      [Lang.FR]: "La Fusée Éclairante vous permet de réveler les informations d'une zone éloignée de la ville. Une fois retombée elle libère un petit emetteur qui transmet de suite les informations.",
+      [Lang.FR]: "La fusée éclairante vous permet de révéler une zone éloignée de la ville. Une fois retombée, elle libère un petit émetteur qui transmet tout de suite les informations.",
       [Lang.DE]: "Die Leuchtrakete ermöglicht dir Informationen über weit entfernte Zonen zu bekommen. Sobald die Rakete am Boden aufschlägt, wird ein kleiner Sender freigesetzt, der Informationen über die Umgebung sendet.",
       [Lang.ES]: "Este pequeñín te permitirá recoger información sobre zonas lejanas. Tan pronto como toca el suelo, cae un pequeño transmisor, que envía información del entorno."
     },
@@ -4192,7 +4192,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Once upon a time, this gadget was the laughing stock of the DIY department. The epitome of uselessness. These days, (with the nozzle fitted to a Jerrycan) it becomes a formidable weapon which converts unpurified water into a jet of pure water vapour !",
-      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l'inutilité. Aujourd'hui, c'est une arme redoutable qui utilise de l'eau non-purifiée (l'embout s'adapte sur un jerrycan) pour la projeter sous forme de vapeur d'eau pure !",
+      [Lang.FR]: "Avant, ce gadget faisait rire tout le monde au rayon bricolage. Summum de l’inutilité. Aujourd’hui, c’est une arme redoutable qui utilise de l’eau non purifiée (l’embout s’adapte sur un jerrycan) et la projette sous forme de vapeur d’eau pure !",
       [Lang.DE]: "Früher konntest du einem solchen Gegenstand gerade mal ein fades Lächeln abgewinnen. er war so sinnlos wie ein Kropf. Inzwischen hat sich diese Pumpe in eine gefürchtete Waffe verwandelt, um nicht gereinigtes Wasser auf Zombies zu versprühen (das Ansatzstück passt auf einen Kanister).",
       [Lang.ES]: "Nadie le daba importancia a esta cosa en las tiendas de bricolaje, considerada inútil. Hoy, es un arma muy eficaz. ¡Se enrosca a una cantimplora con agua no purificada y pulveriza agua pura!"
     },
@@ -4232,7 +4232,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A fairly normal chair, with a particularly brutal sounding Swedish name. You could hit people with it, but it works far better for the task it was designed for. Send it home Happy... send it home.",
-      [Lang.FR]: "Une banale chaise de fabrication suédoise. On peut taper des gens avec, mais ça fonctionnera mieux si c'est simplement rangé en sécurité chez soi…",
+      [Lang.FR]: "Une banale chaise de fabrication suédoise. On peut taper des gens avec, mais ça fonctionnera mieux si c’est simplement rangé en sécurité chez soi…",
       [Lang.DE]: "Ein schlichter Stuhl mit lustigem Namen aus schwedischer Herstellung. Man kann damit Leute vermöbeln, aber besser du stellst ihn dir ins Wohnzimmer...",
       [Lang.ES]: "Una simple silla con nombre raro, de fabricación sueca. Puedes usarla para defenderte, pero es más útil si la guardas en tu casa..."
     },
@@ -4281,7 +4281,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A handgun: A model P-22, reknowned[sic] for its reliability and precision. It's totally worthless without bullets though...",
-      [Lang.FR]: "Une arme de poing : le modèle P-22, très réputé pour sa fiabilité et sa grande précision. Mais ça ne sert strictement à rien sans munition...",
+      [Lang.FR]: "Une arme de poing : le modèle P-22, très réputé pour sa fiabilité et sa grande précision. Mais ça ne sert strictement à rien sans munitions…",
       [Lang.DE]: "Eine Faustfeuerwaffe vom Modelltyp P-22. Sie ist für ihre Treffgenauigkeit und Zuverlässigkeit berühmt. Ohne Munition kannst du damit aber überhaupt nichts anfangen...",
       [Lang.ES]: "El famoso modelo P-22, conocido por su fiabilidad y gran precisión. Pero no sirve de nada sin municiones..."
     },
@@ -4332,7 +4332,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A compact tool which can detonate a small explosive charge.",
-      [Lang.FR]: "Un dispositif compact qui peut faire exploser une petite charge d'explosif...",
+      [Lang.FR]: "Un dispositif compact qui peut faire exploser une petite charge d’explosif…",
       [Lang.DE]: "Ein kleiner, kompakter Zünder, mit dem man eine kleine Sprengladung explodieren lassen kann.",
       [Lang.ES]: "Un dispositivo que puede hacer volar una pequeña carga de explosivos..."
     },
@@ -4359,7 +4359,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A big bag of reasonable quality cement... Once it is mixed with water, it dries quickly into super strong concrete!",
-      [Lang.FR]: "Un gros sac de ciment de qualité très moyenne… Une fois dilué dans de l'eau, ça sèche rapidement pour donner du béton particulièrement résistant !",
+      [Lang.FR]: "Un gros sac de ciment de qualité très moyenne… Une fois dilué dans de l’eau, ça sèche rapidement pour donner du béton particulièrement résistant !",
       [Lang.DE]: "Ein großer Zementsack von mittelmäßiger Qualität... Wenn du den Zement in Wasser auflöst trocknet er ziemlich schnell und du erhälst einen besonders festen Beton, den du für allerhand Konstruktionen verwenden kannst!",
       [Lang.ES]: "Al mezclarlo con agua, se endurece rápidamente y se hace muy resistente."
     },
@@ -4386,7 +4386,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "These don't look anything like bricks, but they are made of reinforced concrete, and can be used to improve defences... Worst-case scenario, lob them at some zombies – it'll be like the Tiananmen Square demonstrations. With less tanks. And zombies.",
-      [Lang.FR]: "Ça ne ressemble pas le moins du monde à des briques, mais c'est en béton armé et ça doit pouvoir servir de défenses chez soi… Au pire, jetez-les sur des zombies, ça sera un peu comme une manifestation.",
+      [Lang.FR]: "Ça ne ressemble pas le moins du monde à des briques, mais c’est en béton armé et ça doit pouvoir servir de défenses chez soi… Au pire, jetez-les sur des zombies, ça sera un peu comme une manifestation.",
       [Lang.DE]: "Sie ähneln in keinster Weise Bauziegeln, aber es handelt sich um Stahlbeton, welchen du sicherlich für die Verbesserung der Verteidigung deines Hauses verwenden kannst... Schlimmstenfalls kannst du sie auch auf ein paar Zombies werfen, so wie bei einer Demo.",
       [Lang.ES]: "Hormigón armado. Puede servir para reforzar las defensas de tu casa... o para ser lanzado sobre un zombie."
     },
@@ -4427,7 +4427,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The label has been completely destroyed, and most of the tablets are mouldy. Nonetheless you manage to find some that are still edible... ish. Are you sure you're sick enough to justify swallowing them though?",
-      [Lang.FR]: "Une boîte de médicaments dont l'étiquette est complètement effacée... Les cachets dedans sont pour la plupart moisis, mais vous en trouver quelques uns qui soient encore \"consommables\". Mais êtes-vous suffisamment mal pour pouvoir avaler ça ?",
+      [Lang.FR]: "Une boîte de médicaments dont l’étiquette est complètement effacée… Même si les cachets qu’elle contient sont pour la plupart moisis, vous en trouvez quelques-uns qui sont encore « consommables ». Mais êtes-vous suffisamment mal pour vouloir avaler ça ?",
       [Lang.DE]: "Eine Medikamentenschachtel, dessen Etikett abgerissen wurde... Die darin eingepackten Pillen sind größtenteils verschimmelt. Allerdings findest du welche, die noch einigermaßen \"genießbar\" sind. Um das zu schlucken, muss es dir schon wirklich schlecht gehen...",
       [Lang.ES]: "Una caja de medicinas con una etiqueta borrosa... Las pastillas que tiene dentro están enmohecidas, pero te parece que algunas no están tan mal. ¿Realmente piensas tragar eso?"
     },
@@ -4494,13 +4494,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 115,
     name: {
       [Lang.EN]: "Paracetoid 7g",
-      [Lang.FR]: "Paracétoïde 7g",
+      [Lang.FR]: "Paracétoïde 7 g",
       [Lang.DE]: "Paracetoid 7g",
       [Lang.ES]: "Paracetoide 7g"
     },
     description: {
       [Lang.EN]: "A powerful antibiotic capable of dealing with any infection. The label states, \"This medication may occasionally cause unwanted side-effects including acne, vomiting, convulsions and violent death\".",
-      [Lang.FR]: "Un antipyrétique puissant capable d'enrayer n'importe quelle infection. La notice précise : « ce médicament peut parfois provoquer quelques effets secondaires gênants (acné, vomissements, convulsions et mort violente) ».",
+      [Lang.FR]: "Un antipyrétique puissant capable d’enrayer n’importe quelle infection. La notice précise : « ce médicament peut parfois provoquer quelques effets secondaires gênants (acné, vomissements, convulsions et mort violente) ».",
       [Lang.DE]: "Ein starkes Antibiotikum, das jede Infektion platt macht. Auf dem Beipackzettel steht: \"Dieses Medikament kann manchmal unerwünschte und unberechenbare Nebenwirkugen hervorrufen (Akne, Erbrechen, Krämpfe und Herzstillstand)\".",
       [Lang.ES]: "Un potente antibiótico capaz de eliminar cualquier infección. La caja dice: «Este medicamento puede provocar efectos secundarios (acné, manchas en la piel, una muerte violenta, entre otros)»."
     },
@@ -4550,7 +4550,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The label on this bag of weedkiller implies that it is also edible when added to milk. What are you worried about ?",
-      [Lang.FR]: "L'étiquette collée sur ce sac de désherbant laisse entendre que le produit est également comestible s'il est mélangé avec du lait. Vous avez comme un doute...",
+      [Lang.FR]: "L’étiquette collée sur ce sac de désherbant laisse entendre que le produit est également comestible s’il est mélangé à du lait. Vous avez comme un doute…",
       [Lang.DE]: "Das auf den Sack geklebte Etikett besagt, dass das Produkt genießbar sei wenn man es in Milch auflöst. Ein leichter Zweifel befällt dich...",
       [Lang.ES]: "La etiqueta que lleva pegada hace pensar que este producto es comestible si se mezcla con leche. A ti te da ciertas dudas..."
     },
@@ -4592,7 +4592,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "There's an abominable stench of mould and rotting flesh coming from this box... but you are almost certain that there is something edible inside. At least you hope so...",
-      [Lang.FR]: "Une odeur abominable de moisi et de charogne émane de cette caisse... Mais vous êtes presque sûr(e) qu'elle contient un petit quelque chose de comestible. Du moins vous espérez.",
+      [Lang.FR]: "Une odeur abominable de moisi et de charogne émane de cette caisse… Mais vous êtes presque sûr(e) qu’elle contient un petit quelque chose de comestible. Du moins vous l’espérez.",
       [Lang.DE]: "Ein unerträglicher Verwesungsgestank kitzelt deine Nase als du die Kiste anfasst. Du bist dir fast sicher, dass sie etwas Essbares enthält. Du hoffst es zumindest.",
       [Lang.ES]: "Un horrible olor a comida descompuesta sale de esa caja... Pero estás casi seguro de que aún queda algo comestible..."
     },
@@ -4704,7 +4704,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old, greasy paper bag which must contain something to eat... It does smell horrific though...",
-      [Lang.FR]: "Un vieux sac tout graisseux en papier qui doit bien contenir quelque chose à manger… Notez qu'il sent mauvais.",
+      [Lang.FR]: "Un vieux sac en papier tout graisseux qui doit bien contenir quelque chose à manger… Notez qu’il sent mauvais.",
       [Lang.DE]: "Eine fettverschmierte alte Papiertüte, in der wohl irgendetwas zum Essen drin ist... Sie riecht aber schlecht.",
       [Lang.ES]: "Una vieja bolsa de papel con restos de comida enmohecida y maloliente..."
     },
@@ -4778,7 +4778,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The crisps are soft and taste like dry paper, but let's not be fussy... a meal is a meal.",
-      [Lang.FR]: "Les chips de ce paquet sont molles et ont un goût de papier séché, mais on ne va pas faire le difficile... Un repas est un repas.",
+      [Lang.FR]: "Les chips de ce paquet sont molles et ont un goût de papier séché, mais on ne va pas faire le difficile… Un repas est un repas.",
       [Lang.DE]: "Die Kartoffelchips sind total weich und schmecken nach trockenem Papier. Du hast aber keine Wahl: Essen ist Essen.",
       [Lang.ES]: "Han perdido su textura crujiente y parecen más pedazos de cartón húmedo, pero no vas a hacerte el difícil... Comida es comida."
     },
@@ -4813,7 +4813,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A chocolate and vanilla cake wrapped in plastic. If you shake the packet, it seems like something has liquified inside...",
-      [Lang.FR]: "Une pâtisserie sous plastique : chocolat-vanille. Si vous agitez l'emballage, vous avez l'impression que quelque chose s'est liquéfié là-dedans...",
+      [Lang.FR]: "Une pâtisserie sous plastique : chocolat-vanille. Si vous agitez l’emballage, vous avez l’impression que quelque chose s’est liquéfié là-dedans…",
       [Lang.DE]: "Ein leckeres in Alupapier eingepacktes Gebäck. Als Geschmack wird \"Vanille-Schoko\" angegeben. Wenn du es schüttelst hört es sich an, als ob da auch eine Flüssigkeit drin wäre...",
       [Lang.ES]: "La bolsita de plástico está inflada, ¿estará tan descompuesto que ya emana gases...?"
     },
@@ -4848,7 +4848,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A fistful of dried chewing gum. Theoretically, this should be chewed, but not swallowed. However, in this hole, you're in no position to be picky!",
-      [Lang.FR]: "Une pleine poignée de chewing-gums tout séchés. En théorie, ça se mâche, mais ça ne s'avale pas. Seulement, dans cet enfer, vous n'êtes pas en position de faire le ou la difficile...",
+      [Lang.FR]: "Une pleine poignée de chewing-gums tout séchés. En théorie, ça se mâche, mais ça ne s'avale pas. Seulement, dans cet enfer, vous n'êtes pas en position de faire la ou le difficile...",
       [Lang.DE]: "Eine handvoll staubtrockener Kaugummis. Normalerweise werden sie gekaut und nicht geschluckt, aber du solltest besser nicht rumnörgeln ... viel anderes gibt es nicht.",
       [Lang.ES]: "Un puñado de chicles duros como piedras. En teoría deben poder masticarse aún, pero no tragarse. Piensa que en esta situación no estamos para lujos..."
     },
@@ -4883,7 +4883,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "They're dry and even look stale. You'd give anything to get rid of the taste now...",
-      [Lang.FR]: "C'est sec et ça a un aspect rassi. Vous donneriez n'importe quoi pour faire passer le gout de ces biscuits…",
+      [Lang.FR]: "C’est sec et ça a un aspect rassis. Vous donneriez n’importe quoi pour faire passer le goût de ces biscuits…",
       [Lang.DE]: "Sie sehen trocken aus. Was würdest du nicht alles geben, um diese Kekse nicht schmecken zu müssen...",
       [Lang.ES]: "Tiene además manchas verdes muy oscuras y están algo ácidas. Afortunadamente son de la marca que solías comer de niño..."
     },
@@ -4918,7 +4918,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Two chicken wings that someone started eating then threw away... Hmmm...",
-      [Lang.FR]: "Deux ailerons de poulet que quelqu'un a déja commencé à manger avant de les jeter… Hmmm …",
+      [Lang.FR]: "Deux ailerons de poulet que quelqu'un a déjà commencé à manger avant de les jeter… Hmmm…",
       [Lang.DE]: "Zwei Hähnchenflügel, die schon jemand vor dir angebissen hat, bevor er sie weggeworfen hat... Hmmm...",
       [Lang.ES]: "Alguien les dio un mordisco y decidió tirarlas... Hmmm…"
     },
@@ -4947,13 +4947,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 124,
     name: {
       [Lang.EN]: "Out-of-Date Jaffa Cakes",
-      [Lang.FR]: "Pim's périmé",
+      [Lang.FR]: "Pim’s périmé",
       [Lang.DE]: "Abgelaufene Pim's Kekse",
       [Lang.ES]: "Chocolate vencido"
     },
     description: {
       [Lang.EN]: "A handful of biscuits filled with jam... of some description... maybe some kind of fruit. It tastes kinda meaty though.",
-      [Lang.FR]: "Une poignée de biscuits fourrés à la confiture de… en fait vous l'ignorez… Peut-être un fruit. Mais ça a un gout de viande maintenant.",
+      [Lang.FR]: "Une poignée de biscuits fourrés à la confiture de… en fait vous l’ignorez… Peut-être un fruit. Mais ça a un goût de viande maintenant.",
       [Lang.DE]: "Eine Handvoll Kekse, die mit ... schwer zu sagen, was es ist... gefüllt sind.",
       [Lang.ES]: "Lleva en la etiqueta el logotipo de España 82. Aunque su olor te pique la nariz, un chocolate aquí es un manjar..."
     },
@@ -4988,7 +4988,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A really strong-smelling tart... To be avoided as a rule, but in this case you just think nice thoughts and tuck in.",
-      [Lang.FR]: "Une tartelette qui sent vraiment fort… Pensez à quelque chose d'agréable pendant que vous l'avalerez.",
+      [Lang.FR]: "Une tartelette qui sent vraiment fort… Pensez à quelque chose d’agréable pendant que vous l’avalerez.",
       [Lang.DE]: "Ein streng riechendes Törtchen... Denk einfach an etwas Leckeres.",
       [Lang.ES]: "Este postre barato ni siquiera tuvo buen sabor estando fresco... Hoy su olor y su aspecto son aún más desagradables."
     },
@@ -5058,7 +5058,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Despite years spent in the desert, these chinese noodles still look and taste exactly the same.",
-      [Lang.FR]: "Malgré les années passées dans le désert, ces nouilles chinoises ont toujours le même gout et le même aspect.",
+      [Lang.FR]: "Malgré les années passées dans le désert, ces nouilles chinoises ont toujours le même goût et le même aspect.",
       [Lang.DE]: "Trotz all der Jahre, die sie wahrscheinlich schon in dieser Wüste liegen, haben diese Nudeln ihr Aussehen und ihren Geschmack behalten. Erstaunlich.",
       [Lang.ES]: "A pesar del tiempo, este platillo ha mantenido su aspecto, sabor y textura. ¡No cabe duda, la cocina china es la mejor!"
     },
@@ -5090,13 +5090,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 128,
     name: {
       [Lang.EN]: "Strong Spices",
-      [Lang.FR]: "Epices fortes",
+      [Lang.FR]: "Épices fortes",
       [Lang.DE]: "Starke Gewürze",
       [Lang.ES]: "Salsa picante"
     },
     description: {
       [Lang.EN]: "A small sachet of mixed spices...",
-      [Lang.FR]: "Un petit sachet d'épices...",
+      [Lang.FR]: "Un petit sachet d’épices…",
       [Lang.DE]: "Ein Säckchen mit starken Gewürzen ...",
       [Lang.ES]: "¡Nadie puede vivir sin esto!"
     },
@@ -5123,7 +5123,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Heavily seasoned chinese noodles! This makes a pleasant change from eating things that are decomposing.",
-      [Lang.FR]: "Des nouilles copieusement assaisonnées ! Hmm, ça va vous changer de vos repas à base de chose en décomposition.",
+      [Lang.FR]: "Des nouilles copieusement assaisonnées ! Hmm, ça va vous changer de vos repas à base de chose en décomposition.",
       [Lang.DE]: "Richtig gut gewürzte chinesische Nudeln! Das ist mal'ne Abwechslung von dem sonstigen verschimmelten Fraß.",
       [Lang.ES]: "Mmmmm ¡La comida descompuesta es para los pobres!"
     },
@@ -5199,7 +5199,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The box contains a game... probably !",
-      [Lang.FR]: "Cette boîte contient un jeu quelconque... Chic. Une surprise.",
+      [Lang.FR]: "Cette boîte contient un jeu quelconque… Chic. Une surprise.",
       [Lang.DE]: "Ein altes Spiel welches du noch nicht kennst. Wow!",
       [Lang.ES]: "Te servirá para entretenerte en medio de tanta desgracia, ¡claro que sí!"
     },
@@ -5243,7 +5243,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A formidable weapon, but it needs a few more parts to get it working...",
-      [Lang.FR]: "Une arme redoutable, mais il manque quelques morceaux pour qu'elle soit fonctionnelle...",
+      [Lang.FR]: "Une arme redoutable, mais il manque quelques morceaux pour qu’elle soit fonctionnelle…",
       [Lang.DE]: "Eine furchterregende Waffe, der nur ein paar Teile fehlen...",
       [Lang.ES]: "Un arma temible, pero le faltan algunas piezas para que funcione..."
     },
@@ -5267,7 +5267,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It vibrates, tickles, and titillates, making you forget all your worries for a little while (requires 1 battery).",
-      [Lang.FR]: "Il vibre, vous titille et vous chatouille et vous fait oublier tous vos soucis pendant quelques instants (nécessite 1 pile par utilisation).",
+      [Lang.FR]: "Il vibre, vous titille, vous chatouille, et vous fait oublier tous vos soucis pendant quelques instants (nécessite 1 pile par utilisation).",
       [Lang.DE]: "Er vibriert und kitzelt dich am ganzen Körper und lässt dich für einen Augenblick all deine Sorgen vergessen (benötigt 1 Batterie).",
       [Lang.ES]: "Vibra, hace cosquillas y te hace olvidar tus problemas por unos instantes (necesita 1 pila)."
     },
@@ -5305,7 +5305,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A bone still with some flesh on it... strange. It still seems fresh too. Maybe it's from an animal that was killed during the night...",
-      [Lang.FR]: "Un os avec encore un peu de viande autour… Bizarre. Ça a l'air encore frais en plus. Peut-être un animal tué pendant la nuit ?",
+      [Lang.FR]: "Un os avec encore un peu de viande autour… Bizarre. Ça a l’air encore frais en plus. Peut-être un animal tué pendant la nuit ?",
       [Lang.DE]: "Ein Knochen, an dem noch Fleisch ist... Komisch, er riecht sogar noch frisch. Vielleicht stammt er von einem Tier, das letzte Nacht getötet wurde?",
       [Lang.ES]: "Qué raro, la carne parece fresca aún. ¿Será de un animal muerto anoche?"
     },
@@ -5386,7 +5386,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A dried bone (a tibia by the looks of it) which it seems that someone has been chewing recently... it should still be useful.",
-      [Lang.FR]: "Un os (un tibia sans doute) tout séché que quelqu'un a rongé récemment semble-t-il… Ça doit pouvoir encore servir.",
+      [Lang.FR]: "Un os (un tibia sans doute) tout séché que quelqu’un a rongé récemment, semble-t-il… Ça doit pouvoir encore servir.",
       [Lang.DE]: "Ein trockener Knochen (wahrscheinlich ein Schienbein ), den jemand vor Kurzem abgenagt hat... Den kannst du bestimmt für etwas gebrauchen.",
       [Lang.ES]: "Una tibia, sin duda. Está todo roído. El zombie o quien se lo haya comido debe haber tenido mucha hambre... Para algo servirá."
     },
@@ -5539,7 +5539,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Most of the teeth on this saw are bent, but it still does a decent job of cutting things up (the saw reduces the number of action points needed for any task at the workshop by 1 point. The saw must be carried in your backpack.)",
-      [Lang.FR]: "Une scie dont les dents sont pour la plupart tordues, mais qui fera bien l'affaire pour couper des choses (la scie réduit de 1 PA le coût des transformations à l'atelier, vous devez la placer dans votre Sac à Dos).",
+      [Lang.FR]: "Une scie dont les dents sont pour la plupart tordues, mais qui fera bien l’affaire pour couper des choses. (La scie réduit de 1 PA le coût des transformations à l’atelier, si elle est placée dans votre sac à dos.)",
       [Lang.DE]: "Eine Säge, dessen Zacken größtenteils verbogen sind. Du kannst mit ihr aber noch verschiedene Sachen zerteilen (Die Säge verringert die Verarbeitungskosten in der Werkstatt um 1 AP. Dafür musst du sie in deinem Rucksack haben.",
       [Lang.ES]: "Tiene la mayoría de los dientes torcidos, pero servirá para cortar muchas cosas (reduce en 1 PA el costo de las transformaciones en el taller, debes colocarla en tu mochila)."
     },
@@ -5602,7 +5602,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old, unidentifiable household appliance. Maybe if you dismantle it you can find something useful?",
-      [Lang.FR]: "Un vieil appareil électro-ménager impossible à identifier. Peut-être qu'en le démontant vous pourriez obtenir quelque chose ?",
+      [Lang.FR]: "Un vieil appareil électroménager impossible à identifier. Peut-être qu’en le démontant vous pourriez obtenir quelque chose ?",
       [Lang.DE]: "Ein uraltes Haushaltsgerät, von dem du aber nicht weißt, für welchen Zweck es bestimmt war. Vielleicht erhälst du ein paar nützliche Sachen wenn du es auseinanderbaust?",
       [Lang.ES]: "No se sabe ni para qué sirve, pero desarmándolo quizás puedas extraer algo útil."
     },
@@ -5629,7 +5629,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A piece of furniture, as yet unassembled, which could well be anything...",
-      [Lang.FR]: "Un meuble en pièces détachées, difficile à identifier...",
+      [Lang.FR]: "Un meuble en pièces détachées, difficile à identifier…",
       [Lang.DE]: "Ein Möbelstück, das in seine Einzelteile zerlegt ist. Schwer zu sagen, was es ist...",
       [Lang.ES]: "Una caja con muchas piezas, no sabes lo que es..."
     },
@@ -5650,7 +5650,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 144,
     name: {
       [Lang.EN]: "Damaged Hacksaw",
-      [Lang.FR]: "Scie à métaux abimée",
+      [Lang.FR]: "Scie à métaux abîmée",
       [Lang.DE]: "Beschädigte Metallsäge",
       [Lang.ES]: "Sierra de metal en mal estado"
     },
@@ -5683,7 +5683,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This mechanism looks like it is a part of something much larger, like a machine or some kind of vehicle... It's pretty much useless on its own.",
-      [Lang.FR]: "Ce mécanisme devait faire partie d'un ensemble plus gros : une machine ou un véhicule quelconque... Il ne sert plus à rien tel quel.",
+      [Lang.FR]: "Ce mécanisme devait faire partie d’un ensemble plus gros : une machine ou un véhicule quelconque… Il ne sert plus à rien tel quel.",
       [Lang.DE]: "Dieses Getriebe war wohl mal Teil einer größeren Maschine oder eines Fahrzeugs... In dieser Form kannst du aber nichts mehr damit anfangen.",
       [Lang.ES]: "Esta cosa debió formar parte de algo más grande: una máquina o un vehículo... Así no sirve de nada."
     },
@@ -5710,7 +5710,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A pretty solid trestle which can be used to improve your home defences or those of the town.",
-      [Lang.FR]: "Un tréteau relativement solide qui devrait s'avérer utile pour consolider vos défenses personnelles ou celles de la ville.",
+      [Lang.FR]: "Un tréteau relativement solide qui devrait s’avérer utile pour consolider vos défenses personnelles ou celles de la ville.",
       [Lang.DE]: "Ein relativ solider Holzbock, den du zweifelsohne für deine persönliche Verteidigung oder für die Stadtverteidigung gebrauchen kannst.",
       [Lang.ES]: "Puede servir muy bien para sostener las defensas de tu casa o del pueblo."
     },
@@ -5752,7 +5752,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Held together entirely with elastic bands and wedges of wood, this table would look great in your \"living room\". Also, if you place it upright, it could even save your life...",
-      [Lang.FR]: "Entièrement assemblée avec des élastiques et des picots de bois, cette table fera sûrement très joli dans votre \"salon\". Et mise à la verticale, elle pourrait bien aussi vous sauver la vie, un soir.",
+      [Lang.FR]: "Entièrement assemblée avec des élastiques et des picots de bois, cette table fera sûrement très joli dans votre « salon ». Et mise à la verticale, elle pourrait bien aussi vous sauver la vie, un soir.",
       [Lang.DE]: "Der Tisch lässt sich ganz leicht mit Gummizügen und Holzstiften zusammenbauen. In deinem Wohnzimmer wird er ein richtiger Hingucker sein. Und wenn du ihn senkrecht stellst, kann er dir eines Nachts vielleicht sogar das Leben retten.",
       [Lang.ES]: "Armada con elásticos y pedazos de madera, irá muy bien en el \"salón\" de tu casa. Y colocada verticalmente podría salvarte la vida una de estas noches."
     },
@@ -5812,7 +5812,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 149,
     name: {
       [Lang.EN]: "Intestine Melon",
-      [Lang.FR]: "Melon d'intestin",
+      [Lang.FR]: "Melon d’intestin",
       [Lang.DE]: "Darmmelone",
       [Lang.ES]: "Melón de intestino"
     },
@@ -5853,7 +5853,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This firework powder makes a good distraction if it's used correctly...",
-      [Lang.FR]: "Cette poudre de feux d'artifice pourrait faire une bonne distraction, si elle était utilisée correctement...",
+      [Lang.FR]: "Cette poudre de feux d’artifice pourrait faire une bonne distraction, si elle était utilisée correctement…",
       [Lang.DE]: "Dieses Feuerwerkraketenpulver könnte als Ablenkung dienen, wenn du es korrekt verwendest ...",
       [Lang.ES]: "Esta pólvora de fuegos artificiales podría brindarte un buen espectáculo, si es usada correctamente..."
     },
@@ -5874,13 +5874,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 151,
     name: {
       [Lang.EN]: "Flash Grenade",
-      [Lang.FR]: "Bombe Pulvérine",
+      [Lang.FR]: "Bombe pulvérine",
       [Lang.DE]: "Schießpulverbombe",
       [Lang.ES]: "Bomba de carnaval"
     },
     description: {
       [Lang.EN]: "This homemade grenade will distract nearby zombies and make them concentrate on something other than your oh-so-tasty flesh... giving you precious seconds to do your thing... running away probably.",
-      [Lang.FR]: "Cette grenade artisanale permet d'attirer l'attention des zombies dans le secteur sur autre chose que votre belle chair appétissante... Vous avez alors quelques instants pour profiter de cette distraction.",
+      [Lang.FR]: "Cette grenade artisanale permet d’attirer l'attention des zombies dans le secteur sur autre chose que votre belle chair appétissante… Vous avez alors quelques instants pour profiter de cette distraction.",
       [Lang.DE]: "Diese improvisierte Granate ermöglicht dir, die Zombies in einer Zone abzulenken. Nutze die sich bietende Gelegenheit um dich zu verdrücken.",
       [Lang.ES]: "Este simpático artefacto puede servirte para desviar la atención de los zombies hacia otra cosa que no sea tus queridos huesos... Tendrás unos instantes para aprovechar su distracción."
     },
@@ -5909,7 +5909,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 152,
     name: {
       [Lang.EN]: "Teddy Bear",
-      [Lang.FR]: "Teddy n'Ours",
+      [Lang.FR]: "Teddy n’Ours",
       [Lang.DE]: "Teddybär",
       [Lang.ES]: "Osito cariñosito"
     },
@@ -5951,7 +5951,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This was formerly used to seal a large crate. Nothing complicated, just some old planks nailed together. If you can patch it up, it could be very useful for the town's defences.",
-      [Lang.FR]: "Un vieil assemblage de planches qui était utilisé pour fermer une grosse caisse, autrefois. Ça pourrait bien servir de défense, si seulement vous trouviez de quoi le consolider.",
+      [Lang.FR]: "Un vieil assemblage de planches qui était utilisé pour fermer une grosse caisse, autrefois. Ça pourrait bien servir de défenses, si seulement vous trouviez de quoi le consolider.",
       [Lang.DE]: "Eine lose Ansammlung von Brettern, die früher wahrscheinlich einen Holzdeckel formten. Du könntest ihn gut für die Verteidigung gebrauchen, allerdings brauchst du etwas, um die Bretter zu fixieren.",
       [Lang.ES]: "Una vieja parrilla de tablas que servía para tapar una gran caja. Podría serte útil como defensa si encontrases algo para reforzarla."
     },
@@ -5978,7 +5978,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This large crate lid is just the thing to barricade yourself in your home or to help keep the undead outside the town...",
-      [Lang.FR]: "Ce gros couvercle de caisse fera bien l'affaire pour bloquer une fenêtre ou une porte chez vous ou en ville...",
+      [Lang.FR]: "Ce gros couvercle de caisse fera bien l’affaire pour bloquer une fenêtre ou une porte chez vous ou en ville…",
       [Lang.DE]: "Dieser große Kistendeckel könnte dir gute Dienste leisten, um ein Fenster oder eine Tür bei dir daheim zu verriegeln...",
       [Lang.ES]: "Está muy sólida. Protegerá alguna ventana o puerta de tu casa..."
     },
@@ -6017,7 +6017,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A wad of dyed paper and some copper disks that formerly served as a currency of sorts. It may feel good to have America's deficit in your sky rocket but anything you can't eat or shoot up is pretty much worthless now...",
-      [Lang.FR]: "Une liasse de papiers teintés et quelques rondelles de cuivre qui servaient autrefois de monnaie d'échange. Aujourd'hui, tout ce qui ne se mange pas ou ne peut pas s'injecter dans le sang n'a aucune véritable valeur...",
+      [Lang.FR]: "Une liasse de papiers teintés et quelques rondelles de cuivre, qui servaient autrefois de monnaie d’échange. Aujourd’hui, tout ce qui ne se mange pas et ne peut pas s’injecter dans le sang n’a aucune véritable valeur…",
       [Lang.DE]: "Ein bedrucktes Bündel Papierscheine und ein paar Kupferstücke. Beides diente früher mal als Währung, doch hier ist es wertlos. Alles, was du nicht essen oder dir ins Blut spritzen kannst ist uninteressant...",
       [Lang.ES]: "Un montón de papelitos con números y dibujos impresos, que alguna vez sirvieron como salario. Hoy, todo lo que no se come o no te protege no vale nada..."
     },
@@ -6044,7 +6044,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A bag of assorted tools. Some are missing a handle, some need re-assembled... They really need some attention if you want to use them.",
-      [Lang.FR]: "Un paquet d'outils en vrac, auxquels il manque parfois un manche par ci, une vis de serrage par là... Il faudrait les retaper sérieusement pour pouvoir les utiliser.",
+      [Lang.FR]: "Un paquet d’outils en vrac, auxquels il manque parfois un manche par-ci, une vis de serrage par-là… Il faudrait les retaper sérieusement pour pouvoir les utiliser.",
       [Lang.DE]: "Eine Tasche mit verschiedenen Werkzeugen, denen hier und da ein Griff oder eine Schraube fehlt. Du müsstest es reparieren, wenn du es ernsthaft gebrauchen willst.",
       [Lang.ES]: "Herramientas diversas, a las que les falta siempre algo: un mango, un tornillo... Habría que repararlas en el taller para que sean útiles."
     },
@@ -6065,13 +6065,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 157,
     name: {
       [Lang.EN]: "Radius Mark II (incomplete)",
-      [Lang.FR]: "Radius Mark II (déchargé)",
+      [Lang.FR]: "Radius Mark II (déchargée)",
       [Lang.DE]: "Radius Mark II (entladen)",
       [Lang.ES]: "Radius Mark II descargado"
     },
     description: {
       [Lang.EN]: "The Radius Mark II beacon is a device which has been cobbled together from the limited equipment available that detects any creatures within a given area. Some say it causes cancer and kills brain cells, but you won't live long enough for that to be a concern.",
-      [Lang.FR]: "La balise Radius Mark II est un appareil très rustique bricolé avec les moyens du bord qui permet de détecter la présence de créatures dans les environs. On raconte qu'il donne le cancer et grille les neurones, mais vous ne vivrez pas assez longtemps pour que cela soit un véritable problème. Et puis de toute façon, il lui manque une pile.",
+      [Lang.FR]: "La balise Radius Mark II est un appareil très rustique bricolé avec les moyens du bord qui permet de détecter la présence de créatures dans les environs. On raconte qu’elle donne le cancer et grille les neurones, mais vous ne vivrez pas assez longtemps pour que cela soit un véritable problème. Et puis de toute façon, il lui manque une pile.",
       [Lang.DE]: "Der Radar-Marker 'Radius Mark II' ist ein fantasievoll zusammengeschraubtes Gerät, das dir ermöglicht, Lebewesen in deiner Umgebung ausfindig zu machen. Es wird behauptet, dass er Krebs verursache und Gehirnzellen irreparabel schädige, doch das kann dir egal sein, da du eh nicht lang genug leben wirst... und überhaupt: Um ihn zu benutzen brauchst du erstmal eine Batterie.",
       [Lang.ES]: "El transmisor Radius Mark II es un aparato arcaico pero eficaz para detectar la presencia de zombies en los alrededores. Se dice que da cáncer y que quema las neuronas si se usa por mucho tiempo, pero como tu vida no será muy larga no hay problema. Y de todos modos le hacen falta pilas."
     },
@@ -6106,7 +6106,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Radius Mark II Radar Beacon is a device which has been cobbled together from the limited equipment available which detects any creatures withing a given area. Some say it causes cancer and kills brain cells, but you won't live long enough for that to be a concern.",
-      [Lang.FR]: "La balise Radius Mark II est un appareil très rustique bricolé avec les moyens du bord qui permet de détecter la présence de créatures dans les environs. On raconte qu'il donne le cancer et grille les neurones, mais vous ne vivrez pas assez longtemps pour que cela soit un véritable problème.",
+      [Lang.FR]: "La balise Radius Mark II est un appareil très rustique bricolé avec les moyens du bord qui permet de détecter la présence de créatures dans les environs. On raconte qu’elle donne le cancer et grille les neurones, mais vous ne vivrez pas assez longtemps pour que cela soit un véritable problème.",
       [Lang.DE]: "Der Radar-Marker 'Radius Mark II' ist ein fantasievoll zusammengeschraubtes Gerät, das dir ermöglicht, Lebewesen in deiner Umgebung ausfindig zu machen. Es wird behauptet, dass er Krebs verursache und Gehirnzellen irreparabel schädige, doch das kann dir egal sein, da du eh nicht lang genug leben wirst...",
       [Lang.ES]: "El transmisor Radius Mark II es un aparato arcaico pero eficaz para detectar la presencia de zombies en los alrededores. Se dice que da cáncer y que quema las neuronas si se usa por mucho tiempo, pero como tu vida no será muy larga no hay problema."
     },
@@ -6142,13 +6142,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 159,
     name: {
       [Lang.EN]: "Kwik-fix",
-      [Lang.FR]: "Brico'Facile",
+      [Lang.FR]: "Brico’Facile",
       [Lang.DE]: "Reparatur Fix",
       [Lang.ES]: "Repara-fácil"
     },
     description: {
       [Lang.EN]: "Kwik-Fix is a small repair kit which can be used to repair anything and everything. It contains some basic tools, spare plastic parts and \"DIY for beginners\" printed in 7 languages.",
-      [Lang.FR]: "Un petit kit à usage unique pour réparer tout et n'importe quoi. Il contient quelques outils basiques, des pièces plastique de recharge et un guide du petit bricoleur imprimé en 7 langues.",
+      [Lang.FR]: "Un petit kit à usage unique pour réparer tout et n’importe quoi. Il contient quelques outils basiques, des pièces en plastique de rechange, et un guide du petit bricoleur imprimé en 7 langues.",
       [Lang.DE]: "'Reparatur Fix' ist ein kleines Reparaturkit für den einmaligen Gebrauch, mit dem du fast alles richten kannst. Es enthält das übliche Grundwerkzeug, ein paar Plastikersatzteile und eine Do-it-yourself-Anleitung in sieben Sprachen.",
       [Lang.ES]: "Un pequeño kit de un solo uso que permite reparar cualquier cosa. Contiene herramientas básicas, piezas de repuesto y un manual en 7 idiomas."
     },
@@ -6191,7 +6191,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's a small engine of some sort, covered in splashes of burnt oil and other unidentified substances. However, it's pretty heavy.",
-      [Lang.FR]: "C'est un genre de petit moteur plein de traces d'huile brulée et matières calcinées indéfinissables. Par contre, il pèse son poids et il semble lui manquer pas mal de pièces…",
+      [Lang.FR]: "C’est un genre de petit moteur plein de traces d’huile brûlée et de matières calcinées indéfinissables. Par contre, il pèse son poids et il semble lui manquer pas mal de pièces…",
       [Lang.DE]: "Es handelt sich um einen kleinen Motor, der mit Ölspuren und undefinierbaren Brennresten verschmutzt ist und der schwer wie Blei ist.",
       [Lang.ES]: "Está lleno de aceite y suena a piezas sueltas cuando lo sacudes. Pesa."
     },
@@ -6218,7 +6218,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old machine for washing dirty linen and clothing. An artefact from days gone by when civilisations considered cleanliness to be next to godliness (of paramount importance). Nowadays that just seems ridiculous...",
-      [Lang.FR]: "Une antique machine à laver le linge, artéfact d'une antique civilisation qui plaçait la propreté au dessus de toute autre préoccupation. Ça vous fait bien rigoler aujourd'hui…",
+      [Lang.FR]: "Une antique machine à laver le linge, artéfact d’une antique civilisation qui plaçait la propreté au-dessus de toute autre préoccupation. Ça vous fait bien rigoler aujourd’hui…",
       [Lang.DE]: "Diese uralte Waschmaschine ist das Relikt einer Ära, in der die Menschen noch Wert auf Sauberkeit legten. Heute kannst du nur noch darüber lachen...",
       [Lang.ES]: "Uno de esos artefactos del hogar que representaba el sueño de muchas familias. Hoy, solo te causa risa..."
     },
@@ -6262,7 +6262,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Legends state that microwave technology was one of the reasons for the decline of civilisation. Some also say that the existence of zombies isn't unrelated.",
-      [Lang.FR]: "Les légendes racontent que la technologie à Micro-Ondes serait l'une des raisons du déclin de la civilisation. Certains disent même que l'existence même des morts-vivants n'y serait pas étrangère.",
+      [Lang.FR]: "Les légendes racontent que la technologie à micro-ondes serait l’une des raisons du déclin de la civilisation. Certains disent même que l’apparition des morts-vivants n’y serait pas étrangère…",
       [Lang.DE]: "Legenden erzählen, dass die Mikrowellentechnologie einer der Gründe für den Untergang der menschlichen Zivilisation waren. Manche behaupten sogar, dass Mikrowellenöfen für das Auftauchen der Untoten verantwortlich seien...",
       [Lang.ES]: "Quienes salían en la tele diciendo que el horno microondas causaría la decadencia de nuestra sociedad, tal vez tenían razón. Incluso se dice que la existencia de muertos vivientes no sería ajena a su uso."
     },
@@ -6300,7 +6300,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 163,
     name: {
       [Lang.EN]: "Beer Fridge",
-      [Lang.FR]: "Réfrigérateur d'étudiant",
+      [Lang.FR]: "Réfrigérateur d’étudiant",
       [Lang.DE]: "Minibar",
       [Lang.ES]: "Frigorífico"
     },
@@ -6350,7 +6350,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An envelope which has been splashed with blood where the address should be, so it is no longer legible... It has never been opened.",
-      [Lang.FR]: "Une enveloppe tâchée de sang, dont l'adresse est devenue illisible... Elle n'a jamais été ouverte.",
+      [Lang.FR]: "Une enveloppe tachée de sang, dont l’adresse est devenue illisible… Elle n’a jamais été ouverte.",
       [Lang.DE]: "Ein blutbefleckter Briefumschlag, auf dem die Empfängeradresse nicht mehr lesbar ist... Der Umschlag ist noch zu.",
       [Lang.ES]: "Un sobre que se ha salpicado de sangre donde debería de estar la dirección."
     },
@@ -6379,13 +6379,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 165,
     name: {
       [Lang.EN]: "Scroll",
-      [Lang.FR]: "Feuille raccornie",
+      [Lang.FR]: "Feuille racornie",
       [Lang.DE]: "Aufgewelltes Blatt",
       [Lang.ES]: "Hoja de papel embarrada"
     },
     description: {
       [Lang.EN]: "It's soaking wet and covered in mud. No idea what it is, or was... Maybe there's something interesting to read if you can clean it up...",
-      [Lang.FR]: "Trempée et couverte de boue. Une sorte de... vous ignorez ce que c'est à vrai dire. Peut-être qu'en la nettoyant un peu, vous parviendrez à en tirer quelque chose d'intéressant ?",
+      [Lang.FR]: "Trempée et couverte de boue. Une sorte de… vous ignorez ce que c’est à vrai dire. Peut-être qu'en la nettoyant un peu, vous parviendrez à en tirer quelque chose d’intéressant ?",
       [Lang.DE]: "Ein aufgewelltes, sprödes Blatt Papier. Du hast nicht den blassesten Schimmer, was es sein könnte. Versuche es vorsichtig zu reinigen, vielleicht kannst du ja was eintziffern.",
       [Lang.ES]: "Cayó en un charco de lodo y se secó. No sabes realmente lo que es. ¿Quizás limpiándola un poco encuentres alguna información interesante?"
     },
@@ -6414,13 +6414,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 166,
     name: {
       [Lang.EN]: "Instruction Manual",
-      [Lang.FR]: "Manuel d'instructions",
+      [Lang.FR]: "Manuel d’instructions",
       [Lang.DE]: "Betriebsanleitung",
       [Lang.ES]: "Manual de instrucciones"
     },
     description: {
       [Lang.EN]: "A collection of technical texts detailing how to build or repair God-knows-what. Some pages have notes and memos on them...",
-      [Lang.FR]: "Un ensemble de feuillets techniques, pour bricoler ou réparer dieu-sait-quoi. Certaines feuilles comportent des notes ou des inscriptions...",
+      [Lang.FR]: "Un ensemble de feuillets techniques, pour bricoler ou réparer Dieu sait quoi. Certaines feuilles comportent des notes ou des inscriptions…",
       [Lang.DE]: "Eine Gebrauchsanweisung mit komplizierten Diagrammen, die detailliert beschreiben, wie man eine obskure Maschine zusammensetzt. Es scheint schlecht aus einer asiatischen Sprache übersetzt zu sein, aber auf der Rückseite ist eine interessantere Handschrift von jemandem zu finden.",
       [Lang.ES]: "Una serie de hojas con instrucciones para reparar y armar cosas. Algunas páginas tienen notas..."
     },
@@ -6455,7 +6455,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A small notebook, which must have belonged to another citizen. He lost it, so it's now yours. Who knows what secrets might be revealed within?",
-      [Lang.FR]: "Un petit carnet, qui devait appartenir à un autre citoyen. Il l'a perdu, il est donc à vous. Que peut-il bien contenir ?",
+      [Lang.FR]: "Un petit carnet, qui devait appartenir à un autre citoyen. Il l’a perdu, il est donc à vous. Que peut-il bien contenir ?",
       [Lang.DE]: "Wer weiß, was in diesem Notizbuch stehen könnte? Die dunkelsten Geheimnisse von jemandem? Eine Schatzkarte? Wenn du es nur lesen könntest...",
       [Lang.ES]: "Debió pertenecer a otro habitante. Si la perdió, ahora es tuya. ¿Qué contendrá?"
     },
@@ -6490,7 +6490,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old High School yearbook, or something like that: The photos are mind-numbingly boring. However, in flicking through the pages, you see another sheet that has been hidden inside...",
-      [Lang.FR]: "Un vieil almanach de lycée, ou quelque chose dans le genre : les photos sont ennuyeuses au possible. Mais en feuilletant les pages vous remarquez une feuille glissée à l'intérieur...",
+      [Lang.FR]: "Un vieil almanach de lycée, ou quelque chose dans le genre : les photos sont ennuyeuses au possible. Mais en feuilletant les pages, vous remarquez une feuille glissée à l’intérieur…",
       [Lang.DE]: "Sieht wie ein alter Schuljahresbericht aus. Die Fotos sind stinklangweilig. Beim Durchblättern fällt dir ein dazwischengeschobenes Blatt in die Hände...",
       [Lang.ES]: "Un viejo álbum de fotos de escuela o algo así, hay muchos rostros casi borrados por el tiempo. Pero al ojearlo, un papel cae de su interior..."
     },
@@ -6525,7 +6525,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A stack of red-tape, bureaucracy and uninteresting bumph. However, you notice the notes on certain pages...",
-      [Lang.FR]: "De la paperasse administrative sans grand intérêt. Toutefois, vous remarquez des inscriptions sur certaines pages...",
+      [Lang.FR]: "De la paperasse administrative sans grand intérêt. Toutefois, vous remarquez des inscriptions sur certaines pages…",
       [Lang.DE]: "Ein Haufen Papierkram, das aus einer Verwaltung stammt.Nichts Interessantes, wobei manche Blätter Handnotizen erkennen lassen...",
       [Lang.ES]: "Muchos documentos de todo tipo, nada interesante. Espera, algunos llevan anotaciones curiosas..."
     },
@@ -6560,7 +6560,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This old iron chain is completely twisted, so is not of much use... I suppose you could strangle someone with it though.",
-      [Lang.FR]: "Cette vieille chaîne en fer est complètement distordue et n'a plus grande utilité… Mais on doit bien pouvoir étrangler quelqu'un avec.",
+      [Lang.FR]: "Cette vieille chaîne en fer est complètement distordue et n’a plus grande utilité… Mais on doit bien pouvoir étrangler quelqu’un avec.",
       [Lang.DE]: "Diese alte Eisenkette ist total krumm und ist nicht mehr von großem Nutzen... Aber vielleicht kannst du jemanden damit erwürgen?",
       [Lang.ES]: "Tal vez te sirva... para estrangular a alguien."
     },
@@ -6604,13 +6604,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 171,
     name: {
       [Lang.EN]: "Dodgy Homemade Dish",
-      [Lang.FR]: "Plat fait-maison douteux",
+      [Lang.FR]: "Plat fait maison douteux",
       [Lang.DE]: "Verdächtige Speise",
       [Lang.ES]: "Plato casero extraño"
     },
     description: {
       [Lang.EN]: "Random ingredients thrown together, a hint of cooking, seasoned with desert sand. Dodgy dish. Done...",
-      [Lang.FR]: "Des ingrédients combinés un peu n'importe comment, une ébauche de cuisson et un assaisonnement au sable du désert. Hmmm…",
+      [Lang.FR]: "Des ingrédients combinés un peu n’importe comment, une ébauche de cuisson et un assaisonnement au sable du désert. Hmmm…",
       [Lang.DE]: "Eine nicht ganz durchgegarte wilde Mischung verschiedenster Zutaten, fein abgeschmeckt mit Wüstensand. Hhhmmm...",
       [Lang.ES]: "Ingredientes variados sazonados con arena del desierto. Hmmm..."
     },
@@ -6645,13 +6645,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 172,
     name: {
       [Lang.EN]: "Tasty Homemade Dish",
-      [Lang.FR]: "Bon plat fait-maison",
+      [Lang.FR]: "Bon plat fait maison",
       [Lang.DE]: "Leckere Speise",
       [Lang.ES]: "Plato casero delicioso"
     },
     description: {
       [Lang.EN]: "At first glance, it looks no better than the usual rations. In reality though, it tastes great and makes you feel infinitely better!",
-      [Lang.FR]: "En apparence, ça n'est guère mieux qu'une ration quotidienne. Mais en réalité ça a très bon goût et ça nourrit bien.",
+      [Lang.FR]: "En apparence, ça n’est guère mieux qu’une ration quotidienne. Mais en réalité ça a très bon goût et ça nourrit bien.",
       [Lang.DE]: "Auf den ersten Blick sieht es kaum besser aus als das, was du sonst zu dir nimmst. In Wirklichkeit schmeckt es jedoch sehr sehr gut und ist sättigend!",
       [Lang.ES]: "No parece nada extraordinario, ¡pero tiene buen sabor y alimenta muy bien!"
     },
@@ -6777,7 +6777,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This wood and sheet metal construction must have previously been used as a barricade by another citizen. Judging by the cracks, the blood and the repairs, it wasn't sufficient...",
-      [Lang.FR]: "Cet assemblage de bois et de tôle devait autrefois servir de barricade chez un autre citoyen. À en juger par les déformations, le sang et les rafistolages, ça ne devait pas être suffisant...",
+      [Lang.FR]: "Cet assemblage de bois et de tôle devait autrefois servir de barricade chez un autre citoyen. À en juger par les déformations, le sang et les rafistolages, ça ne devait pas être suffisant…",
       [Lang.DE]: "Dieser lustige Blech- und Holzverbund hat wohl einem anderen Einwohner als Schutz gedient. Den Beulen und Blutflecken nach zu urteilen, hat sie wohl nicht ganz gereicht...",
       [Lang.ES]: "Una estructura de madera y hierro que seguramente sirvió a un antiguo habitante. A juzgar por las manchas de sangre y golpes, no debió ser suficiente..."
     },
@@ -6820,7 +6820,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A large sealed envelope containing... papers. Or so you'd expect.",
-      [Lang.FR]: "Une grande enveloppe scellée contenant... des papiers. Peut-être.",
+      [Lang.FR]: "Une grande enveloppe scellée contenant… des papiers. Peut-être.",
       [Lang.DE]: "Ein großer, versiegelter Briefumschlag ... Dem Tasten nach zu urteilen enthält er Papier oder doch etwas anderes?",
       [Lang.ES]: "Un gran sobre sellado conteniendo... papeles, tal vez."
     },
@@ -6884,7 +6884,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "There appears to be no address or any forwarding details on this parcel. You shake it, and hear something rattling inside...",
-      [Lang.FR]: "Ce colis postal ne comporte aucune adresse lisible, pas de mention particulière. En le secouant, vous entendez quelque chose à l'intérieur...",
+      [Lang.FR]: "Ce colis postal ne comporte aucune adresse lisible, pas de mention particulière. En le secouant, vous entendez quelque chose à l'intérieur…",
       [Lang.DE]: "Die Adresse ist nicht mehr lesbar. Beim Schütteln hörst du ein raschelndes Geräusch...",
       [Lang.ES]: "Parece que no hay dirección ni detalles de reenvío en este paquete. Lo sacudes y escuchas algo traqueteando en el interior."
     },
@@ -6966,7 +6966,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The water pistol... When all is said and done, the desert is really just a huge sandpit... Please note: This toy only works with fresh water (eg. from a flask).",
-      [Lang.FR]: "Le Pistolet à Eau... Finalement, le Désert n'est qu'un grand Bac à Sable... Notez que ce jouet n'est efficace qu'avec de l'eau pure (celle d'une gourde par exemple).",
+      [Lang.FR]: "Le pistolet à eau… Finalement, l’Outre-Monde n’est qu’un grand bac à sable… Notez que ce jouet n’est efficace qu’avec de l’eau pure (celle d’une gourde par exemple).",
       [Lang.DE]: "Die Wasserpistole erinnert dich irgendwie an Räuber und Gendarmen... Nur mit sauberem Wasser benutzen(zum Beispiel aus einer Trinkflasche).",
       [Lang.ES]: "Tu primer arma letal cuando eras niño... Solo es eficaz con agua pura (la de una Ración de agua por ejemplo)."
     },
@@ -7005,7 +7005,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The water pistol... When all is said and done, the desert is really just a huge sandpit... Please note: This toy only works with fresh water (eg. from a flask).",
-      [Lang.FR]: "Le Pistolet à Eau... Finalement, le Désert n'est qu'un grand Bac à Sable... Notez que ce jouet n'est efficace qu'avec de l'eau pure (celle d'une gourde par exemple).",
+      [Lang.FR]: "Le pistolet à eau… Finalement, l’Outre-Monde n’est qu’un grand bac à sable… Notez que ce jouet n’est efficace qu’avec de l’eau pure (celle d’une gourde par exemple).",
       [Lang.DE]: "Die Wasserpistole erinnert dich irgendwie an Räuber und Gendarmen... Nur mit sauberem Wasser benutzen(zum Beispiel aus einer Trinkflasche).",
       [Lang.ES]: "Tu primer arma letal cuando eras niño... Solo es eficaz con agua pura (la de una Ración de agua por ejemplo)."
     },
@@ -7044,7 +7044,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The water pistol... When all is said and done, the desert is really just a huge sandpit... Please note: This toy only works with fresh water (eg. from a flask).",
-      [Lang.FR]: "Le Pistolet à Eau... Finalement, le Désert n'est qu'un grand Bac à Sable... Notez que ce jouet n'est efficace qu'avec de l'eau pure (celle d'une gourde par exemple).",
+      [Lang.FR]: "Le pistolet à eau… Finalement, l’Outre-Monde n’est qu’un grand bac à sable… Notez que ce jouet n’est efficace qu’avec de l’eau pure (celle d’une gourde par exemple).",
       [Lang.DE]: "Die Wasserpistole erinnert dich irgendwie an Räuber und Gendarmen... Nur mit sauberem Wasser benutzen(zum Beispiel aus einer Trinkflasche).",
       [Lang.ES]: "Tu primer arma letal cuando eras niño... Solo es eficaz con agua pura (la de una Ración de agua por ejemplo)."
     },
@@ -7083,7 +7083,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Aqua-Splash is a massively overpowered water gun, ideal for long walks in the World Beyond ! Not suitable for children under 8 years of age.",
-      [Lang.FR]: "L'Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l'Outre-Monde ! Ne convient pas à un enfant de moins 8 ans.",
+      [Lang.FR]: "L’Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l’Outre-Monde ! Ne convient pas à un enfant de moins de 8 ans.",
       [Lang.DE]: "Die Aqua-Splash-Kanone ist die Lieblingswaffe aller Wüstenwanderer! Nicht geeignet für Kinder unter 8 Jahren.",
       [Lang.ES]: "¡Un arma super poderosa en el Ultramundo! La etiqueta dice de 8 años a más."
     },
@@ -7122,7 +7122,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The Aqua-Splash is a massively overpowered water gun, ideal for long walks in the World Beyond ! Not suitable for children under 8 years of age.",
-      [Lang.FR]: "L'Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l'Outre-Monde ! Ne convient pas à un enfant de moins 8 ans.",
+      [Lang.FR]: "L’Aqua-Splash est un fusil à eau surpuissant pour toute personne en balade dans l’Outre-Monde ! Ne convient pas à un enfant de moins de 8 ans.",
       [Lang.DE]: "Die Aqua-Splash-Kanone ist die Lieblingswaffe aller Wüstenwanderer! Nicht geeignet für Kinder unter 8 Jahren.",
       [Lang.ES]: "¡Un arma super poderosa en el Ultramundo! La etiqueta dice de 8 años a más."
     },
@@ -7161,7 +7161,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old packet of cigarettes that smells of rotting flesh and mould. They're a rare find these days though... Alongside several skulls and crossbones, the warning : \"Smoking Kills\" is printed in red...",
-      [Lang.FR]: "Un vieux paquet de cigarettes qui sent la charogne et la moisissure. Mais c'est tellement rare d'en trouver de nos jours... Il porte une mention en rouge ainsi qu'une demi-douzaine de têtes de morts : \"Fumer tue\".",
+      [Lang.FR]: "Un vieux paquet de cigarettes qui sent la charogne et la moisissure. Mais c’est tellement rare d’en trouver de nos jours… Il porte une demi-douzaine de têtes de mort ainsi qu’une mention en rouge : « Fumer tue ».",
       [Lang.DE]: "Eine gammelige alte Zigarettenschachtel, die nach Aas riecht. Du kannst dich richtig glücklich schätzen, sowas findet man heutzutage nur noch sehr selten. Auf der Packung ist ein Warnhinweis: \"Rauchen ist tödlich\".",
       [Lang.ES]: "El tabaco ya huele muy mal, pero es tan raro encontrar algo así en estos días... Lleva escrito: \"Fumar mata\". Sí, claro..."
     },
@@ -7209,7 +7209,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This antique calibrator is designed to be mounted on the Battery Launcher 1-ITF. It allows the pressure in the firing chamber to be accurately adjusted and regulated.",
-      [Lang.FR]: "Cet antique calibrateur est exclusivement prévu pour être monté sur un Lance-pile 1-PDTG. Il permet d'ajuster précisément la pression dans la chambre de tir de l'arme.",
+      [Lang.FR]: "Cet antique calibrateur est exclusivement prévu pour être monté sur un lance-pile 1-PDTG. Il permet d’ajuster précisément la pression dans la chambre de tir de l’arme.",
       [Lang.DE]: "Mit diesem veralteten Druckregler kannst du den Druck in der Schusskammer des Batteriewerfer 1-PDTG regeln.",
       [Lang.ES]: "Fue concebido para ser instalado en el Lanza-pilas 1-PDTG. Permite ajustar el disparo del arma."
     },
@@ -7236,7 +7236,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This upgraded version of the Battery Launcher 1-ITF features a PDTT Mark II Calibrator. By precisely regulating the firepower, this feature sometimes allows batteries which have already been fired to be recovered.",
-      [Lang.FR]: "Cette version améliorée du Lance-Pile 1-PDTG comporte un canon équipé d’un calibrateur PDTT Mark II. En dosant précisément la puissance de tir, ce canon permet (parfois) de récupérer la pile qui a été tirée.",
+      [Lang.FR]: "Cette version améliorée du lance-pile 1-PDTG comporte un canon équipé d’un calibrateur PDTT Mark II. En dosant précisément la puissance de tir, ce canon permet (parfois) de récupérer la pile qui a été tirée.",
       [Lang.DE]: "Bei dieser verbesserten Version des normalen Batteriewerfers 1-PDTG ist der PDTT Mark II-Druckregler schon eingebaut. Durch Feinjustierung der Schusskraft ist es manchmal sogar möglich die verschossene Batterie wieder einzusammeln.",
       [Lang.ES]: "Esta versión mejorada del temible lanza-pilas lleva un cañón equipado con el Calibrador PDTT Mark II. Ajustando la potencia del tiro, el cañón permite, a veces, recuperar la pila disparada."
     },
@@ -7271,7 +7271,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This upgraded version of the Battery Launcher 1-ITF features a PDTT Mark II Calibrator. By precisely regulating the firepower, this feature sometimes allows batteries which have already been fired to be recovered.",
-      [Lang.FR]: "Cette version améliorée du Lance-Pile 1-PDTG comporte un canon équipé d’un calibrateur PDTT Mark II. En dosant précisément la puissance de tir, ce canon permet (parfois) de récupérer la pile qui a été tirée.",
+      [Lang.FR]: "Cette version améliorée du lance-pile 1-PDTG comporte un canon équipé d’un calibrateur PDTT Mark II. En dosant précisément la puissance de tir, ce canon permet (parfois) de récupérer la pile qui a été tirée.",
       [Lang.DE]: "Bei dieser verbesserten Version des normalen Batteriewerfers 1-PDTG ist der PDTT Mark II-Druckregler schon eingebaut. Durch Feinjustierung der Schusskraft ist es manchmal sogar möglich die verschossene Batterie wieder einzusammeln.",
       [Lang.ES]: "Esta versión mejorada del temible lanza-pilas lleva un cañón equipado con el Calibrador PDTT Mark II. Ajustando la potencia del tiro, el cañón permite, a veces, recuperar la pila disparada."
     },
@@ -7321,7 +7321,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This used to be a battery. Now it's just a lump of squashed metal...",
-      [Lang.FR]: "Autrefois, c'était une pile. Maintenant, c'est un vieux bout de ferraille complètement écrasé...",
+      [Lang.FR]: "Autrefois, c’était une pile. Maintenant, c’est un vieux bout de ferraille complètement écrasé…",
       [Lang.DE]: "Das war mal eine Batterie. Jetzt ist es nur noch ein komplett zerdrücktes Stück Metall...",
       [Lang.ES]: "Antes era una pila. Ahora es un pedazo de metal aplastado..."
     },
@@ -7345,7 +7345,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This large box is covered in printed labels and wrapped in cellophane. It most likely contains construction materials.",
-      [Lang.FR]: "Ce gros carton est couvert d'étiquettes imprimées et emballé dans du cellophane transparent. Il doit contenir des matériaux de construction..",
+      [Lang.FR]: "Ce gros carton est couvert d’étiquettes imprimées et emballé dans de la cellophane transparente. Il doit contenir des matériaux de construction…",
       [Lang.DE]: "Diese große Kiste ist in Zellophan eingeschweißt und mit bedruckten Etiketten nur so zugepflastert. Sie enthält wahrscheinlich Baumaterialien.",
       [Lang.ES]: "Esta gran cajota está muy bien empacada y debe contener materiales de construcción."
     },
@@ -7393,7 +7393,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This large box is covered in printed labels and wrapped in cellophane. It most likely contains construction materials.",
-      [Lang.FR]: "Ce gros carton est couvert d'étiquettes imprimées et emballé dans du cellophane transparent. Il doit contenir des matériaux de construction..",
+      [Lang.FR]: "Ce gros carton est couvert d’étiquettes imprimées et emballé dans de la cellophane transparente. Il doit contenir des matériaux de construction…",
       [Lang.DE]: "Diese große Kiste ist in Zellophan eingeschweißt und mit bedruckten Etiketten nur so zugepflastert. Sie enthält wahrscheinlich Baumaterialien.",
       [Lang.ES]: "Esta gran cajota está muy bien empacada y debe contener materiales de construcción."
     },
@@ -7441,7 +7441,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This large box is covered in printed labels and wrapped in cellophane. It most likely contains construction materials.",
-      [Lang.FR]: "Ce gros carton est couvert d'étiquettes imprimées et emballé dans du cellophane transparent. Il doit contenir des matériaux de construction..",
+      [Lang.FR]: "Ce gros carton est couvert d’étiquettes imprimées et emballé dans de la cellophane transparente. Il doit contenir des matériaux de construction…",
       [Lang.DE]: "Diese große Kiste ist in Zellophan eingeschweißt und mit bedruckten Etiketten nur so zugepflastert. Sie enthält wahrscheinlich Baumaterialien.",
       [Lang.ES]: "Esta gran cajota está muy bien empacada y debe contener materiales de construcción."
     },
@@ -7482,7 +7482,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This hefty door will make an excellent improvised shield for when you need to get through crowds of zombies intent on munching your tasty brain (on one small cracker, as an aperitif presumably...).",
-      [Lang.FR]: "Cette grosse portière fera parfaitement office de bouclier improvisé dans le désert, quand il s'agira de passer en force dans des hordes de cadavres avides de votre délicieux cerveau.",
+      [Lang.FR]: "Cette grosse portière fera parfaitement office de bouclier improvisé dans le désert, quand il s’agira de passer en force au travers des hordes de cadavres avides de votre délicieux cerveau.",
       [Lang.DE]: "Diese Autotür kann dir als Schutzschild dienen, wenn du eine Reihe hungriger Kadaver durchqueren musst. Die haben nämlich nur eines im Sinn: Dein köstliches Gehirn zu verschlingen.",
       [Lang.ES]: "Esta buena puerta de coche estadounidense te servirá como escudo para pasar entre las turbas de muertos vivientes deseosos de darte mordiscos."
     },
@@ -7539,7 +7539,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This tiny quantity of poison is sufficient to kill any of your fellow citizens. Add it to some food, a flask or a drug and it will become contaminated, turning it into a deadly weapon...",
-      [Lang.FR]: "Cette minuscule quantité de poison suffira à tuer n'importe quel concitoyen. Mélangez son contenu avec un aliment, une gourde ou une drogue et celle-ci sera contaminée, devenant ainsi une arme mortelle…",
+      [Lang.FR]: "Cette minuscule quantité de poison suffira à tuer n’importe quel concitoyen. Mélangez son contenu avec un aliment, une gourde ou une drogue et celle-ci sera contaminée, devenant ainsi une arme mortelle…",
       [Lang.DE]: "Diese winzig kleine Dosis Gift reicht aus, um jeden deiner Mitbürger umzubringen. Wenn du es mit etwas Essen oder einer Droge vermischt, oder wenn du es in eine Trinkflasche kippst, ist dieses Gift eine tödliche Waffe.",
       [Lang.ES]: "Las pocas gotas que quedan dentro matarían a cualquier compañero. Tiene un gran poder de contaminación, ya sea en alimentos, estimulantes o una Ración de agua..."
     },
@@ -7563,7 +7563,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "With the right ingredients, this acid could be transformed into a dangerous poison. but you'd really have to want to kill someone... You don't want that, do you?",
-      [Lang.FR]: "Avec les bons ingrédients, cet acide pourrait devenir un dangereux poison. Encore faut-il vraiment vouloir tuer quelqu'un... Vous ne le souhaitez pas, n'est-ce pas ?",
+      [Lang.FR]: "Avec les bons ingrédients, cet acide pourrait devenir un dangereux poison. Encore faut-il vraiment vouloir tuer quelqu’un… Vous ne le souhaitez pas, n’est-ce pas ?",
       [Lang.DE]: "Mit den richtigen Zutaten kannst du dir ein schönes Gift mischen. Musst du denn unbedingt jemanden umbringen? Das willst du doch nicht wirklich... oder doch?",
       [Lang.ES]: "Mezclándolo con otros ingredientes este ácido puede volverse un potente veneno. Pero no deseas matar a alguien... ¿verdad?"
     },
@@ -7590,7 +7590,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "When you garner a certain amount of experience of the world in which we live, you quickly learn to put some useful bits and pieces aside, because who knows, one day they just might save your life...",
-      [Lang.FR]: "Quand on acquiert une certaine expérience du monde dans lequel on vit, on apprend vite à mettre de côté des petites babioles utiles. Car on sait qu'un jour, elles nous sauveront la vie.",
+      [Lang.FR]: "Quand on acquiert une certaine expérience du monde dans lequel on vit, on apprend vite à mettre de côté des petites babioles utiles. Car on sait qu’un jour, elles nous sauveront la vie.",
       [Lang.DE]: "Sobald du in dieser Welt ein wenig Erfahrung gesammelt hast, weißt du, dass es wichtig ist, ein paar Gegenstände bei sich zu behalten. Denn eines Tages könnten sie dir das Leben retten.",
       [Lang.ES]: "Cuando se adquiere una cierta experiencia en este mundo, uno comprende la importancia de guardar algunos objetos, porque un día podrían salvarnos la vida."
     },
@@ -7646,7 +7646,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The address has become illegible, but there's definitely something inside... Merry Christmas!!!",
-      [Lang.FR]: "Un colis dont l'adresse est aujourd'hui illisible. Et on dirait bien qu'il y a quelque chose à l'intérieur… C'est Noël.",
+      [Lang.FR]: "Un colis dont l’adresse est aujourd’hui illisible. Et on dirait bien qu’il y a quelque chose à l’intérieur… C’est Noël.",
       [Lang.DE]: "Die Adresse ist nicht mehr lesbar. Es scheint etwas drin zu sein... Das ist ja besser als Weihnachten!",
       [Lang.ES]: "Un paquete perdido por el correo (para variar). Hay algo dentro... ¿qué será?"
     },
@@ -7754,7 +7754,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Just thinking about these delicious sweets brings a tear to your eye...",
-      [Lang.FR]: "Vous avez une petite larme à l'oeil en contemplant cette poignée de délicieux bonbons…",
+      [Lang.FR]: "Vous avez une petite larme à l’œil en contemplant cette poignée de délicieux bonbons…",
       [Lang.DE]: "Beim Anblick dieser Bonbons kommen dir die Tränen...",
       [Lang.ES]: "Se te salen las lágrimas al ver todos esos caramelitos de colores..."
     },
@@ -7794,7 +7794,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This old sheet of plywood came from some old building. With a little effort, it could be used to make a good hideout.",
-      [Lang.FR]: "Ce vieux morceau de contreplaqué vient d'un quelconque bâtiment. Au prix de quelques efforts, il devrait pouvoir servir à aménager une planque dehors.",
+      [Lang.FR]: "Ce vieux morceau de contreplaqué vient d’un quelconque bâtiment. Au prix de quelques efforts, il devrait pouvoir servir à aménager une planque dehors.",
       [Lang.DE]: "Dieses alte Sperrholzstück stammt aus irgendeinem alten Gebäude. Mit ein wenig Einfallsreichtum könntest du es für eine neue Konstruktion wiederverwerten.",
       [Lang.ES]: "Debe haber salido de un antiguo edificio. Con un poco de ingenio puede servir para hacer un escondite."
     },
@@ -7875,7 +7875,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A stick, basically, which is surely no good for anything now...",
-      [Lang.FR]: "Un vieux bout de bois calciné qui ne vous servira sûrement plus à grand chose…",
+      [Lang.FR]: "Un vieux bout de bois calciné qui ne vous servira sûrement plus à grand-chose…",
       [Lang.DE]: "Mit diesem alten verbranntem Stück Holz kannst du wahrscheinlich nicht mehr viel anfangen...",
       [Lang.ES]: "Un viejo pedazo de madera calcinada que no tendrá mucha utilidad..."
     },
@@ -7917,7 +7917,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A handful of hardened marshmallows that smell of dead rat. As they are now, they're completely inedible...",
-      [Lang.FR]: "Quelques chamallows tout durcis et qui sentent le rat mort. C'est complètement immangeable tel quel...",
+      [Lang.FR]: "Quelques chamallows tout durcis et qui sentent le rat mort. C’est complètement immangeable tel quel…",
       [Lang.DE]: "Eine Handvoll steinharte Marshmallows, die nach Rattengift riechen. So wie sie jetzt sind, kannst du sie nicht essen...",
       [Lang.ES]: "Están tan duros que son difíciles de comer..."
     },
@@ -7944,7 +7944,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A handful of hardened marshmallows that smell of dead rat. Now they are completely burnt, I guess you could say they are edible. You could maybe say they taste good if you really think about it...",
-      [Lang.FR]: "Quelques chamallows tout durcis et qui sentent le rat mort. Maintenant qu'ils sont complètement calcinés, on peut dire qu'ils sont mangeables. On peut même dire qu'ils sont appétissants, quand on y réfléchit bien…",
+      [Lang.FR]: "Quelques chamallows tout durcis et qui sentent le rat mort. Maintenant qu’ils sont complètement calcinés, on peut dire qu’ils sont mangeables. On peut même dire qu’ils sont appétissants, quand on y réfléchit bien…",
       [Lang.DE]: "Eine Handvoll steinharter Marshmallows, die nach Rattengift riechen. Jetzt, da sie komplett geröstet sind, kannst du sie essen, und wenn du es dir genau überlegst, sind sie sogar richtig lecker...",
       [Lang.ES]: "Estarán secos y quemados, pero hagamos cuenta de que aún son comestibles."
     },
@@ -7979,7 +7979,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This old metal box used to be full of electronic components. It doesn't seem to have any obvious use now...",
-      [Lang.FR]: "Cette vieille boîte en ferraille contenait tout un tas de composants électroniques auparavant. Elle ne semble plus avoir aucune utilité maintenant…",
+      [Lang.FR]: "Cette vieille boîte en ferraille contenait auparavant tout un tas de composants électroniques. Elle ne semble plus avoir aucune utilité maintenant…",
       [Lang.DE]: "Diese alte Blechkiste war mal mit verschiedenen elektronischen Bauteilen gefüllt (CPU, Hauptplatine, Hardwareschnittstellen etc ...). Was willst du jetzt noch damit anfangen?",
       [Lang.ES]: "Esta vieja caja metálica contiene un montón de componentes eléctricos. Debe ser de algún antiguo servidor de Eternaltwin, ahora no sirve de mucho..."
     },
@@ -8120,7 +8120,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This mighty tome is a volume from a series of encyclopedias known as Twinpedia. The pages are covered in strange markings and annotations as if the book has passed through the hands of many others before reaching you...",
-      [Lang.FR]: "Ce gros bouquin poussiéreux est un volume d'une série d'encyclopédie baptisée Twinpedia. Les pages sont couvertes d'innombrables annotations mystérieuses, comme si elle était passée entre les mains de plusieurs personnes.",
+      [Lang.FR]: "Ce gros bouquin poussiéreux est un volume d’une encyclopédie baptisée Twinpedia. Les pages sont couvertes d’innombrables annotations mystérieuses, comme si elle était passée entre les mains de plusieurs personnes.",
       [Lang.DE]: "Dieser große staubige Schinken gehört zu einer Lexikonausgabe mit dem Titel \"Twinpedia\". Die Seiten sind mit Anmerkungen unterschiedlicher Handschriften vollgeschrieben.Es scheint als ob mehrere Personen daran und darin gearbeitet hätten.",
       [Lang.ES]: "Un libro muy gordo y empolvado. Sus páginas tienen muchas anotaciones misteriosas, como si hubiese pasado por las manos de varias personas."
     },
@@ -8152,13 +8152,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 208,
     name: {
       [Lang.EN]: "Water Cooler Bottle (Empty)",
-      [Lang.FR]: "Bonbonne d'eau (vide)",
+      [Lang.FR]: "Bonbonne d’eau (vide)",
       [Lang.DE]: "Wasserspender (leer)",
       [Lang.ES]: "Bombona de agua (vacía)"
     },
     description: {
       [Lang.EN]: "You'd usually expect to find one of these in some office somewhere, but by no small miracle it has fallen into your grubby paws. This could be most useful...",
-      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d'entreprise. Elle a échoué entre vos mains par on-ne-sait quel miracle et elle pourrait bien s'avérer très utile de nos jours...",
+      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d’entreprise. Elle a échoué entre vos mains par on ne sait quel miracle, et elle pourrait bien s’avérer très utile de nos jours…",
       [Lang.DE]: "Ein typischer Wasserspender, wie man ihn in jedem Großraumbüro antreffen kann. Wie durch ein Wunder ist er dir in die Hände gefallen. So ein Ding könnte hier gut nützlich sein...",
       [Lang.ES]: "Tuviste suerte al encontrarla, no es común ver eso por aquí... -- USO: si llevas una Ración de agua, será colocada en la bombona. Si no, la acción será beber el contenido de la bombona."
     },
@@ -8190,13 +8190,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 209,
     name: {
       [Lang.EN]: "Water Cooler Bottle (1 Ration)",
-      [Lang.FR]: "Bonbonne d'eau (1 ration)",
+      [Lang.FR]: "Bonbonne d’eau (1 ration)",
       [Lang.DE]: "Wasserspender (1 Ration)",
       [Lang.ES]: "Bombona de agua (1 Ración)"
     },
     description: {
       [Lang.EN]: "You'd usually expect to find one of these in some office somewhere, but by no small miracle it has fallen into your grubby paws. This could be most useful...",
-      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d'entreprise. Elle a échoué entre vos mains par on-ne-sait quel miracle et elle pourrait bien s'avérer très utile de nos jours...",
+      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d’entreprise. Elle a échoué entre vos mains par on ne sait quel miracle, et elle pourrait bien s’avérer très utile de nos jours…",
       [Lang.DE]: "Ein typischer Wasserspender, wie man ihn in jedem Großraumbüro antreffen kann. Wie durch ein Wunder ist er dir in die Hände gefallen. So ein Ding könnte hier gut nützlich sein...",
       [Lang.ES]: "Tuviste suerte al encontrarla, no es común ver eso por aquí... -- USO: si llevas una Ración de agua, será colocada en la bombona. Si no, la acción será beber el contenido de la bombona."
     },
@@ -8293,13 +8293,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 210,
     name: {
       [Lang.EN]: "Water Cooler Bottle (2 Rations)",
-      [Lang.FR]: "Bonbonne d'eau (2 rations)",
+      [Lang.FR]: "Bonbonne d’eau (2 rations)",
       [Lang.DE]: "Wasserspender (2 Rationen)",
       [Lang.ES]: "Bombona de agua (2 Raciones)"
     },
     description: {
       [Lang.EN]: "You'd usually expect to find one of these in some office somewhere, but by no small miracle it has fallen into your grubby paws. This could be most useful...",
-      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d'entreprise. Elle a échoué entre vos mains par on-ne-sait quel miracle et elle pourrait bien s'avérer très utile de nos jours...",
+      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d’entreprise. Elle a échoué entre vos mains par on ne sait quel miracle, et elle pourrait bien s’avérer très utile de nos jours…",
       [Lang.DE]: "Ein typischer Wasserspender, wie man ihn in jedem Großraumbüro antreffen kann. Wie durch ein Wunder ist er dir in die Hände gefallen. So ein Ding könnte hier gut nützlich sein...",
       [Lang.ES]: "Tuviste suerte al encontrarla, no es común ver eso por aquí... -- USO: si llevas una Ración de agua, será colocada en la bombona. Si no, la acción será beber el contenido de la bombona."
     },
@@ -8396,13 +8396,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 211,
     name: {
       [Lang.EN]: "Water Cooler Bottle (3 Rations)",
-      [Lang.FR]: "Bonbonne d'eau (3 rations)",
+      [Lang.FR]: "Bonbonne d’eau (3 rations)",
       [Lang.DE]: "Wasserspender (3 Rationen)",
       [Lang.ES]: "Bombona de agua (3 Raciones)"
     },
     description: {
       [Lang.EN]: "You'd usually expect to find one of these in some office somewhere, but by no small miracle it has fallen into your grubby paws. This could be most useful...",
-      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d'entreprise. Elle a échoué entre vos mains par on-ne-sait quel miracle et elle pourrait bien s'avérer très utile de nos jours...",
+      [Lang.FR]: "Cette bonbonne en plastique devait se trouver dans un quelconque bureau d’entreprise. Elle a échoué entre vos mains par on ne sait quel miracle, et elle pourrait bien s’avérer très utile de nos jours…",
       [Lang.DE]: "Ein typischer Wasserspender, wie man ihn in jedem Großraumbüro antreffen kann. Wie durch ein Wunder ist er dir in die Hände gefallen. So ein Ding könnte hier gut nützlich sein...",
       [Lang.ES]: "Tuviste suerte al encontrarla, no es común ver eso por aquí... -- USO: si llevas una Ración de agua, será colocada en la bombona. Si no, la acción será beber el contenido de la bombona."
     },
@@ -8487,7 +8487,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 212,
     name: {
       [Lang.EN]: "Betapropine 5mg (expired)",
-      [Lang.FR]: "Betapropine 5mg périmée",
+      [Lang.FR]: "Betapropine 5 mg périmée",
       [Lang.DE]: "Abgelaufene Betapropin-Tablette 5mg",
       [Lang.ES]: "Betapropín 5mg vencido"
     },
@@ -8565,13 +8565,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 213,
     name: {
       [Lang.EN]: "Betapropine 5mg",
-      [Lang.FR]: "Betapropine 5mg",
+      [Lang.FR]: "Betapropine 5 mg",
       [Lang.DE]: "Betapropin-Tablette 5mg",
       [Lang.ES]: "Betapropín 5mg"
     },
     description: {
       [Lang.EN]: "On the box, it states: \"not to be taken by testers under 18 years of age\". Strange...",
-      [Lang.FR]: "Sur la boîte, il est écrit : « ne pas donner à un testeur de moins de 18 ans ». Étrange.",
+      [Lang.FR]: "Sur la boîte, il est écrit : « ne pas donner à un testeur de moins de 18 ans ». Étrange.",
       [Lang.DE]: "Auf der Schachtel steht: \"Für BETA-Tester unter 18 Jahren nicht geeignet\". Seltsam...",
       [Lang.ES]: "En la caja dice: \"No recomendado para beta-testers menores de 18 años\". Extraño."
     },
@@ -8606,7 +8606,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "These are berry-like plants which grow on decomposing corpses: it's not unusual to see them on zombies or on dead animals... Are you sure they're ok to eat?",
-      [Lang.FR]: "Les Charognardes sont des baies qui poussent généralement sur les corps en décomposition : il n'est pas rare d'en apercevoir sur des zombies ou sur les cadavres d'animaux divers… Vous êtes sûr(e) que ça se mange ?",
+      [Lang.FR]: "Les charognardes sont des baies qui poussent généralement sur les corps en décomposition : il n’est pas rare d’en apercevoir sur des zombies ou sur les cadavres d’animaux divers… Vous êtes sûr(e) que ça se mange ?",
       [Lang.DE]: "Aasbeeren sind Beeren, die auf verwesten Leichen wachsen. Man findet sie oft auf Zombies, aber erst recht auf Tierkadavern...Willst du sie wirklich essen?",
       [Lang.ES]: "Crecen generalmente en los cuerpos en descomposición: no es raro verlos en los zombies o en cadáveres de animales diversos... ¿Estás seguro de que eso se come?"
     },
@@ -8627,13 +8627,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 215,
     name: {
       [Lang.EN]: "Sticky Pastry Ball",
-      [Lang.FR]: "Boule de pâtes visqueuse",
+      [Lang.FR]: "Boule de pâte visqueuse",
       [Lang.DE]: "Schleimige Kugel",
       [Lang.ES]: "Bola viscosa"
     },
     description: {
       [Lang.EN]: "A cake made from \"Fleshrooms\", a berry which basically grows on corpses...",
-      [Lang.FR]: "Un agrégat de \"Charognardes\", une baie qui pousse essentiellement sur des cadavres...",
+      [Lang.FR]: "Un agrégat de « charognardes », une baie qui pousse essentiellement sur des cadavres…",
       [Lang.DE]: "Eine glitschige Kugel aus zusammengeklebten \"Aasbeeren\" \"Aasbeeren\" wachsen hauptsächtlich auf Kadavern.",
       [Lang.ES]: "Una colonia de hongos carroñeros que crecen generalmente en los cuerpos en descomposición..."
     },
@@ -8660,7 +8660,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An old lump of flesh and skin of origin unknown. What do you propose doing with it?",
-      [Lang.FR]: "Un vieux bout de peau, ou de quoi que ce soit d'autre qui appartenait à un être vivant. Mais qu'est-ce que vous faites avec ça ?",
+      [Lang.FR]: "Un vieux bout de peau, ou de quoi que ce soit d’autre qui appartenait à un être vivant. Mais qu’est-ce que vous faites avec ça ?",
       [Lang.DE]: "Ein altes Hautstück oder irgend etwas anderes, das mal zu einem Lebewesen gehörte. Was willst du damit anstellen?",
       [Lang.ES]: "Un viejo pedazo de piel u otra cosa que perteneció al cuerpo de un ser vivo. ¿Pero qué puedes hacer con eso?"
     },
@@ -8687,7 +8687,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The best thing about this deformed lump of flesh is that the stench of decay hits you from ten metres away. Ideal for distracting zombies while you get the hell outta there!",
-      [Lang.FR]: "L'avantage de cette boule de chair difforme, c'est qu'elle sent la charogne à 10 mètres à la ronde. Pratique pour occuper les zombies quelques instants.",
+      [Lang.FR]: "L’avantage de cette boule de chair difforme, c'est qu’elle sent la charogne à 10 mètres à la ronde. Pratique pour occuper les zombies quelques instants.",
       [Lang.DE]: "Das tolle an dieser unförmigen Fleischkugel ist, dass sie auf 10 Meter nach Aas stinkt. Damit kannst du die Zombies 'ne Zeit lang beschäftigen.",
       [Lang.ES]: "La ventaja de esta bola deforme de carne, es que huele a carroña en 10 metros a la redonda. Muy útil para entretener a los zombies por unos instantes."
     },
@@ -8722,7 +8722,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This flask contains an oily liquid with incredible colours. Maybe if it is combined with something else, you can make something useful?",
-      [Lang.FR]: "Ce flacon contient un liquide aux couleurs... étonnantes. Peut-être qu'en le mélangeant avec autre chose, vous pourriez obtenir quelque chose d'utile ?",
+      [Lang.FR]: "Ce flacon contient un liquide aux couleurs… étonnantes. Peut-être qu’en le mélangeant avec autre chose, vous pourriez obtenir quelque chose d’utile ?",
       [Lang.DE]: "Dieses kleine Fläschen enthält eine fluoresziernde Flüssigkeit. Erstaunlich! Vielleicht kannst du ja was Nützliches brauen, wenn du die Substanz mit etwas anderem mischst?",
       [Lang.ES]: "Este frasco contiene un líquido de colores... sorprendentes. Tal vez mezclándolo con otra cosa obtengas algo útil."
     },
@@ -8800,7 +8800,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A metal coil allows small amounts of water to be condensed and collected from water vapour in the air. The problem is that the water is not drinkable as it is...",
-      [Lang.FR]: "Ce bout de ferraille tordue a permis de capter de l'eau, en petite quantité. Le problème, c'est qu'elle n'est pas potable, en l'état.",
+      [Lang.FR]: "Ce bout de ferraille tordue a permis de capter de l’eau, en petite quantité. Le problème, c’est qu’elle n’est pas potable en l’état.",
       [Lang.DE]: "Dieser total verformte Eisenbehälter hat eine kleine Menge Wasser aufgefangen.Das Problem ist, das du es nicht trinken kannst, da es schmutzig ist.",
       [Lang.ES]: "Una pieza de metal oxidado ha conservado una pequeña cantidad de agua. El problema es que no es potable."
     },
@@ -8844,7 +8844,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A metal coil allows small amounts of water to be condensed and collected from water vapor in the air. It's a very small amount actually, but it's better than nothing.",
-      [Lang.FR]: "Ce bout de ferraille tordue a permis de capter de l'eau, en petite quantité. C'est peu, mais c'est mieux que rien…",
+      [Lang.FR]: "Ce bout de ferraille tordue a permis de capter de l’eau, en petite quantité. C’est peu, mais c’est mieux que rien…",
       [Lang.DE]: "Dieser total verformte Eisenbehälter enthält eine kleine Menge gereinigtes Wasser. Es ist nicht viel, aber besser als nichts.)",
       [Lang.ES]: "Una pieza de metal oxidado ha conservado una pequeña cantidad de agua. No es mucha, pero es mejor que nada."
     },
@@ -8913,13 +8913,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 222,
     name: {
       [Lang.EN]: "Banned Citizen's Note",
-      [Lang.FR]: "Note d'un citoyen banni",
+      [Lang.FR]: "Note d’un citoyen banni",
       [Lang.DE]: "Notizzettel eines Verbannten",
       [Lang.ES]: "Nota de un habitante desterrado"
     },
     description: {
       [Lang.EN]: "This note was written by a banned citizen... Who knows what he could have written ?",
-      [Lang.FR]: "Ce bout de papier appartenait à un <em>citoyen banni</em>… Qui sait ce qu'il a bien pu y écrire ?",
+      [Lang.FR]: "Ce bout de papier appartenait à un <em>citoyen banni</em>… Qui sait ce qu’il a bien pu y écrire ?",
       [Lang.DE]: "Dieser Notizzettel gehörte einem <em>Verbannten</em>. Mal sehen, was er geschrieben hat...",
       [Lang.ES]: "Esta nota pertenecía a un Desterrado. ¿Qué pudo haber escrito?"
     },
@@ -8949,7 +8949,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This blood-soaked bandage belonged to an infected citizen...",
-      [Lang.FR]: "Le sang qui couvre ce pansement est celui d'un citoyen infecté...",
+      [Lang.FR]: "Le sang qui couvre ce pansement est celui d’un citoyen infecté…",
       [Lang.DE]: "Dieser blutdurchtränkte Verband wurde vormals von einem infizierten Bürger getragen...",
       [Lang.ES]: "Esta tirita ensangrentada fue previamente usada en la gangrena de un habitante infectado..."
     },
@@ -8967,7 +8967,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 224,
     name: {
       [Lang.EN]: "Cursed Cuddly Toy",
-      [Lang.FR]: "Teddy n'Ours maudit",
+      [Lang.FR]: "Teddy n’Ours maudit",
       [Lang.DE]: "Verfluchter Teddybär",
       [Lang.ES]: "Osito cariñosito maldito"
     },
@@ -9043,7 +9043,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's a bit big for you: it seems to have been previously owned by someone with a big belly and bad taste, as can clearly be seen from the white fur on the collar and cuffs...",
-      [Lang.FR]: "C'est un peu large pour vous : cette veste a, semble-t-il, été taillée pour une personne bedonnante et au mauvais goût certain, comme en atteste la moumoute blanche au col et aux manches...",
+      [Lang.FR]: "C’est un peu large pour vous : cette veste a, semble-t-il, été taillée pour une personne bedonnante et au mauvais goût certain, comme l’atteste la moumoute blanche au col et aux manches…",
       [Lang.DE]: "Ein wenig zu gross für dich. Sieht so aus als waren seine Vorbesitzer ein wenig beleibter und hatten schlechten Geschmack...was man ohne Zweifel erkennen kann.",
       [Lang.ES]: "Es un poco grande para ti: parece haber pertenecido a alguien con una gran barriga y mal gusto, como se puede ver claramente en el blanco del cuello y los puños."
     },
@@ -9071,7 +9071,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "These old strides reek of urine, and have been repaired regularly. They probably look better on... (ON FIRE!) They'll suit you perfectly!",
-      [Lang.FR]: "Ce vieux pantalon sent l'urine, est taché à plusieurs endroits et est tout juste bon à servir de combustible. Il vous va à merveille.",
+      [Lang.FR]: "Ce vieux pantalon sent l’urine, est taché à plusieurs endroits et est tout juste bon à servir de combustible. Il vous va à merveille.",
       [Lang.DE]: "Diese alten Fetzen riechen nach Urin und wurden mehrmals geflickt. Besser aussehen würden sie....ohh, sie passt Dir perfekt.",
       [Lang.ES]: "Estos viejos pantalones huelen a orina y se han reparado con regularidad. Probablemente se vean mejor en... (¡ENCENDIDO!) ¡Te quedarán perfectamente!"
     },
@@ -9099,7 +9099,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A hat which have been used as a nest by several generations of pigeons and other malodorous wildlife. The interior lining of dried droppings gives it a strange texture... and makes your head itch when you put it on.",
-      [Lang.FR]: "Un bonnet qui a dû servir de nid à plusieurs générations de pigeons et autres nuisibles malodorants. Les fientes séchées tapissées à l'intérieur lui confère une texture étrange... Et ça vous gratte la tête quand vous l'enfilez.",
+      [Lang.FR]: "Un bonnet qui a dû servir de nid à plusieurs générations de pigeons et autres nuisibles malodorants. Les fientes séchées qui tapissent l’intérieur lui confèrent une texture étrange… et ça vous gratte la tête quand vous l’enfilez.",
       [Lang.DE]: "Viele seltsame Gestalten haben diese stinkende Mütze schon getragen, und trotzdem geht dein Herz auf, als du sie aufsetzt.",
       [Lang.ES]: "Un sombrero que ha sido utilizado como nido por varias generaciones de palomas y otros animales malolientes. El revestimiento interior de excrementos secos le da una textura extraña... Y te pica la cabeza cuando te lo pones."
     },
@@ -9121,13 +9121,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 229,
     name: {
       [Lang.EN]: "Foul-smelling Vintage Suit",
-      [Lang.FR]: "Costume malodorant d'une autre époque",
+      [Lang.FR]: "Costume malodorant d’une autre époque",
       [Lang.DE]: "Übelriechender Anzug aus einer anderen Zeit",
       [Lang.ES]: "Traje de Papá Noel"
     },
     description: {
       [Lang.EN]: "This outfit suits you down to the ground (some say that it even smells like you). You suddenly feel like you should be bringing joy to your neighbours by sliding discretely down their chimney with your arms full of gifts. You can use this tactic to burgle, pillage and loot your way to happiness at your neighbours' expense. Ah, the magic of Cristmas...",
-      [Lang.FR]: "Ce costume vous va comme un charme (les mauvaises langues diront que c'est lié à l'odeur). Vous vous sentez soudainement l'envie d'apporter le bonheur dans la maison de vos voisins en vous y glissant discrètement par la cheminée avec des cadeaux plein les bras. Vous pouvez aussi choisir d'utiliser cet avantage pour piller sans vergogne leurs taudis pour repartir avec des cadeaux plein les poches. C'est un peu ça, la magie de Noël.",
+      [Lang.FR]: "Ce costume vous va comme un gant (les mauvaises langues diront que c'est lié à l’odeur). Vous vous sentez soudainement l’envie d’apporter le bonheur dans la maison de vos voisins en vous y glissant discrètement par la cheminée avec des cadeaux plein les bras. Vous pouvez aussi choisir d’utiliser cet avantage pour piller sans vergogne leurs taudis et repartir avec des cadeaux plein les poches. C’est un peu ça, la magie de Noël.",
       [Lang.DE]: "Als du diesen Anzug anziehst, verspürst du den Drang, deinen Nachbarn eine Freude zu machen und seltsame Eintrittswege zu wählen. Nutze die Chance und bestehle deine Nachbarn nach Herzenslust.",
       [Lang.ES]: "Este atuendo te queda hasta el suelo (algunos dicen que incluso huele a ti). De repente sientes que deberías alegrar a tus vecinos deslizandote discretamente por sus chimeneas con los brazos llenos de regalos. Puedes usar esto como una táctica para robar, saquear y birlar tu camino hacia la felicidad a tus vecinos. Ah, la magia de la Navidad..."
     },
@@ -9227,7 +9227,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This disgusting lump of flesh must have been torn off another citizen and left with the worms for a while. The odious stench could probably even cover your own atrocious body odour! This item will significantly increase your chances of surviving a little camping trip (you must be carrying the item to benefit from the bonus).",
-      [Lang.FR]: "Cet horrible lambeau de chair a dû être arraché à un autre citoyen, avant d'être abandonné aux vers pendant quelques temps. Son odeur atroce devrait pouvoir couvrir votre propre odeur corporelle : cet objet augmente sensiblement vos chances de survie en cas de camping (vous devez le garder sur vous pour profiter de cet avantage).",
+      [Lang.FR]: "Cet horrible lambeau de chair a dû être arraché à un autre citoyen, avant d’être abandonné aux vers pendant quelques temps. Son odeur atroce devrait pouvoir couvrir votre propre odeur corporelle : cet objet augmente sensiblement vos chances de survie en cas de camping (vous devez le garder sur vous pour profiter de cet avantage).",
       [Lang.DE]: "Dieser übelriechende Hautfetzen gehörte früher mal einem deiner Mitbürger. Jetzt gehört er den Maden... Mit seinem unerträglichen Gestank kannst du deinen eigenen Körpergeruch überdecken, so dass dich die Untoten nicht mehr so gut riechen können. Benutze diesen Gegenstand, um deine Überlebenschancen beim Campen zu verbessern (Dazu musst du den Hautfetzen bei Dir tragen).",
       [Lang.ES]: "Esta horripilante bolsa de piel fue arrancada a algún pobre hombre. Su mal olor te servirá para camuflar tu aroma a carne fresca. Aumenta las probabilidades de sobrevivir al acampar. Debes llevarlo puesto para recibir el bonus."
     },
@@ -9254,13 +9254,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 232,
     name: {
       [Lang.EN]: "Novelty Torch (off)",
-      [Lang.FR]: "Maglite Pif'Gadget (éteinte)",
+      [Lang.FR]: "Maglite Pif Gadget (éteinte)",
       [Lang.DE]: "MagLite Kinderlampe (aus)",
       [Lang.ES]: "Linterna Gagdet (apagada)"
     },
     description: {
       [Lang.EN]: "This big, dubiously designed pocket torch would be really useful for your searches in the desert were it not for the fact that day and night are but concepts in MyHordes. You might be able to find another use for it though.",
-      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l'allumer, il suffit d'appuyer sur le nez du gros chien jaune, sur la poignée.",
+      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l’allumer, il suffit d’appuyer sur le nez du gros chien jaune, sur la poignée.",
       [Lang.DE]: "Diese große Taschenlampe ist wirklich nützlich für die Suche in der Wüste, vor allem Nachts. Möglicherweise kan man noch eine andere Verwendung für sie finden, wenn sie angehen würde....",
       [Lang.ES]: "Esta gran linterna de forma rara puede serte útil en tus búsquedas en el desierto. Si solo tuvieras una pila..."
     },
@@ -9292,13 +9292,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 233,
     name: {
       [Lang.EN]: "Novelty Torch (1 charge)",
-      [Lang.FR]: "Maglite Pif'Gadget (1 charge)",
+      [Lang.FR]: "Maglite Pif Gadget (1 charge)",
       [Lang.DE]: "MagLite Kinderlampe (1 Ladung)",
       [Lang.ES]: "Linterna Gagdet (1 carga)"
     },
     description: {
       [Lang.EN]: "This big, dubiously designed pocket torch would be really useful for your searches in the desert were it not for the fact that day and night are but concepts in MyHordes. You might be able to find another use for it though.",
-      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l'allumer, il suffit d'appuyer sur le nez du gros chien jaune, sur la poignée. Vous notez que la lampe fait maintenant \"ouh ouh ouh\" quand vous la secouez.",
+      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l’allumer, il suffit d’appuyer sur le nez du gros chien jaune, sur la poignée. Vous notez que la lampe fait maintenant « ouh ouh ouh » quand vous la secouez.",
       [Lang.DE]: "Diese große Taschenlampe ist wirklich nützlich für die Suche in der Wüste, vor allem Nachts. Möglicherweise kann man noch eine andere Verwendung für sie finden.",
       [Lang.ES]: "Esta gran linterna de forma rara puede serte útil en tus búsquedas en el desierto."
     },
@@ -9333,13 +9333,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 234,
     name: {
       [Lang.EN]: "Novelty Torch (2 charges)",
-      [Lang.FR]: "Maglite Pif'Gadget (2 charges)",
+      [Lang.FR]: "Maglite Pif Gadget (2 charges)",
       [Lang.DE]: "MagLite Kinderlampe (2 Ladungen)",
       [Lang.ES]: "Linterna Gagdet (2 cargas)"
     },
     description: {
       [Lang.EN]: "This big, dubiously designed pocket torch would be really useful for your searches in the desert were it not for the fact that day and night are but concepts in MyHordes. You might be able to find another use for it though.",
-      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l'allumer, il suffit d'appuyer sur le nez du gros chien jaune, sur la poignée. Vous notez que la lampe fait maintenant \"ouh ouh ouh\" quand vous la secouez.",
+      [Lang.FR]: "Cette grosse lampe de poche au design douteux pourrait bien vous être utile pour vos fouilles dans le désert. Pour l’allumer, il suffit d’appuyer sur le nez du gros chien jaune, sur la poignée. Vous notez que la lampe fait maintenant « ouh ouh ouh » quand vous la secouez.",
       [Lang.DE]: "Diese große Taschenlampe ist wirklich nützlich für die Suche in der Wüste, vor allem Nachts. Möglicherweise kann man noch eine andere Verwendung für sie finden.",
       [Lang.ES]: "Esta gran linterna de forma rara puede serte útil en tus búsquedas en el desierto."
     },
@@ -9363,13 +9363,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 235,
     name: {
       [Lang.EN]: "Traveller's Corpse",
-      [Lang.FR]: "Cadavre d'un voyageur",
+      [Lang.FR]: "Cadavre d’un voyageur",
       [Lang.DE]: "Leiche eines Reisenden",
       [Lang.ES]: "Cadáver de un viajero"
     },
     description: {
       [Lang.EN]: "This corpse isn't from yesterday: the worms have already eaten a decent amount of whoever it was... Are you sure you want to wander around with this monstrosity on your shoulders?",
-      [Lang.FR]: "Ce cadavre ne date pas d'hier : les vers ont déjà bouffé une bonne partie de ce qui pouvait l'être... Vous êtes sûr(e) que vous voulez vous promener avec cette horreur sur les épaules ?",
+      [Lang.FR]: "Ce cadavre ne date pas d’hier : les vers ont déjà bouffé une bonne partie de ce qui pouvait l’être… Vous êtes sûr(e) que vous voulez vous promener avec cette horreur sur les épaules ?",
       [Lang.DE]: "Diese Leiche liegt hier schon ein bisschen länger rum: Fliegenmaden haben sich schon an ihm zu schaffen gemacht und den größten Teil gegessen... Bist du sicher, dass du DIESES DING schultern möchtest?",
       [Lang.ES]: "Los gusanos no han dejado mucho... ¿Estás seguro de querer llevar eso en los hombros?"
     },
@@ -9447,7 +9447,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Bones which appear to have been chewed by a beast or... someone. Something unpleasant is going on in town.",
-      [Lang.FR]: "Des ossements qui ont l'air d'avoir été rongés par une bête ou... quelqu'un. Il y a quelque chose de pas très net dans cette ville.",
+      [Lang.FR]: "Des ossements qui ont l’air d’avoir été rongés par une bête ou… quelqu’un. Il y a quelque chose de pas très net dans cette ville.",
       [Lang.DE]: "Loses herumliegendes Gebein. Sieht aus, als ob es von einem 'wilden Tier' angenagt worden wäre... Die Bissspuren sehen aber menschlich aus. Irgendetwas stimmt hier nicht...",
       [Lang.ES]: "Los huesos han sido roídos por algo o... alguien. Este pueblo me sorprende cada vez más."
     },
@@ -9471,7 +9471,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A very popular model among smoke-bomb fans, this one smells of pine trees. Please note: this object deletes all entries in the register from the last 3 minutes. It also conceals your next movements for one minute after use. WARNING: use this object AFTER having carried out the actions you wish to conceal...",
-      [Lang.FR]: "Un modèle très courant de fumigènes, celui-ci ayant la particularité de sentir le conifère. NOTE : cet objet efface les entrées du registre des 3 dernières minutes. Il dissimule aussi votre prochain mouvement s'il est effectué au plus tard 1 minute après l'utilisation du fumigène. ATTENTION : utilisez cet objet APRÈS avoir réalisé les actions que vous souhaitez masquer...",
+      [Lang.FR]: "Un modèle très courant de fumigène, celui-ci ayant la particularité de sentir le conifère. NOTE : cet objet efface les entrées du registre des 3 dernières minutes. Il dissimule aussi votre prochain mouvement s’il est effectué au plus tard 1 minute après l’utilisation du fumigène. ATTENTION : utilisez cet objet APRÈS avoir réalisé les actions que vous souhaitez masquer…",
       [Lang.DE]: "Es handelt sich um eine bekannte Rauchgranatenmarke, die herzlich frisch nach Tannenzapfen riecht. BEACHTE: Dieser Gegenstand löscht drei Minuten lange alle Registereinträge. Die letzte Bewegungsaktion wird gelöscht, wenn sie spätestens eine Minute nach Benutzung der Rauchgranate erfolgt. ACHTUNG: Die Rauchgranate bitte erst NACH deiner Verheimlichungsaktion werfen.",
       [Lang.ES]: "Además de perfumar el ambiente, te permite borrar las notas en el Registro de los 3 últimos minutos y ocultar también tu próximo movimiento si es realizado en el minuto después de su uso. Atención: úsalo DESPUÉS de haber realizado las acciones que deseas ocultar, y en el Ultramundo..."
     },
@@ -9498,7 +9498,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A harmless ball of sand (with some gravel for good measure) which you are just itching to launch into another citizen's face. You have no idea where this bizarre craving came from.",
-      [Lang.FR]: "Une banale boule de sable (avec quelques graviers en prime) qu'il vous démange de jeter au visage d'un autre citoyen. Vous ignorez d'où vous vient cette envie bizarre.",
+      [Lang.FR]: "Une banale boule de sable (avec quelques graviers en prime) qu’il vous démange de jeter au visage d’un autre citoyen. Vous ignorez d’où vous vient cette envie bizarre.",
       [Lang.DE]: "Du hältst eine schlichte Sandkugel in der Hand, die du vorher mit ein paar fiesen Kieselsteinchen angereicherst hast. HeHe! Irgendwie verspürst du gerade eine unglaubliche Lust diesen Ball jemanden ins Gesicht zu werfen. Wenn schon kein Schnee, dann wenigstens 'ne Sandballschlacht!",
       [Lang.ES]: "Una bola de arena inofensiva (con un poco de grava por si acaso) que estás deseando lanzar a la cara de otro. No tienes idea de dónde vino este extraño deseo."
     },
@@ -9543,7 +9543,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -9738,7 +9738,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -9837,7 +9837,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10002,13 +10002,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 242,
     name: {
       [Lang.EN]: "Construction Blueprint (very rare!)",
-      [Lang.FR]: "Plan de chantier (très rare !)",
+      [Lang.FR]: "Plan de chantier (très rare !)",
       [Lang.DE]: "Normaler Bauplan (sehr selten!)",
       [Lang.ES]: "Plano de construcción (¡muy raro!)"
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10085,7 +10085,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 243,
     name: {
       [Lang.EN]: "Architect's Chest",
-      [Lang.FR]: "Coffre d'architecte",
+      [Lang.FR]: "Coffre d’architecte",
       [Lang.DE]: "Architektenkoffer",
       [Lang.ES]: "Maletín de arquitecto"
     },
@@ -10127,7 +10127,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 244,
     name: {
       [Lang.EN]: "Sealed Architect's Chest",
-      [Lang.FR]: "Coffre d'architecte scellé",
+      [Lang.FR]: "Coffre d’architecte scellé",
       [Lang.DE]: "Versiegelter Architektenkoffer",
       [Lang.ES]: "Cofre de arquitecto sellado"
     },
@@ -10184,7 +10184,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Now finding an egg should be comforting, but one thought won't leave your mind, where is the bloody chicken...",
-      [Lang.FR]: "Un œuf voilà qui devrait vous réconforter, mais une seule idée hante votre esprit, où est donc cette satanée poule...",
+      [Lang.FR]: "Un œuf, voilà qui devrait vous réconforter… mais une seule idée hante votre esprit : où est donc cette satanée poule ?",
       [Lang.DE]: "Hier in dieser Einöde ein Ei zu finden, sollte dich eigentlich glücklich machen. Aber eine Frage lässt dir einfach keine Ruhe: Wo zum Teufel steckt das verdammte Huhn...",
       [Lang.ES]: "Eso sí que va a mejorar tu vida, pero una pregunta te viene a la mente: ¿Dónde está esa condenada gallina?..."
     },
@@ -10258,7 +10258,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It is large, juicy and makes a \"tic tac\" noise.",
-      [Lang.FR]: "Il est très gros, juteux et il fait “tic tac”.",
+      [Lang.FR]: "Il est très gros, juteux et il fait « tic tac ».",
       [Lang.DE]: "Sie ist sehr groß, fruchtig und macht \"tick-tack\".",
       [Lang.ES]: "Fresco, jugoso y hace \"tic tac\"."
     },
@@ -10293,7 +10293,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This small leather bag would appear to contain documents of some sort. You pray harder than you've ever prayed before that it contains some adult literature... or the blueprints for a new, all-powerful building, and not a faded facsimile of the shipping forecast...",
-      [Lang.FR]: "Cette petite sacoche en cuir semble contenir des documents. Vous priez très fort pour que cela soit un magazine adulte ou le plan d'un nouveau chantier surpuissant, et pas un quelconque relevé comptable...",
+      [Lang.FR]: "Cette petite sacoche en cuir semble contenir des documents. Vous priez très fort pour que cela soit un magazine adulte ou le plan d’un nouveau chantier surpuissant, et pas un quelconque relevé comptable…",
       [Lang.DE]: "Diese kleine Ledertasche scheint Unterlagen zu enthalten. Du betest inständig, dass es sich dabei um ein Männermagazin handelt, oder den Bauplan für ein neues, mächiges Gebäude. ...und nicht um die verblichenen Kopien einer Umsatzschätzung der Buchhaltung.",
       [Lang.ES]: "Parece que tiene documentos. Rezas por que tenga una revista para adultos o los planos de algo poderoso. Por favor, todo menos dinero..."
     },
@@ -10353,7 +10353,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This hi-tech key allows you to open doors secured up until level 6.2 AOC, only elite technicians are deigned to have one in their possession. Unfortunately, as yours is in pitiful condition, this key will only open one more door.",
-      [Lang.FR]: "Cette clé high-tech permet d'ouvrir les portes sécurisées de niveau 6.2 AOC, seuls les membres appartenant à l'élite peuvent se targuer d'avoir une de ces clés en leur possession. Malheureusement, étant en piteux état, cette clé ne pourra ouvrir qu'une seule porte.",
+      [Lang.FR]: "Cette clé high-tech permet d’ouvrir les portes sécurisées de niveau 6.2 AOC ; seuls les membres de l’élite peuvent se targuer d’avoir une de ces clés en leur possession. Malheureusement, étant en piteux état, cette clé ne pourra ouvrir qu’une seule porte.",
       [Lang.DE]: "Mit diesem HighTech-Schlüssel lassen sich Türen der Sicherheitsklasse 6.2 AOC öffnen. Nur Angehörige der Elite können sich damit brüsten, so einen Schlüssel zu besitzen. Leider ist der Schlüssel in einem so schlechten Zustand, dass er nur eine einzige Tür öffnet.",
       [Lang.ES]: "Esta llave de alta tecnología te permite abrir puertas aseguradas hasta el nivel 6.2 AOC, solo los técnicos de élite son dignos de tener una en su poder. Desafortunadamente, como la llave está en lamentables condiciones, solo te servirá para abrir una puerta más."
     },
@@ -10377,7 +10377,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This key, a favourite amongst up-and-coming burglars, allows you to open any door in a matter of seconds. So easily in fact you might ask yourself what is the point in having normal keys. Unfortunately, as yours is in pitiful condition, this key will only open one more door.",
-      [Lang.FR]: "Cette clé, grand apanage des cambrioleurs en herbe, permet d'ouvrir n'importe quelle porte en quelques secondes, c'est à se demander à quoi peuvent bien servir les clés traditionnelles. Malheureusement, étant en piteux état, cette clé ne pourra ouvrir qu'une seule porte.",
+      [Lang.FR]: "Cette clé, grand apanage des cambrioleurs en herbe, permet d’ouvrir n’importe quelle porte en quelques secondes : c’est à se demander à quoi peuvent bien servir les clés traditionnelles. Malheureusement, étant en piteux état, cette clé ne pourra ouvrir qu’une seule porte.",
       [Lang.DE]: "Dieser Schlüssel ist der Liebling aller Einbrecher und öffnet Türen so rasend schnell, dass man sich glatt fragt, warum man überhaupt noch normale Schlüssel benutzt. Leider ist der Schlüssel in einem so schlechten Zustand, dass er nur eine einzige Tür öffnet.",
       [Lang.ES]: "Esta llave, muy apreciada por los ladrones de casas, abre cualquier puerta en segundos. Entonces, ¿para qué sirven las llaves tradicionales? Desgraciadamente, su mal estado solo permite abrir una puerta."
     },
@@ -10401,7 +10401,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This blank allows you to obtain a bump key, a favourite amongst up-and-coming burglars, which will allow you to open any door in a matter of seconds...",
-      [Lang.FR]: "Certaines pièces sont de vraies boîtes de conserve, rien de mieux qu'un outil approprié pour aller à la pêche aux objets utiles ! Malheureusement, étant en piteux état, ce décapsuleur ne pourra ouvrir qu'une seule porte.",
+      [Lang.FR]: "Certaines pièces sont de vraies boîtes de conserve, rien de mieux qu’un outil approprié pour aller à la pêche aux objets utiles ! Malheureusement, étant en piteux état, ce décapsuleur ne pourra ouvrir qu’une seule porte.",
       [Lang.DE]: "Einige der Zimmer sind wahre Flaschenhälse. Darum ist das das perfekte Werkzeug, um sich Zutritt zu verschaffen und den einen oder anderen nützlichen Gegenstand herauszuholen! Leider ist der Flaschenöffner in einem so schlechten Zustand, dass er nur eine einzige Tür öffnet.",
       [Lang.ES]: "Como no tienes cervezas que abrir, mejor te pones a abrir puertas en busca de objetos útiles. Debido a su mal estado, solo puedes abrir una puerta con él."
     },
@@ -10425,7 +10425,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This hi-tech blank will allow you to open secured doored rated up to level 6.2 AOC.",
-      [Lang.FR]: "Cette empreinte de clé high-tech permettra d'ouvrir les portes sécurisées de niveau 6.2 AOC.",
+      [Lang.FR]: "Cette empreinte de clé high-tech permettra d’ouvrir les portes sécurisées de niveau 6.2 AOC.",
       [Lang.DE]: "Mit diesem Abdruck des HighTech-Schlüssels lassen sich Türen der Sicherheitsklasse 6.2 AOC öffnen.",
       [Lang.ES]: "La llave de alta tecnología de este molde te permitirá abrir puertas seguras clasificadas hasta el nivel 6.2 AOC."
     },
@@ -10449,7 +10449,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This blank allows you to obtain a bump key, a favourite amongst up-and-coming burglars, which allows you to open any door in a matter of seconds...",
-      [Lang.FR]: "Cette empreinte de clé vous permettra d'obtenir une clé à percussion, grand apanage des cambrioleurs en herbe, elle permet d'ouvrir n'importe quelle porte en quelques secondes.",
+      [Lang.FR]: "Cette empreinte de clé vous permettra d’obtenir une clé à percussion : grand apanage des cambrioleurs en herbe, elle permet d’ouvrir n’importe quelle porte en quelques secondes.",
       [Lang.DE]: "Mit diesem Abdruck kannst du einen Schlagschlüssel, den Liebling aller Einbrecher, herstellen. Damit lassen sich Türen so rasend schnell öffnen, dass man sich glatt fragt, warum man überhaupt noch normale Schlüssel benutzt.",
       [Lang.ES]: "Este molde te permitirá obtener una llave de percusión, dicha llave es muy apreciada por los ladrones incipientes y permite abrir cualquier puerta en segundos."
     },
@@ -10531,7 +10531,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10586,7 +10586,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10651,13 +10651,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 258,
     name: {
       [Lang.EN]: "Hotel Blueprint (very rare!)",
-      [Lang.FR]: "Plan de chantier (très rare !)",
+      [Lang.FR]: "Plan de chantier (très rare !)",
       [Lang.DE]: "Hotel-Bauplan (sehr selten!)",
       [Lang.ES]: "Plano de construcción de hotel (¡muy raro!)"
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10708,7 +10708,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10763,7 +10763,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10828,13 +10828,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 261,
     name: {
       [Lang.EN]: "Bunker Blueprint (very rare!)",
-      [Lang.FR]: "Plan de chantier (très rare !)",
+      [Lang.FR]: "Plan de chantier (très rare !)",
       [Lang.DE]: "Bunker-Bauplan (sehr selten!)",
       [Lang.ES]: "Plano de construcción de búnker (¡muy raro!)"
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10885,7 +10885,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -10940,7 +10940,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -11005,13 +11005,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 264,
     name: {
       [Lang.EN]: "Hospital Blueprint (very rare!)",
-      [Lang.FR]: "Plan de chantier (très rare !)",
+      [Lang.FR]: "Plan de chantier (très rare !)",
       [Lang.DE]: "Hospital-Bauplan (sehr selten!)",
       [Lang.ES]: "Plano de construcción de hospital (¡muy raro!)"
     },
     description: {
       [Lang.EN]: "You are holding what appears to be a construction blueprint! It's difficult to say exactly what type of project it is for though, it needs to be studied before it will become any use whatsoever.",
-      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s'agit, il vous faudrait l'étudier pour en tirer quoi que ce soit.",
+      [Lang.FR]: "Vous tenez entre vos mains ce qui ressemble à un projet de chantier ! Difficile de comprendre plus précisément ce dont il s’agit, il vous faudrait l’étudier pour en tirer quoi que ce soit.",
       [Lang.DE]: "Dieser Bauplan ermöglicht es, ein neues Gebäude in der Stadt zu bauen.",
       [Lang.ES]: "¡Tienes entre tus manos lo que parece un plano de construcción! Es difícil entender lo que es, habría que estudiarlo para sacar conclusiones."
     },
@@ -11062,7 +11062,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You encounter a vaporous form that seems to be lamenting there. Perhaps you could collect it and find some use for it.",
-      [Lang.FR]: "Vous rencontrez une forme vaporeuse qui semble se lamenter sur place, peut-être pourriez-vous la récupérer et en trouver une quelconque utilité.",
+      [Lang.FR]: "Vous rencontrez une forme vaporeuse qui semble se lamenter sur place. Peut-être pourriez-vous la récupérer et lui trouver une quelconque utilité.",
       [Lang.DE]: "Eine Schwache Seele. Einmal in der Bank abgelegt, kann ein Schamane sie nehmen und in eine starke Seele umwandeln. Sie kann einen Schamanen noch in vielen anderen Situationen nützen.",
       [Lang.ES]: "Encuentras una forma vaporosa que parece lamentarse en su sitio. Quizás podrías recogerla y encontrarle alguna utilidad."
     },
@@ -11149,7 +11149,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This doesn't look like your average lost soul... Maybe you should be a little careful with this one. In fact maybe you should talk to your resident voodooman...",
-      [Lang.FR]: "Cette âme de citoyen a été abandonnée, sans considération, trop longtemps. Aujourd'hui cette entité emplie de haine vient alimenter les mauvaises ondes de l'Outre-Monde, vous devriez vite vous en occuper !",
+      [Lang.FR]: "Cette âme de citoyen a été trop longtemps abandonnée sans considération. Aujourd’hui, cette entité emplie de haine vient alimenter les mauvaises ondes de l’Outre-Monde : vous devriez vite vous en occuper !",
       [Lang.DE]: "Die Seele dieses Bürgers wurde schon zu lange ohne Rücksicht auf Rücksicht verlassen. Heute kommt dieses von Hass erfüllte Wesen, um die schlechten Vibes der Überseewelt zu nähren, ihr solltet euch schnell darum kümmern!",
       [Lang.ES]: "Esto no se parece al alma perdida promedio ... Tal vez deberías tener un poco de cuidado con esta. De hecho, tal vez deberías hablar con el Chamán de tu pueblo..."
     },
@@ -11192,7 +11192,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You encounter a vaporous form that seems to be lamenting there. Perhaps you could collect it and find some use for it.",
-      [Lang.FR]: "Vous rencontrez une forme vaporeuse qui semble se lamenter sur place, peut-être pourriez-vous la récupérer et en trouver une quelconque utilité.",
+      [Lang.FR]: "Vous rencontrez une forme vaporeuse qui semble se lamenter sur place. Peut-être pourriez-vous la récupérer et lui trouver une quelconque utilité.",
       [Lang.DE]: "Eine Schwache Seele. Einmal in der Bank abgelegt, kann ein Schamane sie nehmen und in eine starke Seele umwandeln. Sie kann einen Schamanen noch in vielen anderen Situationen nützen.",
       [Lang.ES]: "Encuentras una forma vaporosa que parece lamentarse en su sitio. Quizás podrías recogerla y encontrarle alguna utilidad."
     },
@@ -11235,7 +11235,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You look at this oversized mug of beer with melancholy... Warm and tasteless, but surely the best thing you will have drunk since the Apocalypse. Something to remember the good old Oktoberfest days...",
-      [Lang.FR]: "Vous regardez avec mélancolie cette chope de bière surdimensionnée... Chaude et insipide, mais sûrement la meilleure chose que vous aurez bue depuis l'Apocalypse. De quoi se remémorer avec émotion l'Oktoberfest...",
+      [Lang.FR]: "Vous regardez avec mélancolie cette chope de bière surdimensionnée… Chaude et insipide, mais sûrement la meilleure chose que vous aurez bue depuis l’apocalypse. De quoi se remémorer avec émotion l’Oktoberfest…",
       [Lang.DE]: "In Wehmut versunken starrst du diesen überdimensionalen Bierkrug an... Sicher warm und geschmacklos, aber das Beste, das du seit der Apokalypse getrunken hast. Du musst wieder an all die verrückten Tage in München denken...",
       [Lang.ES]: "Sumergido en tu desesperación, te topas con un jarro de cerveza. ¡Aleluya!, quisieras decir, pero está caliente, no tiene espuma y sabe a orina. Al fin y al cabo es lo mejor que te pudo suceder hoy. ¿Salud?"
     },
@@ -11281,7 +11281,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A tasty and edible snack... even after hanging around the ground for months. It tastes as if it was soaked in petrol (unfortunately too little to be used for the tank to the southwest of town...) Beyond making you full, it can also amuse: it strongly reminds you of the hat of Princess Beatrice's wedding.",
-      [Lang.FR]: "Une collation savoureuse et comestible... même après avoir traîné au sol des mois durant. Il sent comme s'il était imbibé d'essence (malheureusement trop peu pour être utilisé pour le char au sud-ouest de la ville...). Il semble qu'il a été utilisé comme marteau et comme nurserie par des vers de farine. En tout cas, il vous rappelle fortement le chapeau de mariage de la princesse Beatrice.",
+      [Lang.FR]: "Une collation savoureuse et comestible… même après avoir traîné au sol des mois durant. Il sent comme s’il était imbibé d’essence (malheureusement trop peu pour être utilisé pour le char au sud-ouest de la ville…). Il semble qu’il a été utilisé comme marteau et comme nurserie par des vers de farine. En tout cas, il vous rappelle fortement le chapeau de mariage de la princesse Beatrice.",
       [Lang.DE]: "Ein leckerer, essbarer Snack... zumindest war es das einmal. Auf dieser Brezel wurde herumgetreten, sie riecht, als würde sie in Benzin getränkt (leider zu wenig, um sie für den Panzer im Südwesten der Stadt zu verwenden - schade) und es scheint, als wäre sie als Hammer oder als Zuhause für einen Holzwurm verwendet zu sein. Auf jedenfall erinnert sie dich jetzt stark an Prinzessin Beatrices Hochzeitshut.",
       [Lang.ES]: "Un delicioso bollo, o al menos lo fue una vez. Fue pisado, lamido y escupido y hasta usado para rascarse la espalda (algunos vellos pegados hacen pensar eso). Las larvas que le rodean se agitan, tan malo no debe ser. Alguna utilidad le encontrarás."
     },
@@ -11319,7 +11319,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The only form of life who can really give you love in this cursed hell. As far as you are familiar with dogs, this one is loyal, with sharp jaws and can grunt wonderfully. In the worst case, the butcher will be happy to \"take care\" of this \"sausage dog\"...",
-      [Lang.FR]: "Le seul être qui pourra vraiment vous donner de l'amour dans ce maudit enfer. Pour autant que vous soyez familier avec les chiens, celui-ci est fidèle, avec des mâchoires acérées et peut grogner à merveille. Dans le pire des cas, le boucher se fera un plaisir de \"prendre soin\" de ce \"chien-saucisse\"...",
+      [Lang.FR]: "Le seul être qui pourra vraiment vous donner de l’amour dans ce maudit enfer. Pour autant que vous soyez familier avec les chiens, celui-ci est fidèle, avec des mâchoires acérées, et peut grogner à merveille. Dans le pire des cas, le boucher se fera un plaisir de « prendre soin » de ce « chien-saucisse »…",
       [Lang.DE]: "Der einzige in diesem gottverlassenen Ort, der dir wirklich Liebe schenken kann, ohne dir danach deine Pillen zu stehlen. Soweit du dich mit Hunden auskennst, sieht er ziemlich seltsam aus, aber er ist treu, hat scharfe Zähne und kann wunderbar knurren. Und sollte es doch mal zum schlimmsten Fall kommen, wird sich der Metzger sicher freuen, sich um ihn zu \"kümmern\"...",
       [Lang.ES]: "Pateando latas y basura, le das a algo blando y con el golpe chilló. ¡Oh, qué lindo, un perrito! Te mira con sus enormes y tiernos ojos. En este lugar olvidado por Dios, solo tú podrías darle cariño. Sus dientes son afilados y te demuestra que sabe cuidar la casa haciendo un gruñido. En el peor de los casos, el carnicero... no, no."
     },
@@ -11403,13 +11403,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 272,
     name: {
       [Lang.EN]: "Kalashni-Splash",
-      [Lang.FR]: "Kalachnik'eau",
+      [Lang.FR]: "Kalachnik’eau",
       [Lang.DE]: "Kalaschni-Splash",
       [Lang.ES]: "Aguashnikov"
     },
     description: {
       [Lang.EN]: "A powerful water weapon, whose broken mechanism is only enough for one shot.",
-      [Lang.FR]: "Une puissante sulfateuse à eau, son mécanisme grippé ne résistera pas à plus d'un assaut.",
+      [Lang.FR]: "Une puissante sulfateuse à eau : son mécanisme grippé ne résistera pas à plus d’un assaut.",
       [Lang.DE]: "Eine mächtige Wasserwaffe, dessen defeker Mechanismus nur noch für einen Schuss reicht.",
       [Lang.ES]: "Una poderosa arma de agua, cuyo mecanismo roto solo alcanza para un disparo."
     },
@@ -11448,7 +11448,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This rickety desk was clearly built in a rush. Dropped from the top of the ramparts, however, it could prove most useful by crushing some zombies.",
-      [Lang.FR]: "Ce bureau monté approximativement est bancal et peu élégant. Lâché du haut d'un rempart, il pourra se rendre utile en écrasant des zombies.",
+      [Lang.FR]: "Ce bureau monté approximativement est bancal et peu élégant. Lâché du haut d’un rempart, il pourra se rendre utile en écrasant des zombies.",
       [Lang.DE]: "Dieser wackelige Tisch wurde offensichtlich in Eile gebaut. Doch könnte er, von den Barrikaden geworfen, bestimmt gut einige Zombies zerquetschen.",
       [Lang.ES]: "Este escritorio destartalado fue claramente construido con prisa. Sin embargo, lanzado desde lo alto de las murallas podría resultar más útil aplastando a algunos zombies."
     },
@@ -11472,7 +11472,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This vending machine has been of no use since the pillaging started, it can become very useful very quickly should you decide to toss it off the top of the ramparts.",
-      [Lang.FR]: "Ce distributeur n'a plus aucune utilité depuis la fin des pillages, il peut faire cependant des ravages une fois balancé du haut d'un rempart.",
+      [Lang.FR]: "Ce distributeur n’a plus aucune utilité depuis la fin des pillages ; il pourra cependant faire des ravages, une fois balancé du haut d’un rempart.",
       [Lang.DE]: "Ich weiß was du denkst: \"Kann dieser Automat nicht 20 Rationen Wasser und 50 Tüten Chips enthalten?!?\" Dummerweise sieht das nicht so aus...aber immerhin ist er sehr klotzig und enthält ein paar Knochen.",
       [Lang.ES]: "Es tan inútil como pesado, sin embargo podría ayudarte a aplastar algunos zombies si lo lanzas desde una muralla."
     },
@@ -11490,13 +11490,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 275,
     name: {
       [Lang.EN]: "Santa's Reindeer",
-      [Lang.FR]: "Renne du papa noyel",
+      [Lang.FR]: "Renne du papa Noyel",
       [Lang.DE]: "Santas Rentier",
       [Lang.ES]: "Reno de Papá Noel"
     },
     description: {
       [Lang.EN]: "There was a time when this magnificent animal was associated with marvellous legends... Those days are gone, but they are good for something else...",
-      [Lang.FR]: "Il fut un temps où l'on associait ce bel animal à des légendes merveilleuses… Ce temps est bien révolu, il a désormais une tout autre utilité.",
+      [Lang.FR]: "Il fut un temps où l’on associait ce bel animal à des légendes merveilleuses… Ce temps est bien révolu, il a désormais une tout autre utilité.",
       [Lang.DE]: "Es gab eine Zeit, da waren diese edlen Tiere legendär. Naja...diese Zeiten sind zwar vorbei, aber edel sind sie trotzdem noch.",
       [Lang.ES]: "Hubo un tiempo en que este magnífico animal se asoció con maravillosas leyendas... Esos días ya pasaron, pero sirven para otra cosa..."
     },
@@ -11518,13 +11518,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 276,
     name: {
       [Lang.EN]: "Easter Egg",
-      [Lang.FR]: "Oeuf de Pâques",
+      [Lang.FR]: "Œuf de Pâques",
       [Lang.DE]: "Osterei",
       [Lang.ES]: "Huevo de Pascua"
     },
     description: {
       [Lang.EN]: "A largely mouldy easter egg, its putrid stench is a little like gunpowder, could the mould have changed its physical properties? Might be worth testing on the zombies.",
-      [Lang.FR]: "Un oeuf de Pâques largement moisi, son odeur putride rappelle celle de la poudre, se pourrait-il que la moisissure ait changé ses propriétés physiques ? Ça vaut le coup d'essayer sur des zombies.",
+      [Lang.FR]: "Un œuf de Pâques largement moisi : son odeur putride rappelle celle de la poudre… Se pourrait-il que la moisissure ait changé ses propriétés physiques ? Ça vaut le coup d’essayer sur des zombies.",
       [Lang.DE]: "Ein weitgehend verschimmeltes Osterei. Sein fauliger Gestank erinnert ein wenig an Schießpulver. Hat der Schimmel etwa seine physikalischen Eigenschaften verändert? Könnte sich lohnen, auf einen Zombie zu werfen.",
       [Lang.ES]: "Un huevo de Pascua en gran parte mohoso, su hedor pútrido es un poco como la pólvora, ¿podría el moho haber cambiado sus propiedades físicas? Podría valer la pena probar con los zombies."
     },
@@ -11552,7 +11552,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Rummaging through the wastes a dull glint catches your eye. On closer inspection you find it to be an ANZAC Badge. You immediately feel the strength of ten warriors within you. Guard this badge with your life, and the lives of those who have fallen before you. This legendary item must have some kind of effect on the evil horde...",
-      [Lang.FR]: "En fouillant dans le désert de l'Outre-Monde, vous tombez face à une petite lumière étincelante et étrangement rassurante. En regardant de plus près, il se trouve que cela ressemble à une étoile de shérif. À sa vue, vous sentez naître le pouvoir d'un guerrier d'antan. L'utilisation de cet objet du passé pourrait bien vous donner plus de courage lors des veilles.",
+      [Lang.FR]: "Une petite lumière étincelante et étrangement rassurante : en regardant de plus près, il se trouve que cela ressemble à une étoile de shérif. À sa vue, vous sentez naître en vous le pouvoir d’un guerrier d’antan. L’utilisation de cet objet du passé pourrait bien vous donner plus de courage lors des veilles.",
       [Lang.DE]: "Du siehst ein glitzernden Gegenstand. Beim näheren Betrachten fällt dir auf, dass es ein Abzeichen ist. Das Abzeichen gibt dir die Kraft von 10 Männern. Du fühlst, dass dieser legendäre Gegenstand was besonderes ist.",
       [Lang.ES]: "Hurgando en los desperdicios, un destello tenue te llama la atención. En una inspección más detallada, descubres que es una insignia ANZAC. Inmediatamente sientes la fuerza de diez guerreros dentro de ti. Guarda esta insignia con tu vida y la vida de aquellos que han caído antes que tú. Este objeto legendario debe tener algún tipo de efecto sobre la horda malvada..."
     },
@@ -11573,13 +11573,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 278,
     name: {
       [Lang.EN]: "Kalashni-Splash (empty)",
-      [Lang.FR]: "Kalachnik'eau (vide)",
+      [Lang.FR]: "Kalachnik’eau (vide)",
       [Lang.DE]: "Kalaschni-Splash (leer)",
       [Lang.ES]: "Aguashnikov (vacío)"
     },
     description: {
       [Lang.EN]: "A powerful water gun against zombies. However, it does not kill many people when it is empty...",
-      [Lang.FR]: "Une arme à eau est toujours très efficace contre les zombies, mais jamais lorsqu'elle est vide...",
+      [Lang.FR]: "Une arme à eau est toujours très efficace contre les zombies, sauf lorsqu’elle est vide…",
       [Lang.DE]: "Eine Wasserwaffe ist immer sehr effektiv gegen Zombies.Das zählt allerdings nicht für leere...",
       [Lang.ES]: "Una poderosa arma de agua contra zombies. Como sea, no mata a mucha gente estando vacío..."
     },
@@ -11614,7 +11614,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Make sure you don't get tangled up in this, we'd hate to have to cut off your fingers to set you free.",
-      [Lang.FR]: "Attention à ne pas s'emmêler avec, on ne voudrait pas avoir à vous couper les doigts pour vous en libérer.",
+      [Lang.FR]: "Attention à ne pas vous emmêler avec, on ne voudrait pas avoir à vous couper les doigts pour vous en libérer.",
       [Lang.DE]: "Pass auf, dich nicht in den Drähten zu verstricken - wir würden dir nur ungern die Finger amputieren müssen, um dich zu befreien...",
       [Lang.ES]: "Ten cuidado con no enredarte con él, sería triste tener que cortarte los dedos para liberarte."
     },
@@ -11635,7 +11635,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 280,
     name: {
       [Lang.EN]: "Empty Oil Can",
-      [Lang.FR]: "Bidon d'huile vide",
+      [Lang.FR]: "Bidon d’huile vide",
       [Lang.DE]: "Ölkännchen",
       [Lang.ES]: "Bidón de aceite vacío"
     },
@@ -11668,7 +11668,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This almost flawless lens is just waiting for your ingenuity to find a use for it.",
-      [Lang.FR]: "Cette lentille en bon état n'attend qu'un peu de votre ingéniosité pour être utilisée efficacement.",
+      [Lang.FR]: "Cette lentille en bon état n’attend qu’un peu de votre ingéniosité pour être utilisée efficacement.",
       [Lang.DE]: "Diese fast makellose Linse wartet scheinbar nur darauf, von deiner Kreativität einem höheren Zweck zugeführt zu werden.",
       [Lang.ES]: "Esta lente en buen estado cuenta con tu ingeniosidad para ser utilizada eficazmente."
     },
@@ -11761,7 +11761,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "We still find mines in the desert, but in general it’s more common for careless citizens to step on them than for zombies.",
-      [Lang.FR]: "On trouve encore des mines dans le désert, en général, ce sont plus les citoyens imprudents que les zombies qui marchent dessus.",
+      [Lang.FR]: "On trouve encore des mines dans le désert ; en général, ce sont plutôt les citoyens imprudents que les zombies qui marchent dessus.",
       [Lang.DE]: "Irgendwer hat sie mal in der Wüste vergraben, vermutlich um die Zombies aufzuhalten… Bisher haben sie sich nur als effektiv gegen unvorsichtige Mitbürger erwiesen.",
       [Lang.ES]: "Aún quedan minas en el desierto. En general, son más los humanos que los zombies quienes caminan sobre ellas. ¿Quién es el ser inferior en este caso?"
     },
@@ -11785,7 +11785,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "An electronic component from a revolutionary time. It looks like it's in good order, even if you can't see through it personally.",
-      [Lang.FR]: "Un composant électronique d'une époque révolue, dans l'état on peut s'en servir de judas, même si on ne voit pas à travers.",
+      [Lang.FR]: "Un composant électronique d’une époque révolue : en l’état on peut s’en servir de judas, même si on ne voit pas à travers.",
       [Lang.DE]: "Ein elektronisches Bauteil aus alter Zeit. Du hast nicht viel Ahnung von dem Zeug, aber es scheint noch zu funktionieren.",
       [Lang.ES]: "Un componente electrónico de una época pasada. Ahora encuéntrale un uso."
     },
@@ -11843,7 +11843,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "We don't know where this little pink square of paper came from, but when you put it in your mouth it sends bubbles to your brain!",
-      [Lang.FR]: "On ne sait pas d'où vient ce petit papier rose, mais quand on le met dans la bouche, il fait des bulles dans le cerveau.",
+      [Lang.FR]: "On ne sait pas d’où vient ce petit papier rose, mais quand on le met dans la bouche, il fait des bulles dans le cerveau.",
       [Lang.DE]: "Keine Ahnung, wo dieses kleine, pinke Stück Papier herkommt, aber wenn Du es in den Mund nimmst kribbelt dein Gehirn!",
       [Lang.ES]: "Nadie sabe de dónde viene este papel rosado, pero al ponértelo en la lengua, sientes burbujas en el cerebro."
     },
@@ -12053,7 +12053,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 291,
     name: {
       [Lang.EN]: "Burning Laser Pointer (Empty)",
-      [Lang.FR]: "Pointeur laser brûlant déchargé",
+      [Lang.FR]: "Pointeur laser brûlant (déchargé)",
       [Lang.DE]: "Starker Laserpointer (Leer)",
       [Lang.ES]: "Puntero láser potente descargado"
     },
@@ -12105,7 +12105,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "In days gone by, this tool was used to observe and count stars in the sky. Nowdays, the stars have been replaced by zombies. When used, the telescope halves the number of citizens required to estimate the attack.",
-      [Lang.FR]: "Dans le passé, cet objet servait à compter et observer le nombre d'étoiles dans le ciel, de nos jours, on a remplacé les étoiles par les zombies. Si utilisé, permet de réduire de moitié le nombre de personnes nécessaire pour l'estimation de l'attaque.",
+      [Lang.FR]: "Dans le passé, cet objet servait à compter et observer les étoiles dans le ciel ; de nos jours, on les a remplacées par les zombies. Si utilisé, permet de réduire de moitié le nombre de personnes nécessaire pour l’estimation de l’attaque.",
       [Lang.DE]: "Vor langer Zeit hat man mit diesem Werkzeug die Sterne beobachtet. Heute beobachten wir Zombies. Damit braucht die Angriffsabschätzung nur noch halb so viele Bürger.",
       [Lang.ES]: "En el pasado, este objeto servía para contar estrellas en el cielo. Hoy, remplazamos las estrellas por zombies. Al tenerlo en El almacén, se reduce a la mitad la cantidad de personas necesarias para hacer un pronóstico del ataque."
     },
@@ -12165,7 +12165,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The spirit of Chuck resides in this figurine. Nothing can happen to it, and it will still be here long after your death, still unafraid of the zombie horde.",
-      [Lang.FR]: "L'esprit du grand Chuck habite cette figurine, rien ne peut lui arriver, et même après votre mort, elle restera là, sans craindre les hordes.",
+      [Lang.FR]: "L’esprit du grand Chuck habite cette figurine : rien ne peut lui arriver. Même après votre mort, elle restera là, sans craindre les hordes.",
       [Lang.DE]: "Der Geist von Chuck lebt in dieser Figur. Nichts kann ihr schaden und sie wird noch lange nach deinem Tod hier sein, stets unerschrocken im Angesicht der Zombies.",
       [Lang.ES]: "El espíritu del gran Chuck habita en este muñequito, nada le pasará. Incluso después de tu muerte, el peligro le será esquivo."
     },
@@ -12192,7 +12192,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This book, which has been published in many languages, teaches you how to deal with overwhelming situations. There is a life after death! It prevents the user from becoming terrorised.",
-      [Lang.FR]: "Ce livre, édité dans de nombreuses langues, vous permet d’appréhender plus calmement votre condition. Il y a une vie après la mort ! Prévient le statut terrorisé si utilisé.",
+      [Lang.FR]: "Ce livre, édité dans de nombreuses langues, vous permet d’appréhender plus calmement votre condition. Il y a une vie après la mort ! Empêche d’être terrorisé(e) si utilisé.",
       [Lang.DE]: "Dieses Buch wurde in vielen Sprachen veröffentlicht. Es bietet Rat für aussichtslose Situationen und schützt so vor Angststarren.",
       [Lang.ES]: "Este librito fue un best-seller. Te ayuda a asimilar tranquilamente tu triste vida. Previene el estado aterrorizado si está en tu mochila."
     },
@@ -12230,7 +12230,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 296,
     name: {
       [Lang.EN]: "Bag of Damp Grass",
-      [Lang.FR]: "Sac d'herbe fraîche",
+      [Lang.FR]: "Sac d’herbe fraîche",
       [Lang.DE]: "Trockene Kräuter",
       [Lang.ES]: "Costal de hierba fresca"
     },
@@ -12336,7 +12336,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "When used with a CD, this unit has the potential to become a weapon of mass destruction!",
-      [Lang.FR]: "Combiné à un CD de musique, cette chaîne devient potentiellement une arme de destruction massive !",
+      [Lang.FR]: "Combinée à un CD de musique, cette chaîne devient potentiellement une arme de destruction massive !",
       [Lang.DE]: "Wenn kombiniert mit einer CD, diese HiFi Anlage hat das Potential zu einer Massenvernichtungswaffe zu werden.",
       [Lang.ES]: "Cuando es usado con un CD, esta unidad tiene el potencial de convertirse en un arma de destrucción masiva."
     },
@@ -12414,7 +12414,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Half a staff. Too short to be a really effective weapon, but not entirely useless...",
-      [Lang.FR]: "Un bout de bâton. Trop court pour servir d'arme, mais pas inutile pour autant...",
+      [Lang.FR]: "Un bout de bâton. Trop court pour servir d’arme, mais pas inutile pour autant…",
       [Lang.DE]: "Ein zerbrochener Stock. Leider zu kurz, um eine vernünftige Waffe zu sein, aber er ist nicht völlig nutzlos...",
       [Lang.ES]: "Un pedazo de palo. Demasiado corto para servir como arma, pero útil sin duda..."
     },
@@ -12493,7 +12493,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Spinning the hits of the King, you'll wake up more motivated and energized than ever before!",
-      [Lang.FR]: "Combiné à un CD du King, vous vous réveillerez avec une pêche d'enfer tous les matins.",
+      [Lang.FR]: "Combiné à un CD du King, vous vous réveillerez avec une pêche d’enfer tous les matins.",
       [Lang.DE]: "Beflügelt durch die Hits des Kings, bist du motivierter als jemals zuvor!",
       [Lang.ES]: "¡Girando los golpes del Rey, te despertarás más motivado y con más energía que nunca!"
     },
@@ -12547,7 +12547,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It's pretty damn heavy and almost certainly contains something useful... you just need to find something better than your teeth for opening it.",
-      [Lang.FR]: "C'est particulièrement lourd et ça contient sûrement quelque chose de précieux... Reste à trouver un outil plus adapté que vos dents pour l'ouvrir.",
+      [Lang.FR]: "C’est particulièrement lourd et ça contient sûrement quelque chose de précieux… Reste à trouver un outil plus adapté que vos dents pour l’ouvrir.",
       [Lang.DE]: "Sie ist verdammt schwer und du bist dir fast sicher, dass da etwas nützliches drin ist... Aber erstmal brauchst du etwas um sie zu öffnen - zumindest etwas besseres als deine Zähne.",
       [Lang.ES]: "Es pesada y seguramente contiene algo valioso... Solo falta encontrar algo mejor que tus dientes para abrirla."
     },
@@ -12580,7 +12580,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "We don't know if it's the LSD or it's just that Chuck Norris is so badass, he drinks napalm to cure his heartburn, but this speech certainly has a positive effect on the watchmen!",
-      [Lang.FR]: "On ne sait pas si c'est l'effet du LSD ou le fait que Chuck Norris est le mec le plus badass au monde, mais ce discours enflammé a son effet sur les troupes des veilleurs !",
+      [Lang.FR]: "On ne sait pas si c'est l’effet du LSD ou le fait que Chuck Norris est le mec le plus badass au monde, mais ce discours enflammé a son effet sur les troupes des veilleurs !",
       [Lang.DE]: "Keine Ahnung, ob es am LSD liegt oder daran, dass Chuck Norris so hart ist, er trinkt Napalm gegen Sodbrennen - aber diese Rede hat definitiv einen positiven Einfluss auf unsere Nachtwächter!",
       [Lang.ES]: "No sabemos si es por el efecto del LSD o de Chuck Norris, ¡pero este discurso motiva mucho a los centinelas!"
     },
@@ -12610,7 +12610,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This giant snake seems to have indigestion, it has a huge bulge in its abdomen. It's of no use to you like this...",
-      [Lang.FR]: "Ce boa géant semble avoir une indigestion, une grosse bosse se dessine sur son ventre. Il ne sert à rien tel quel...",
+      [Lang.FR]: "Ce boa géant semble avoir une indigestion, une grosse bosse se dessine sur son ventre. Il ne sert à rien tel quel…",
       [Lang.DE]: "Diese riesige Schlange scheint Verdauungsprobleme zu haben... SO kannst du jedenfalls nichts mehr mit ihr anfangen.",
       [Lang.ES]: "La protuberancia en el vientre de esta boa hace pensar que sufre una severa indigestión. En ese estado no sirve de nada..."
     },
@@ -12637,7 +12637,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It seems that a neighbour has left a small box with your name on it in front of your house... What could be inside ?",
-      [Lang.FR]: "On dirait qu'un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous... Que peut-elle donc bien contenir ?",
+      [Lang.FR]: "On dirait qu’un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous… Que peut-elle donc bien contenir ?",
       [Lang.DE]: "Sieht so aus als hätte dein Nachbar dir ein Geschenkt gemacht! Dein Name steht drauf! Was mag sie wohl enthalten?.",
       [Lang.ES]: "Tu nombre está escrito en ella, ¡parece que tienes un admirador! ¿qué puede contener?"
     },
@@ -12678,7 +12678,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It seems that a neighbour has left a small box with your name on it in front of your house... What could be inside ?",
-      [Lang.FR]: "On dirait qu'un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous... Que peut-elle donc bien contenir ?",
+      [Lang.FR]: "On dirait qu’un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous… Que peut-elle donc bien contenir ?",
       [Lang.DE]: "Sieht so aus als hätte dein Nachbar dir ein Geschenkt gemacht! Dein Name steht drauf! Was mag sie wohl enthalten?.",
       [Lang.ES]: "Tu nombre está escrito en ella, ¡parece que tienes un admirador! ¿qué puede contener?"
     },
@@ -12719,7 +12719,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It seems that a neighbour has left a small box with your name on it in front of your house... What could be inside ?",
-      [Lang.FR]: "On dirait qu'un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous... Que peut-elle donc bien contenir ?",
+      [Lang.FR]: "On dirait qu’un voisin a laissé une petite caisse avec votre nom inscrit dessus devant chez vous… Que peut-elle donc bien contenir ?",
       [Lang.DE]: "Sieht so aus als hätte dein Nachbar dir ein Geschenkt gemacht! Dein Name steht drauf! Was mag sie wohl enthalten?.",
       [Lang.ES]: "Tu nombre está escrito en ella, ¡parece que tienes un admirador! ¿qué puede contener?"
     },
@@ -12781,7 +12781,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A label from a bottle of something... Hang on, there's something written on the back !",
-      [Lang.FR]: "Une étiquette de bouteille... Hé, il y a des choses inscrites derrière !",
+      [Lang.FR]: "Une étiquette de bouteille… Hé, il y a des choses inscrites derrière !",
       [Lang.DE]: "Ein Flaschenetikett... Auf der Rückseite ist es sogar beschrieben!",
       [Lang.ES]: "Una etiqueta de tequila... ¡Hey, tiene algo escrito detrás!"
     },
@@ -12816,7 +12816,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A Resident is effectively a normal, everyday citizen, with no remarkable abilities to speak of...",
-      [Lang.FR]: "Votre uniforme de citoyen, inchangé depuis des années. Également le dernier vêtement que vous porterez pour le restant de vos jours. Néanmoins, cette tenue est fonctionnelle et relativement confortable donc il n'y a pas trop à se plaindre non plus...",
+      [Lang.FR]: "Votre uniforme de citoyen, inchangé depuis des années. Également le dernier vêtement que vous porterez pour le restant de vos jours. Néanmoins, cette tenue est fonctionnelle et relativement confortable donc il n’y a pas trop à se plaindre non plus…",
       [Lang.DE]: "Die Klamotten, die du schon seit ein paar Jahren trägst. Sie sind abgetragen, erfüllen aber ihren Zweck: Sie sind bequem. In diesen Kleidern wirst du auch sterben, soviel steht schon einmal fest.",
       [Lang.ES]: "El mismo de siempre. El mismo que llevarás puesto hasta el final de tus días. Después de todo es cómodo para la lucha constante... ¿Qué querías? ¿una camisa floreada y un bonito sombrero de paja?"
     },
@@ -12840,7 +12840,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Your uniform : torn, dirty and covered in splashes of God-knows-what... You should really think about washing it when you get back to the town.",
-      [Lang.FR]: "Votre uniforme de citoyen : abîmé, sale et couvert de taches en tous genres... Il faudra penser à le nettoyer à votre retour en ville.",
+      [Lang.FR]: "Votre uniforme de citoyen : abîmé, sale et couvert de taches en tous genres… Il faudra penser à le nettoyer à votre retour en ville.",
       [Lang.DE]: "Schau dich nur an! Deine Kleidung ist vollkommen verdreckt und blutbesprengt! Du solltest sie reinigen, sobald du daheim bist!",
       [Lang.ES]: "Está desgarrado, maloliente y lleno de manchas de todo tipo... No olvides lavarlo cuando vuelvas al pueblo."
     },
@@ -12880,7 +12880,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This allows you to move freely through zombie-infested areas in the desert. Always be careful though, as there is a chance you could be spotted if you're trying to cross an area that's crawling with the undead....",
-      [Lang.FR]: "Cette tenue vous permet d'avancer dans le désert au milieu des zombies sans contrainte. Prudence toutefois, vous avez une chance d'être repéré(e) si vous traversez un secteur largement contrôlé par les morts-vivants.",
+      [Lang.FR]: "Cette tenue vous permet d’avancer dans le désert au milieu des zombies, sans contrainte. Prudence toutefois, vous avez une chance d’être repéré(e) si vous traversez un secteur largement contrôlé par les morts-vivants.",
       [Lang.DE]: "Mit dieser Kleidung kannst du dich in der Wüste unerkannt fortbewegen. Dennoch ist Vorsicht geboten: Wenn sich in einer Zone zu viele Zombies aufhalten, kannst du erkannt werden.",
       [Lang.ES]: "Este traje te permite avanzar en el desierto sin temer ser visto por los zombies. Pero cuidado, puede no ser tan eficaz si atraviesas una zona controlada por numerosos muertos vivientes."
     },
@@ -12898,13 +12898,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 318,
     name: {
       [Lang.EN]: "Camouflage Vest (not equipped!)",
-      [Lang.FR]: "Camouflage (inactif !)",
+      [Lang.FR]: "Camouflage (inactif !)",
       [Lang.DE]: "Tarnkleidung (nicht wirksam!)",
       [Lang.ES]: "Camuflaje (inactivo)"
     },
     description: {
       [Lang.EN]: "You're not wearing your camouflage vest, so you will no longer receive your stealth bonus !",
-      [Lang.FR]: "Vous ne portez pas votre tenue de camouflage, vous ne bénéficiez donc plus de vos avantages de furtivité !",
+      [Lang.FR]: "Vous ne portez pas votre tenue de camouflage, vous ne bénéficiez donc plus de vos avantages de furtivité !",
       [Lang.DE]: "Du trägst keine Tarnkleidung und hast deswegen auch keinerlei Tarnungsvorteile!",
       [Lang.ES]: "No llevas puesto tu traje de camuflaje, serás visto en el paraje... ¡Me salió una rima!"
     },
@@ -12933,13 +12933,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 319,
     name: {
       [Lang.EN]: "Small Spade",
-      [Lang.FR]: "Petite Pelle",
+      [Lang.FR]: "Petite pelle",
       [Lang.DE]: "Kleine Schaufel",
       [Lang.ES]: "Pala"
     },
     description: {
       [Lang.EN]: "The standard tool of the Scavenger. The small shovel automatically reduces searching time in the desert... The chances of finding an object are also significantly increased.",
-      [Lang.FR]: "L'outil bien connu des Fouineurs. La petite pelle vous permet de réduire (automatiquement) le temps de fouille dans le désert... Les chances de trouver un objet sont également sensiblement plus élevées.",
+      [Lang.FR]: "L’outil bien connu des fouineurs. La petite pelle vous permet de réduire (automatiquement) la durée des fouilles dans le désert… Les chances de trouver un objet sont également sensiblement plus élevées.",
       [Lang.DE]: "Mit der kleinen Schaufel musst du in der Wüste nicht so lange graben (automatisch aktiviert). Die Wahrscheinlichkeit einen Gegenstand zu finden ist ebenfalls größer.",
       [Lang.ES]: "La herramienta favorita de los excavadores. Sirve para reducir (automáticamente) el tiempo de búsqueda en el desierto. Y con ella, las oportunidades de encontrar algo son mucho más elevadas."
     },
@@ -12963,7 +12963,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It follows you everywhere, smells of wet dog, limps, and drools excessively. Oh, and it barks. A lot. You can ask it to take the contents of your rucksack back to town once a day, no matter where you are in the World Beyond.",
-      [Lang.FR]: "Il vous suit partout, sent le poil mouillé, claudique et bave abondamment. Et il jappe également. Souvent. Vous pouvez lui demander, une fois par jour, de ramener le contenu de votre sac à dos en ville, depuis n'importe quel coin du désert.",
+      [Lang.FR]: "Il vous suit partout, sent le poil mouillé, claudique et bave abondamment. Et il jappe également. Souvent. Vous pouvez lui demander, une fois par jour, de ramener le contenu de votre sac à dos en ville, depuis n’importe quel coin du désert.",
       [Lang.DE]: "Der kleine kläffende Malteser stinkt nach nassem Fell, humpelt und sabbert ohne Ende. Einmal pro Tag kannst du ihn mit deinem Rucksackinhalt in die Stadt schicken. Dabei spielt es keine Rolle, wo du dich gerade befindest... Dein treuer Begleiter schlägt sich.",
       [Lang.ES]: "Te sigue por todas partes, huele a perro mojado, cojea y babea en abundancia. Y por supuesto, ladra demasiado. Una vez al día puedes pedirle que lleve el contenido de tu mochila al pueblo, desde cualquier lugar del desierto."
     },
@@ -13057,7 +13057,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Your labradoodle seems tired... panting constantly and looking at you with that exhausted stare.",
-      [Lang.FR]: "Votre bichon semble épuisé... Il halète constamment et vous fixe d'un air las.",
+      [Lang.FR]: "Votre bichon semble épuisé… Il halète constamment et vous fixe d’un air las.",
       [Lang.DE]: "Dein Hündchen sieht <em>müde</em> aus... Es keucht die ganze Zeit und starrt dich aus erschöpften Augen an.",
       [Lang.ES]: "Tu bichón parece cansado... Jadea constantemente y te mira con ojos agotados."
     },
@@ -13081,7 +13081,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Your precious book entitled \"Junior Woodchuck's Scouting Manual\". Even though it may look like a children's book, it contains a wealth of useful information for anyone looking to survive in the great outdoors. It even shows you how to find food easily.",
-      [Lang.FR]: "Votre précieux guide, intitulé \"le manuel des castors juniors\". Même s'il ressemble à une édition pour enfants, il contient une foule d'informations utiles pour qui veut se débrouiller seul dans la nature. Il vous permettra de trouver à manger ou à boire facilement.",
+      [Lang.FR]: "Votre précieux guide, intitulé « Manuel des Castors Juniors ». Même s’il ressemble à une édition pour enfants, il contient une foule d’informations utiles pour qui veut se débrouiller seul dans la nature. Il vous permettra de trouver à manger ou à boire facilement.",
       [Lang.DE]: "Auch wenn der Titel anderes vermuten lässt: \"Tick, Trick und Tracks Schlaues Buch\" ist von unschätzbarem Wert. Es enthält zahlreiche Tipps und Tricks, wie man in der Natur am besten überleben und Nahrung finden kann.",
       [Lang.ES]: "Tu valiosa guía titulada \"El Manual de los Castores\". Hasta parece una edición para niños. Contiene una serie de consejos e instrucciones para ayudar sobrevivir en la naturaleza. Te ayudará a encontrar comida y agua fácilmente."
     },
@@ -13198,7 +13198,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This comprehensive tool kit, which includes a top-of-the-line adjustable wrench, allows the technician to build more easily. Thanks to the array of tools in the kit, the tech can also take an impression of a lock in a secured door.",
-      [Lang.FR]: "Indispensable pour pulvériser les records de construction de chantier, le kit complet du bricoleur est accompagné d'une clé à molette de compétition !",
+      [Lang.FR]: "Indispensable pour pulvériser les records de construction de chantiers, le kit complet du bricoleur est accompagné d’une clé à molette de compétition !",
       [Lang.DE]: "Unverzichtbar, um auf den Baustellen der Stadt herumzuwuseln, kann der Schraubenschlüssel auch dazu verwendet werden, verschlossene Türen ganz einfach zu öffnen.",
       [Lang.ES]: "Este kit completo contiene una llave profesional que permite construir cosas más fácilmente. Contiene también las herramientas necesarias para hacer una llave igual a la que cerró una puerta."
     },
@@ -13231,7 +13231,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 325,
     name: {
       [Lang.EN]: "Riot Shield",
-      [Lang.FR]: "Bouclier Anti-émeutes",
+      [Lang.FR]: "Bouclier antiémeute",
       [Lang.DE]: "Schutzschild",
       [Lang.ES]: "Escudo antidisturbios"
     },
@@ -13272,7 +13272,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This antique mask, which has been used by ancient voodoo sorcerors for thousands of years, allows the Shaman to know exactly where the souls of freshly-deceased citizens are located in the World Beyond.",
-      [Lang.FR]: "Masque ultra-antique, bénéficiant du savoir-faire millénaire des anciens sorciers vaudou, permettra au Chaman de connaître l'emplacement des âmes de citoyens fraîchement décédés se promenant dans l'Outre-monde.",
+      [Lang.FR]: "Ce masque ultra-antique, ayant bénéficié du savoir-faire millénaire des anciens sorciers vaudous, permettra au chaman(e) de connaître l’emplacement des âmes de citoyens fraîchement décédés se promenant dans l’Outre-Monde.",
       [Lang.DE]: "Diese uralte Maske ist erfüllt vom Wissen und der Macht tausender Voodoo-Priester. Mit ihr kann der Schamane ausfindig machen, wo in der Außenwelt die Seelen frisch verstorbenen Bürger herumwandeln.",
       [Lang.ES]: "Esta máscara esconde el conocimiento y el poder miles de sacerdotes vudú. El chamán la puede usar para revelar dónde deambulan las almas de los habitantes muertos en el Ultramundo."
     },
@@ -13350,13 +13350,13 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 329,
     name: {
       [Lang.EN]: "Box of Fireworks",
-      [Lang.FR]: "Caisse de feux d'artifice",
+      [Lang.FR]: "Caisse de feux d’artifice",
       [Lang.DE]: "Feuerwerkskiste",
       [Lang.ES]: "Caja de fuegos artificiales"
     },
     description: {
       [Lang.EN]: "This box contains a lot of highly toxic chemicals with startling names such as: sodium fuzz, carbopotassium bling bling or rainbow lithium cyanized.",
-      [Lang.FR]: "Cette boite contient tout un attirail de produits chimiques hautement toxiques aux noms évocateurs, tels que : Sodium-Fuzz, Carbopotassium Bling Bling ou Rainbow Lithium Cyanurisé.",
+      [Lang.FR]: "Cette boîte contient tout un attirail de produits chimiques hautement toxiques aux noms évocateurs, tels que : Sodium-Fuzz, Carbopotassium Bling Bling ou Rainbow Lithium Cyanurisé.",
       [Lang.DE]: "Diese Schachtel enthält eine ganze Reihe von hochgiftigen Chemikalien mit aufrüttelnden Namen wie: Natrium-Fuzz, Carbopotassium Bling Bling oder Rainbow Lithium Cyanurized.",
       [Lang.ES]: "Ésta caja contiene muchos químicos altamente tóxicos con nombres destacables como: Sodio Fuzz, Carbo-Potasio Bling Bling o Litio Arcoíris Cianurizado."
     },
@@ -13386,7 +13386,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A kind of big, smelly orange vegetable like you've never seen before. A grimacing face is carved into his flesh: what is the barbaric tradition behind this ritual?",
-      [Lang.FR]: "Une sorte de gros légume orange malodorant, comme vous n'en avez jamais vu auparavant. Un visage grimaçant a été taillé dans sa chair : quel genre de tradition barbare se cache derrière ce rituel ?",
+      [Lang.FR]: "Une sorte de gros légume orange malodorant, comme vous n’en avez jamais vu auparavant. Un visage grimaçant a été taillé dans sa chair : quel genre de tradition barbare se cache derrière ce rituel ?",
       [Lang.DE]: "Eine Art großes, stinkendes Orangengemüse, wie Sie es noch nie zuvor gesehen haben. Ein grimassierendes Gesicht ist in sein Fleisch geritzt: Was für eine barbarische Tradition steckt hinter diesem Ritual?",
       [Lang.ES]: "Un tipo de vegetal naranja grande y maloliente como nunca has visto antes. Un rostro adusto está tallado en su carne: ¿cuál es la tradición bárbara detrás de este ritual?"
     },
@@ -13411,7 +13411,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Here's a crazy idea: this large, weird vegetable has been stripped of its flesh, shaped and there is a lit candle in it ...",
-      [Lang.FR]: "En voila une idée saugrenue : ce gros légume bizarre a été vidé de sa chair, sculpté et il y a une bougie allumée à l'intérieur...",
+      [Lang.FR]: "En voilà une idée saugrenue : ce gros légume bizarre a été vidé de sa chair, sculpté, et il y a une bougie allumée à l’intérieur…",
       [Lang.DE]: "Hier ist eine verrückte Idee: Dieses große, seltsame Gemüse wurde von seinem Fleisch befreit, geformt und es gibt eine brennende Kerze darin...",
       [Lang.ES]: "He aquí una idea loca: este gran y extraño vegetal ha sido despojado de su carne, de su forma, y hay una vela encendida en él..."
     },
@@ -13447,7 +13447,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A garland of an apparently ancient tradition. It is recommended to hang it up at home as a decoration, it could be good for the town's morale.",
-      [Lang.FR]: "Une guirlande de ce qui semblait être une ancienne tradition. Il est recommandé de l'accrocher chez soi en guise de décoration, ce pourrait faire du bien au moral de la ville.",
+      [Lang.FR]: "Une guirlande de ce qui semble être une ancienne tradition. Il était recommandé de l’accrocher chez soi en guise de décoration… ça pourrait faire du bien au moral de la ville.",
       [Lang.DE]: "Eine Girlande einer scheinbar uralten Tradition. Es wird empfohlen, es zu Hause als Dekoration aufzuhängen, es könnte gut für die Moral der Stadt sein.",
       [Lang.ES]: "Una guirnalda de una tradición aparentemente antigua. Se recomienda colgarla en casa como decoración, podría ser bueno para la moral del pueblo."
     },
@@ -13490,7 +13490,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Half a staff. Too short to be a really effective weapon, but not entirely useless...",
-      [Lang.FR]: "Un bout de bâton. Trop court pour servir d'arme, mais pas inutile pour autant...",
+      [Lang.FR]: "Un bout de bâton. Trop court pour servir d’arme, mais pas inutile pour autant…",
       [Lang.DE]: "Ein zerbrochener Stock. Leider zu kurz, um eine vernünftige Waffe zu sein, aber er ist nicht völlig nutzlos...",
       [Lang.ES]: "Un pedazo de palo. Demasiado corto para servir como arma, pero útil sin duda..."
     },
@@ -13514,7 +13514,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A pretty violent way to overcome tiredness (and regain your action points)... 85% proof, with random, vaguely organic things floating in it. Cheers !",
-      [Lang.FR]: "Un coup de fouet très violent pour oublier la fatigue (et récupérer tous ses points d'action !)… 85° d'alcool pur, avec diverses choses vaguement organiques qui flottent dedans. Santé camarade !",
+      [Lang.FR]: "Un coup de fouet très violent pour oublier la fatigue (et récupérer tous ses points d’action)… 85° d’alcool pur, avec diverses choses vaguement organiques qui flottent dedans. Santé camarade !",
       [Lang.DE]: "Nimm einen kräftigen Schluck aus der Pulle und deine Lebenskräfte werden wieder geweckt (Du erhältst alle deine AP zurück!). Da nimmt man die lose darin herum schwimmenden organischen Substanzen doch gerne in Kauf. Prost Kameraden!",
       [Lang.ES]: "Un buen trago que quema la garganta y te quita el cansancio, ¡recuperando además Puntos de Acción!... 85º de alcohol puro, con algunos bichos flotando en el fondo. ¡Salud camarada!"
     },
@@ -13649,7 +13649,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 338,
     name: {
       [Lang.EN]: "Pre-war camera",
-      [Lang.FR]: "Appareil photo d'avant-guerre",
+      [Lang.FR]: "Appareil photo d’avant-guerre",
       [Lang.DE]: "Kamera aus Vorkriegs-Tagen",
       [Lang.ES]: "Cámara fotográfica de post-guerra"
     },
@@ -13689,7 +13689,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 339,
     name: {
       [Lang.EN]: "Pre-war camera",
-      [Lang.FR]: "Appareil photo d'avant-guerre",
+      [Lang.FR]: "Appareil photo d’avant-guerre",
       [Lang.DE]: "Kamera aus Vorkriegs-Tagen",
       [Lang.ES]: "Cámara fotográfica de post-guerra"
     },
@@ -13729,7 +13729,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 340,
     name: {
       [Lang.EN]: "Pre-war camera",
-      [Lang.FR]: "Appareil photo d'avant-guerre",
+      [Lang.FR]: "Appareil photo d’avant-guerre",
       [Lang.DE]: "Kamera aus Vorkriegs-Tagen",
       [Lang.ES]: "Cámara fotográfica de post-guerra"
     },
@@ -13769,7 +13769,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 341,
     name: {
       [Lang.EN]: "Pre-war camera",
-      [Lang.FR]: "Appareil photo d'avant-guerre",
+      [Lang.FR]: "Appareil photo d’avant-guerre",
       [Lang.DE]: "Kamera aus Vorkriegs-Tagen",
       [Lang.ES]: "Cámara fotográfica de post-guerra"
     },
@@ -13799,7 +13799,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Make the most of your friends' deaths! Citizens' souls can now be used in constructions, make sure to use these wisely to defend your town as fiercely as possible.",
-      [Lang.FR]: "Profitez de la mort de vos amis ! L'âme de ce citoyen est devenu utilisable pour les chantiers, servez-vous en pour défendre votre ville du mieux possible.",
+      [Lang.FR]: "Profitez de la mort de vos amis ! L’âme de ce citoyen est devenue utilisable pour les chantiers : servez-vous en pour défendre votre ville du mieux possible.",
       [Lang.DE]: "Eine Starke Seele. Wurde von einem Schamanen aus einer Schwachen Seele hergestellt.",
       [Lang.ES]: "¡Aprovecha la muerte de tus amigos! El alma de este habitante se ha vuelto útil para las construcciones, úsala para aumentar las defensas de tu pueblo."
     },
@@ -13823,7 +13823,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This is some strange looking little beast... Seems to resemble a crow... But it's green, and is wearing a funny hat...",
-      [Lang.FR]: "C'est une petite bête à l'apparence étrange... Ça ressemble à un corbeau... Mais en vert et il a un chapeau étrange...",
+      [Lang.FR]: "C’est une petite bête à l’apparence étrange… Ça ressemble à un corbeau, mais il est vert et a un chapeau bizarre…",
       [Lang.DE]: "Das ist eine seltsam aussehende kleine Bestie... Scheint einer Krähe zu ähneln... Aber es ist grün und trägt einen komischen Hut...",
       [Lang.ES]: "Una pequeña bestia de aspecto extraño. Se asemeja a un cuervo... pero es verde y lleva un sombrero..."
     },
@@ -13851,7 +13851,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "Either a shriveled up old Christmas cake, or something a little less palatable, done on Christmas day none the less! Anyway enjoy this cake... Thing...",
-      [Lang.FR]: "Soit un vieux gâteau de Noël ratatiné, soit quelque chose d'un peu moins appétissant, fait le jour de Noël tout de même ! Quoi qu'il en soit, profitez de ce... gâteau ?",
+      [Lang.FR]: "C’est soit un vieux gâteau de Noël ratatiné, soit quelque chose d’un peu moins appétissant… Au moins a-t-il été fait le jour de Noël ! Quoi qu’il en soit, profitez de ce… gâteau ?",
       [Lang.DE]: "Entweder ein verschrumpelter alter Weihnachtskuchen oder etwas noch weniger Schmackhaftes, was am Weihnachtstag gebacken wird! Auf jeden Fall solltest du dieses Kuchen... artige Ding genießen.",
       [Lang.ES]: "¡Oh, un viejo pastel navideño arrugado! O algo menos sabroso... ¡Pero aún así horneado el día de Navidad! De cualquier modo, disfruta de este... pastel..."
     },
@@ -13887,7 +13887,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "With this outfit on, you are so conspicuous no-one will even notice you, or think they imagined it! You wouldn't abuse it, would you?",
-      [Lang.FR]: "Avec ce déguisement, vous êtes tellement voyant que personne ne vous remarquera, ou ils penseront qu'ils l'ont imaginé ! Vous n'en abuseriez pas, n'est-ce pas ?",
+      [Lang.FR]: "Avec ce déguisement, vous êtes tellement voyant(e) que personne ne vous remarquera, ou ils penseront qu'ils vous ont imaginé(e) ! Vous n’en abuseriez pas, n’est-ce pas ?",
       [Lang.DE]: "In dieser Aufmachung bist du so auffällig, dass dich niemand bemerkt oder zumindest glaubt, sich das nur eingebildet zu haben! Das würdest du doch nicht missbrauchen, oder?",
       [Lang.ES]: "¡En este traje, eres tan llamativo que los que te miran piensan que te han imaginado! No abusarías de ello, ¿verdad?"
     },
@@ -13932,7 +13932,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "This debris is that of an unidentifiable object that appears to have been thrown at high speed against the ground.",
-      [Lang.FR]: "Ces débris sont ceux d'un objet non-identifiable qui semble avoir été projeté à grande vitesse contre le sol.",
+      [Lang.FR]: "Ces débris sont ceux d’un objet non identifiable qui semble avoir été projeté à grande vitesse contre le sol.",
       [Lang.DE]: "Diese Trümmerstücke waren mal Teil eines Gegenstandes, den du nicht mehr identifizieren kannst. Die Verformung der Teile lassen vermuten, dass dieser Gegenstand mit hoher Geschwindigkeit am Boden aufgeprallt ist...",
       [Lang.ES]: "Estos escombros alguna vez fueron parte de un objeto que ya no eres capaz de identificar. La deformación de las piezas sugiere que el objeto golpeó el suelo a gran velocidad..."
     },
@@ -13956,7 +13956,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "These small cylinders are extremely deadly. If only we knew how to use them...",
-      [Lang.FR]: "Une poignée de munitions. Mais à quoi cela peut-il bien servir ?",
+      [Lang.FR]: "Une poignée de munitions. Mais à quoi cela peut-il bien servir ?",
       [Lang.DE]: "Eine Handvoll Munition. Aber was hat das für einen Sinn?",
       [Lang.ES]: "Estos pequeños cilindros son extremadamente mortales. Si tan sólo supiéramos usarlos..."
     },
@@ -13980,7 +13980,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The address has become illegible, but there's definitely something inside... Merry Christmass !!!",
-      [Lang.FR]: "Un colis dont l'adresse est aujourd'hui illisible. Et on dirait bien qu'il y a quelque chose à l'intérieur... C'est Noël.",
+      [Lang.FR]: "Un colis dont l’adresse est aujourd'hui illisible. Et on dirait bien qu’il y a quelque chose à l’intérieur… C’est Noël.",
       [Lang.DE]: "Die Adresse ist nicht mehr lesbar. Es scheint etwas drin zu sein... Frohe Weihnachten!",
       [Lang.ES]: "La dirección se ha vuelto ilegible, pero definitivamente hay algo dentro... ¡Feliz Navidad!"
     },
@@ -14031,7 +14031,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "The address has become illegible, but there's definitely something inside... Merry Christmass !!!",
-      [Lang.FR]: "Un colis dont l'adresse est aujourd'hui illisible. Et on dirait bien qu'il y a quelque chose à l'intérieur... C'est Noël.",
+      [Lang.FR]: "Un colis dont l’adresse est aujourd'hui illisible. Et on dirait bien qu’il y a quelque chose à l’intérieur… C’est Noël.",
       [Lang.DE]: "Die Adresse ist nicht mehr lesbar. Es scheint etwas drin zu sein... Frohe Weihnachten!",
       [Lang.ES]: "La dirección se ha vuelto ilegible, pero definitivamente hay algo dentro... ¡Feliz Navidad!"
     },
@@ -14082,7 +14082,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "It looks like a kind of little chocolate candy, which contains alcoholic liquor. Or any other product...",
-      [Lang.FR]: "Ça ressemble à un genre de petit bonbon au chocolat, qui contient de la liqueur alcoolisée. Ou un quelconque autre produit...",
+      [Lang.FR]: "Ça ressemble à un genre de petit bonbon au chocolat contenant de la liqueur alcoolisée. Ou un quelconque autre produit…",
       [Lang.DE]: "Es sieht aus wie eine Art Schokoladenbonbon mit alkoholischem Likör darin. Oder eine andere Füllung...",
       [Lang.ES]: "Parece una especie de pequeño caramelo de chocolate, que contiene licor alcohólico. O cualquier otro producto..."
     },
@@ -14147,7 +14147,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "There's nothing quite like a good alarm to stimulate the old ear drums of a morning.",
-      [Lang.FR]: "Rien de tel qu'un bon réveil pour vous stimuler les tympans le matin.",
+      [Lang.FR]: "Rien de tel qu’un bon réveil pour vous stimuler les tympans le matin.",
       [Lang.DE]: "Es gibt morges doch nichts schöner, als einen lauten Wecker, der dein Trommelfell schön stimuliert.",
       [Lang.ES]: "Nada mejor que perforarte los tímpanos para empezar la mañana."
     },
@@ -14182,7 +14182,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "There's nothing quite like it to stimulate the old eardrums of a morning (It's ready to use). It lets you start the day on the right foot with a bonus of 1 extra AP given after the attack. It must be kept in you rucksack to work.",
-      [Lang.FR]: "Rien de tel qu'un bon réveil pour vous stimuler les tympans le matin. Il vous permettra de démarrer votre journée en enfer du bon pied en recevant 1 PA supplémentaire après l'attaque.",
+      [Lang.FR]: "Rien de tel qu’un bon réveil pour vous stimuler les tympans le matin. Il vous permettra de démarrer votre journée en enfer du bon pied en recevant 1 PA supplémentaire après l’attaque.",
       [Lang.DE]: "Es gibt morges doch nichts schöner, als einen lauten Wecker, der dein Trommelfell schön stimuliert. Funktioniert einwandfrei.",
       [Lang.ES]: "Nada mejor que perforarte los tímpanos para empezar la mañana y recibir 1 Punto de Acción adicional después del ataque."
     },
@@ -14207,7 +14207,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A kind of big, smelly, orange vegetable like you've never seen before. A sudden urge to carve it grabs you without you knowing why...",
-      [Lang.FR]: "Une sorte de gros légume orange malodorant, comme vous n'en avez jamais vu auparavant. Une soudaine envie de le sculpter vous prend, sans que vous sachiez pourquoi...",
+      [Lang.FR]: "Une sorte de gros légume orange malodorant, comme vous n’en avez jamais vu auparavant. Une soudaine envie de le sculpter vous prend, sans que vous sachiez pourquoi…",
       [Lang.DE]: "Eine Art großes, stinkendes, orangefarbenes Gemüse, wie du es noch nie gesehen hast. Ein plötzlicher Drang, es auszugraben, ergreift dich, ohne dass du weißt warum...",
       [Lang.ES]: "Un tipo de verdura naranja grande y maloliente, como nunca has visto antes. Tienes un repentino impulso de tallarla, sin saber por qué..."
     },
@@ -14235,7 +14235,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A word of advice. If you're picking the wrong fight... at least pick the right weapon.",
-      [Lang.FR]: "Un petit conseil. Si vous choisissez le mauvais combat... Au moins, choisissez la bonne arme.",
+      [Lang.FR]: "Un petit conseil. Si vous choisissez le mauvais combat… au moins, choisissez la bonne arme.",
       [Lang.DE]: "Ein kleiner Ratschlag. Wenn du schon den falschen Kampf wählst... dann wähle wenigstens die richtige Waffe.",
       [Lang.ES]: "Solo un consejo. Si nada en este mundo es lógico no le busques razón a usar un arma como esta."
     },
@@ -14332,7 +14332,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A poison which is EXTREMELY virulent when ingested, if the label is to be believed: ingestion of the cervical ooze causes death, spontaneous combustion, explosion of the lungs, and leakage of the brain from all orifices. But not necessarily in that order.",
-      [Lang.FR]: "Un poison à ingérer d'une EXTRÊME virulence, si on en croit l'étiquette : l'ingestion du Suintement Cervical provoque la mort, une combustion spontanée, une explosion des poumons et un écoulement du cerveau par tous les orifices. Mais pas nécessairement dans cet ordre là.",
+      [Lang.FR]: "Un poison d'une EXTRÊME virulence, si on en croit l’étiquette : l’ingestion du suintement cervical provoque la mort, une combustion spontanée, une explosion des poumons et un écoulement du cerveau par tous les orifices. Mais pas nécessairement dans cet ordre-là.",
       [Lang.DE]: "Ein Gift welches bei der Einnahme EXTREM virulent wirkt, wenn man dem Etikett Glauben schenken darf: Die Ingestion des Zervixschleim führt zu Tod, spontaner Verbrennung, Explosion der Lunge und zum Austritt des Gehirns aus allen Körperöffnungen. Aber nicht unbedingt in dieser Reihenfolge.",
       [Lang.ES]: "Un veneno que es EXTREMADAMENTE virulento cuando se ingiere, si se debe creer en la etiqueta: la ingestión de la exudación cervical causa la muerte, combustión espontánea, explosión de los pulmones y fuga del cerebro por todos los orificios. Pero no necesariamente en ese orden."
     },
@@ -14390,7 +14390,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "You bring the vial close to your nose and take a whiff. Whew! The smell alone is enough to kill a horse.",
-      [Lang.FR]: "La fiole contient du sang infecté et quelques autres produits. reste à trouver un truc comestible dans lequel la verser.",
+      [Lang.FR]: "La fiole contient du sang infecté et quelques autres produits. Reste à trouver un truc comestible dans lequel la verser.",
       [Lang.DE]: "Du hältst das Fläschchen an deine Nase....WOOOW! Der Gestank alleine könnte ein Pferd töten.",
       [Lang.ES]: "Acercas la sustancia a tu nariz y la hueles un poco... Puajjj! Parece que podría matar incluso a un caballo."
     },
@@ -14531,7 +14531,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "A garland of an apparently ancient tradition. It is recommended to hang it up at home as a decoration, it could be good for the town's morale.",
-      [Lang.FR]: "Une guirlande de ce qui semblait être une ancienne tradition. Il est recommandé de l'accrocher chez soi en guise de décoration, ce pourrait faire du bien au moral de la ville.",
+      [Lang.FR]: "Une guirlande de ce qui semble être une ancienne tradition. Il était recommandé de l’accrocher chez soi en guise de décoration… ça pourrait faire du bien au moral de la ville.",
       [Lang.DE]: "Eine Girlande einer scheinbar uralten Tradition. Es wird empfohlen, es zu Hause als Dekoration aufzuhängen, es könnte gut für die Moral der Stadt sein.",
       [Lang.ES]: "Una guirnalda de una tradición aparentemente antigua. Se recomienda colgarla en casa como decoración, podría ser bueno para la moral del pueblo."
     },
@@ -15136,7 +15136,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     numericalId: 375,
     name: {
       [Lang.EN]: "Pre-war camera",
-      [Lang.FR]: "Appareil photo d'avant-guerre",
+      [Lang.FR]: "Appareil photo d’avant-guerre",
       [Lang.DE]: "Kamera aus Vorkriegs-Tagen",
       [Lang.ES]: "Cámara fotográfica de post-guerra"
     },
@@ -15273,7 +15273,7 @@ export const items: Readonly<Record<ItemId, Item>> = {
     },
     description: {
       [Lang.EN]: "When one of these landed on Sir Newton's head, surely the first thing to cross his mind wasn't the first Universal Law of Gravity... having said that, there should be a few vitamins in there for the munching.",
-      [Lang.FR]: "Si Newton avait reçu une pomme comme celle-ci sur la tête, il aurait sûrement pensé à autre chose qu’à la loi de la gravitation universelle… Cela étant dit, il doit bien y avoir quelques vitamines là-dedans.",
+      [Lang.FR]: "Si Newton avait reçu une pomme comme celle-ci sur la tête, il aurait surement pensé à autre chose qu'à la loi de la Gravitation Universelle... Cela étant dit, il doit bien y avoir quelques vitamines là-dedans.",
       [Lang.DE]: "Als einer davon auf Sir Newton's Kopf fiel dachte er mit Sicherheit nicht zuerst an das erste universelle Gesetz der Schwerkraft... aber es sollten immerhin ein paar Vitamine enthalten sein.",
       [Lang.ES]: "Si haces que te caiga en la cabeza, tal vez te vengan ideas como a Newton... En todo caso, debe tener algunas vitaminas."
     },
