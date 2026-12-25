@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [22.20]
+        node-version: ['22.20']
 
     steps:
     - uses: actions/checkout@v4
@@ -26,8 +26,10 @@ jobs:
         cache: 'pnpm'
     - name: Build Chrome extension
       run: |
-        pnpm install
+        pnpm install --frozen-lockfile
         pnpm build:chrome
+        test -s dist.zip
+        unzip -t dist.zip
     - name: Upload & release Chrome extension
       uses: mnao305/chrome-extension-upload@v5.0.0
       with:
@@ -40,6 +42,8 @@ jobs:
     - name: Build Firefox extension
       run: |
         pnpm build:firefox
+        test -s dist.zip
+        unzip -t dist.zip
     - name: Generate source zip
       run: |
         pnpm source
