@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.17.12](https://github.com/Zenoo/zen-hordes/compare/zen-hordes-v1.17.11...zen-hordes-v1.17.12) (2026-12-25)
+
+
+### Bug Fixes
+
+* Broken CI after zipping util change ([eb6c42a](https://github.com/Zenoo/zen-hordes/commit/eb6c42a1c6649e2d766d40753d6f1f3f071a786d))
+
 ## [1.17.11](https://github.com/Zenoo/zen-hordes/compare/zen-hordes-v1.17.10...zen-hordes-v1.17.11) (2026-12-25)
 
 
