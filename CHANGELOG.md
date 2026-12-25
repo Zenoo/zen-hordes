@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.17.11](https://github.com/Zenoo/zen-hordes/compare/zen-hordes-v1.17.10...zen-hordes-v1.17.11) (2026-12-25)
+
+
+### Bug Fixes
+
+* Camping chances for full ruins and ruins with unlimited spots ([#110](https://github.com/Zenoo/zen-hordes/issues/110)) ([89baee7](https://github.com/Zenoo/zen-hordes/commit/89baee7048838f0dcc65db1bf1926280523edd53))
+* MH v5.1.6 ([f6a275a](https://github.com/Zenoo/zen-hordes/commit/f6a275aa518b08075bdd1f6f875e1b444b727c6e))
+* Update vuln deps ([7e27e29](https://github.com/Zenoo/zen-hordes/commit/7e27e29fce342d01045990f426a1707aa49b1641))
+
 ## [1.17.10](https://github.com/Zenoo/zen-hordes/compare/zen-hordes-v1.17.9...zen-hordes-v1.17.10) (2026-11-01)
 
 
