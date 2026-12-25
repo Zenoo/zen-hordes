@@ -44,7 +44,9 @@ export const buildRuinCampingStats = (ruin: Ruin, node?: Element) => {
   spots.appendChild(spotIcon);
 
   const spotText = document.createElement("span");
-  spotText.textContent = ruin.camping.spots.toString();
+  // -1 means unlimited
+  spotText.textContent =
+    ruin.camping.spots < 0 ? "∞" : ruin.camping.spots.toString();
   spots.appendChild(spotText);
   campingStats.appendChild(spots);
 
